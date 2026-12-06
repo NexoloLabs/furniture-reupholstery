@@ -1,0 +1,653 @@
+[
+  {
+    "width": 1920,
+    "height": 1080,
+    "sections": [
+      {
+        "id": "hero",
+        "w": 1920,
+        "h": 965,
+        "images": 4,
+        "hasOverflow": false
+      },
+      {
+        "id": "work",
+        "w": 1920,
+        "h": 851,
+        "images": 3,
+        "hasOverflow": false
+      },
+      {
+        "id": "services",
+        "w": 1920,
+        "h": 1134,
+        "images": 3,
+        "hasOverflow": false
+      },
+      {
+        "id": "prices",
+        "w": 1920,
+        "h": 768,
+        "images": 0,
+        "hasOverflow": false
+      },
+      {
+        "id": "materials",
+        "w": 1920,
+        "h": 1051,
+        "images": 3,
+        "hasOverflow": false
+      },
+      {
+        "id": "benefits",
+        "w": 1920,
+        "h": 741,
+        "images": 0,
+        "hasOverflow": false
+      },
+      {
+        "id": "b2b",
+        "w": 1920,
+        "h": 873,
+        "images": 3,
+        "hasOverflow": false
+      },
+      {
+        "id": "process",
+        "w": 1920,
+        "h": 622,
+        "images": 0,
+        "hasOverflow": false
+      },
+      {
+        "id": "reviews",
+        "w": 1920,
+        "h": 248,
+        "images": 0,
+        "hasOverflow": false
+      },
+      {
+        "id": "warranty",
+        "w": 532,
+        "h": 666,
+        "images": 0,
+        "hasOverflow": false
+      },
+      {
+        "id": "faq",
+        "w": 988,
+        "h": 666,
+        "images": 0,
+        "hasOverflow": false
+      },
+      {
+        "id": "request",
+        "w": 1920,
+        "h": 797,
+        "images": 0,
+        "hasOverflow": false
+      }
+    ],
+    "layers": "passed",
+    "interactions": "passed",
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "height": 900,
+    "sections": [
+      {
+        "id": "hero",
+        "w": 1440,
+        "h": 826,
+        "images": 4,
+        "hasOverflow": false
+      },
+      {
+        "id": "work",
+        "w": 1440,
+        "h": 821,
+        "images": 3,
+        "hasOverflow": false
+      },
+      {
+        "id": "services",
+        "w": 1440,
+        "h": 997,
+        "images": 3,
+        "hasOverflow": false
+      },
+      {
+        "id": "prices",
+        "w": 1440,
+        "h": 729,
+        "images": 0,
+        "hasOverflow": false
+      },
+      {
+        "id": "materials",
+        "w": 1440,
+        "h": 909,
+        "images": 3,
+        "hasOverflow": false
+      },
+      {
+        "id": "benefits",
+        "w": 1440,
+        "h": 704,
+        "images": 0,
+        "hasOverflow": false
+      },
+      {
+        "id": "b2b",
+        "w": 1440,
+        "h": 703,
+        "images": 3,
+        "hasOverflow": false
+      },
+      {
+        "id": "process",
+        "w": 1440,
+        "h": 591,
+        "images": 0,
+        "hasOverflow": false
+      },
+      {
+        "id": "reviews",
+        "w": 1440,
+        "h": 230,
+        "images": 0,
+        "hasOverflow": false
+      },
+      {
+        "id": "warranty",
+        "w": 405,
+        "h": 614,
+        "images": 0,
+        "hasOverflow": false
+      },
+      {
+        "id": "faq",
+        "w": 753,
+        "h": 614,
+        "images": 0,
+        "hasOverflow": false
+      },
+      {
+        "id": "request",
+        "w": 1440,
+        "h": 755,
+        "images": 0,
+        "hasOverflow": false
+      }
+    ],
+    "layers": "passed",
+    "interactions": "passed",
+    "errors": []
+  },
+  {
+    "width": 1024,
+    "height": 768,
+    "sections": [
+      {
+        "id": "hero",
+        "w": 1024,
+        "h": 676,
+        "images": 4,
+        "hasOverflow": false
+      },
+      {
+        "id": "work",
+        "w": 1024,
+        "h": 707,
+        "images": 3,
+        "hasOverflow": false
+      },
+      {
+        "id": "services",
+        "w": 1024,
+        "h": 793,
+        "images": 3,
+        "hasOverflow": false
+      },
+      {
+        "id": "prices",
+        "w": 1024,
+        "h": 520,
+        "images": 0,
+        "hasOverflow": false
+      },
+      {
+        "id": "materials",
+        "w": 1024,
+        "h": 744,
+        "images": 3,
+        "hasOverflow": false
+      },
+      {
+        "id": "benefits",
+        "w": 1024,
+        "h": 615,
+        "images": 0,
+        "hasOverflow": false
+      },
+      {
+        "id": "b2b",
+        "w": 1024,
+        "h": 544,
+        "images": 3,
+        "hasOverflow": false
+      },
+      {
+        "id": "process",
+        "w": 1024,
+        "h": 523,
+        "images": 0,
+        "hasOverflow": false
+      },
+      {
+        "id": "reviews",
+        "w": 1024,
+        "h": 164,
+        "images": 0,
+        "hasOverflow": false
+      },
+      {
+        "id": "warranty",
+        "w": 288,
+        "h": 522,
+        "images": 0,
+        "hasOverflow": false
+      },
+      {
+        "id": "faq",
+        "w": 535,
+        "h": 522,
+        "images": 0,
+        "hasOverflow": false
+      },
+      {
+        "id": "request",
+        "w": 1024,
+        "h": 680,
+        "images": 0,
+        "hasOverflow": false
+      }
+    ],
+    "layers": "passed",
+    "interactions": "passed",
+    "errors": []
+  },
+  {
+    "width": 768,
+    "height": 1024,
+    "sections": [
+      {
+        "id": "hero",
+        "w": 768,
+        "h": 565,
+        "images": 4,
+        "hasOverflow": false
+      },
+      {
+        "id": "work",
+        "w": 768,
+        "h": 597,
+        "images": 3,
+        "hasOverflow": false
+      },
+      {
+        "id": "services",
+        "w": 768,
+        "h": 739,
+        "images": 3,
+        "hasOverflow": false
+      },
+      {
+        "id": "prices",
+        "w": 768,
+        "h": 436,
+        "images": 0,
+        "hasOverflow": false
+      },
+      {
+        "id": "materials",
+        "w": 768,
+        "h": 653,
+        "images": 3,
+        "hasOverflow": false
+      },
+      {
+        "id": "benefits",
+        "w": 768,
+        "h": 641,
+        "images": 0,
+        "hasOverflow": false
+      },
+      {
+        "id": "b2b",
+        "w": 768,
+        "h": 461,
+        "images": 3,
+        "hasOverflow": false
+      },
+      {
+        "id": "process",
+        "w": 768,
+        "h": 499,
+        "images": 0,
+        "hasOverflow": false
+      },
+      {
+        "id": "reviews",
+        "w": 768,
+        "h": 123,
+        "images": 0,
+        "hasOverflow": false
+      },
+      {
+        "id": "warranty",
+        "w": 216,
+        "h": 466,
+        "images": 0,
+        "hasOverflow": false
+      },
+      {
+        "id": "faq",
+        "w": 401,
+        "h": 466,
+        "images": 0,
+        "hasOverflow": false
+      },
+      {
+        "id": "request",
+        "w": 768,
+        "h": 730,
+        "images": 0,
+        "hasOverflow": false
+      }
+    ],
+    "layers": "passed",
+    "interactions": "passed",
+    "errors": []
+  },
+  {
+    "width": 430,
+    "height": 932,
+    "sections": [
+      {
+        "id": "hero",
+        "w": 430,
+        "h": 583,
+        "images": 4,
+        "hasOverflow": false
+      },
+      {
+        "id": "work",
+        "w": 430,
+        "h": 517,
+        "images": 3,
+        "hasOverflow": false
+      },
+      {
+        "id": "services",
+        "w": 430,
+        "h": 952,
+        "images": 3,
+        "hasOverflow": false
+      },
+      {
+        "id": "prices",
+        "w": 430,
+        "h": 653,
+        "images": 0,
+        "hasOverflow": false
+      },
+      {
+        "id": "materials",
+        "w": 430,
+        "h": 792,
+        "images": 3,
+        "hasOverflow": false
+      },
+      {
+        "id": "benefits",
+        "w": 430,
+        "h": 652,
+        "images": 0,
+        "hasOverflow": false
+      },
+      {
+        "id": "b2b",
+        "w": 430,
+        "h": 698,
+        "images": 3,
+        "hasOverflow": false
+      },
+      {
+        "id": "process",
+        "w": 430,
+        "h": 647,
+        "images": 0,
+        "hasOverflow": false
+      },
+      {
+        "id": "reviews",
+        "w": 430,
+        "h": 159,
+        "images": 0,
+        "hasOverflow": false
+      },
+      {
+        "id": "warranty",
+        "w": 384,
+        "h": 224,
+        "images": 0,
+        "hasOverflow": false
+      },
+      {
+        "id": "faq",
+        "w": 384,
+        "h": 470,
+        "images": 0,
+        "hasOverflow": false
+      },
+      {
+        "id": "request",
+        "w": 430,
+        "h": 927,
+        "images": 0,
+        "hasOverflow": false
+      }
+    ],
+    "layers": "passed",
+    "interactions": "passed",
+    "errors": []
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "sections": [
+      {
+        "id": "hero",
+        "w": 390,
+        "h": 537,
+        "images": 4,
+        "hasOverflow": false
+      },
+      {
+        "id": "work",
+        "w": 390,
+        "h": 497,
+        "images": 3,
+        "hasOverflow": false
+      },
+      {
+        "id": "services",
+        "w": 390,
+        "h": 1003,
+        "images": 3,
+        "hasOverflow": false
+      },
+      {
+        "id": "prices",
+        "w": 390,
+        "h": 653,
+        "images": 0,
+        "hasOverflow": false
+      },
+      {
+        "id": "materials",
+        "w": 390,
+        "h": 796,
+        "images": 3,
+        "hasOverflow": false
+      },
+      {
+        "id": "benefits",
+        "w": 390,
+        "h": 738,
+        "images": 0,
+        "hasOverflow": false
+      },
+      {
+        "id": "b2b",
+        "w": 390,
+        "h": 675,
+        "images": 3,
+        "hasOverflow": false
+      },
+      {
+        "id": "process",
+        "w": 390,
+        "h": 705,
+        "images": 0,
+        "hasOverflow": false
+      },
+      {
+        "id": "reviews",
+        "w": 390,
+        "h": 159,
+        "images": 0,
+        "hasOverflow": false
+      },
+      {
+        "id": "warranty",
+        "w": 349,
+        "h": 224,
+        "images": 0,
+        "hasOverflow": false
+      },
+      {
+        "id": "faq",
+        "w": 349,
+        "h": 470,
+        "images": 0,
+        "hasOverflow": false
+      },
+      {
+        "id": "request",
+        "w": 390,
+        "h": 927,
+        "images": 0,
+        "hasOverflow": false
+      }
+    ],
+    "layers": "passed",
+    "interactions": "passed",
+    "errors": []
+  },
+  {
+    "width": 360,
+    "height": 740,
+    "sections": [
+      {
+        "id": "hero",
+        "w": 360,
+        "h": 518,
+        "images": 4,
+        "hasOverflow": false
+      },
+      {
+        "id": "work",
+        "w": 360,
+        "h": 481,
+        "images": 3,
+        "hasOverflow": false
+      },
+      {
+        "id": "services",
+        "w": 360,
+        "h": 1017,
+        "images": 3,
+        "hasOverflow": false
+      },
+      {
+        "id": "prices",
+        "w": 360,
+        "h": 685,
+        "images": 0,
+        "hasOverflow": false
+      },
+      {
+        "id": "materials",
+        "w": 360,
+        "h": 828,
+        "images": 3,
+        "hasOverflow": false
+      },
+      {
+        "id": "benefits",
+        "w": 360,
+        "h": 762,
+        "images": 0,
+        "hasOverflow": false
+      },
+      {
+        "id": "b2b",
+        "w": 360,
+        "h": 656,
+        "images": 3,
+        "hasOverflow": false
+      },
+      {
+        "id": "process",
+        "w": 360,
+        "h": 751,
+        "images": 0,
+        "hasOverflow": false
+      },
+      {
+        "id": "reviews",
+        "w": 360,
+        "h": 183,
+        "images": 0,
+        "hasOverflow": false
+      },
+      {
+        "id": "warranty",
+        "w": 320,
+        "h": 224,
+        "images": 0,
+        "hasOverflow": false
+      },
+      {
+        "id": "faq",
+        "w": 320,
+        "h": 490,
+        "images": 0,
+        "hasOverflow": false
+      },
+      {
+        "id": "request",
+        "w": 360,
+        "h": 927,
+        "images": 0,
+        "hasOverflow": false
+      }
+    ],
+    "layers": "passed",
+    "interactions": "passed",
+    "errors": []
+  }
+]

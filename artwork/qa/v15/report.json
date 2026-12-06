@@ -1,0 +1,3723 @@
+{
+  "records": [
+    {
+      "width": 1920,
+      "height": 1080,
+      "outside": [],
+      "ctaAction": true,
+      "geometry": {
+        "scrollY": 0,
+        "width": 1920,
+        "height": 1080,
+        "scrollWidth": 1920,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 88.546875,
+          "right": 1920,
+          "bottom": 88.546875
+        },
+        "hero": {
+          "x": 0,
+          "y": 88.546875,
+          "width": 1920,
+          "height": 965,
+          "right": 1920,
+          "bottom": 1053.546875
+        },
+        "brand": {
+          "x": 130,
+          "y": 27.765625,
+          "width": 247,
+          "height": 33,
+          "right": 377,
+          "bottom": 60.765625
+        },
+        "nav": {
+          "x": 762.328125,
+          "y": 34.765625,
+          "width": 395.328125,
+          "height": 19,
+          "right": 1157.65625,
+          "bottom": 53.765625
+        },
+        "heading": {
+          "x": 130,
+          "y": 114.453125,
+          "width": 1340,
+          "height": 383.5625,
+          "right": 1470,
+          "bottom": 498.015625
+        },
+        "mainArt": {
+          "x": 678.453125,
+          "y": 440.109375,
+          "width": 778.859375,
+          "height": 578.4375,
+          "right": 1457.3125,
+          "bottom": 1018.546875
+        },
+        "swatch": {
+          "x": 1362,
+          "y": 498.1875,
+          "width": 428,
+          "height": 362.359375,
+          "right": 1790,
+          "bottom": 860.546875
+        },
+        "supportingCopy": {
+          "x": 130,
+          "y": 709.03125,
+          "width": 293.171875,
+          "height": 180.46875,
+          "right": 423.171875,
+          "bottom": 889.5
+        },
+        "cta": {
+          "x": 130,
+          "y": 843.296875,
+          "width": 191.171875,
+          "height": 46.203125,
+          "right": 321.171875,
+          "bottom": 889.5
+        },
+        "ctaHit": true
+      },
+      "composition": {
+        "leftInset": 130,
+        "rightInset": 130,
+        "chairVisibleX": [
+          0.353,
+          0.759
+        ],
+        "silhouetteCenterX": 0.541,
+        "alphaSilhouetteCoveredByCard": 34059,
+        "chairClearanceAtCta": 357.3
+      },
+      "overlap": {
+        "upper": {
+          "glyphPx": 170790,
+          "hiddenPx": 0
+        },
+        "lower": {
+          "glyphPx": 100485,
+          "hiddenPx": 6834
+        },
+        "bounds": [
+          0.437,
+          0.857,
+          0.602,
+          0.979
+        ]
+      },
+      "support": [
+        {
+          "index": 0,
+          "feet": [
+            [
+              553,
+              400
+            ],
+            [
+              626,
+              439
+            ],
+            [
+              673,
+              383
+            ],
+            [
+              759,
+              418
+            ]
+          ],
+          "shadowNearFoot": [
+            96,
+            13,
+            85,
+            102
+          ]
+        },
+        {
+          "index": 1,
+          "feet": [
+            [
+              397,
+              430
+            ],
+            [
+              479,
+              473
+            ],
+            [
+              532,
+              410
+            ],
+            [
+              628,
+              449
+            ]
+          ],
+          "shadowNearFoot": [
+            113,
+            126,
+            101,
+            115
+          ]
+        },
+        {
+          "index": 2,
+          "feet": [
+            [
+              189,
+              465
+            ],
+            [
+              282,
+              512
+            ],
+            [
+              340,
+              442
+            ],
+            [
+              448,
+              486
+            ]
+          ],
+          "shadowNearFoot": [
+            107,
+            125,
+            94,
+            116
+          ]
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "outside": [],
+      "ctaAction": true,
+      "geometry": {
+        "scrollY": 0,
+        "width": 1440,
+        "height": 900,
+        "scrollWidth": 1440,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 73.796875,
+          "right": 1440,
+          "bottom": 73.796875
+        },
+        "hero": {
+          "x": 0,
+          "y": 73.796875,
+          "width": 1440,
+          "height": 826.1875,
+          "right": 1440,
+          "bottom": 899.984375
+        },
+        "brand": {
+          "x": 76.3125,
+          "y": 20.390625,
+          "width": 216,
+          "height": 33,
+          "right": 292.3125,
+          "bottom": 53.390625
+        },
+        "nav": {
+          "x": 542.484375,
+          "y": 27.390625,
+          "width": 355.015625,
+          "height": 19,
+          "right": 897.5,
+          "bottom": 46.390625
+        },
+        "heading": {
+          "x": 76.3125,
+          "y": 95.390625,
+          "width": 1274.484375,
+          "height": 364.8125,
+          "right": 1350.796875,
+          "bottom": 460.203125
+        },
+        "mainArt": {
+          "x": 480.640625,
+          "y": 418.28125,
+          "width": 607.421875,
+          "height": 451.109375,
+          "right": 1088.0625,
+          "bottom": 869.390625
+        },
+        "swatch": {
+          "x": 1028.96875,
+          "y": 435.5625,
+          "width": 334.703125,
+          "height": 299.1875,
+          "right": 1363.671875,
+          "bottom": 734.75
+        },
+        "supportingCopy": {
+          "x": 76.3125,
+          "y": 593.09375,
+          "width": 257.421875,
+          "height": 166.453125,
+          "right": 333.734375,
+          "bottom": 759.546875
+        },
+        "cta": {
+          "x": 76.3125,
+          "y": 713.34375,
+          "width": 191.171875,
+          "height": 46.203125,
+          "right": 267.484375,
+          "bottom": 759.546875
+        },
+        "ctaHit": true
+      },
+      "composition": {
+        "leftInset": 76.3,
+        "rightInset": 76.3,
+        "chairVisibleX": [
+          0.334,
+          0.755
+        ],
+        "silhouetteCenterX": 0.532,
+        "alphaSilhouetteCoveredByCard": 17017,
+        "chairClearanceAtCta": 213.2
+      },
+      "overlap": {
+        "upper": {
+          "glyphPx": 154597,
+          "hiddenPx": 0
+        },
+        "lower": {
+          "glyphPx": 92863,
+          "hiddenPx": 5498
+        },
+        "bounds": [
+          0.344,
+          0.891,
+          0.591,
+          0.978
+        ]
+      },
+      "support": [
+        {
+          "index": 0,
+          "feet": [
+            [
+              425,
+              308
+            ],
+            [
+              481,
+              337
+            ],
+            [
+              517,
+              294
+            ],
+            [
+              583,
+              321
+            ]
+          ],
+          "shadowNearFoot": [
+            109,
+            59,
+            97,
+            107
+          ]
+        },
+        {
+          "index": 1,
+          "feet": [
+            [
+              305,
+              330
+            ],
+            [
+              368,
+              363
+            ],
+            [
+              408,
+              315
+            ],
+            [
+              482,
+              345
+            ]
+          ],
+          "shadowNearFoot": [
+            99,
+            116,
+            84,
+            94
+          ]
+        },
+        {
+          "index": 2,
+          "feet": [
+            [
+              146,
+              357
+            ],
+            [
+              216,
+              394
+            ],
+            [
+              261,
+              340
+            ],
+            [
+              344,
+              373
+            ]
+          ],
+          "shadowNearFoot": [
+            94,
+            114,
+            91,
+            93
+          ]
+        }
+      ]
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "outside": [],
+      "ctaAction": true,
+      "geometry": {
+        "scrollY": 0,
+        "width": 1366,
+        "height": 768,
+        "scrollWidth": 1366,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "width": 1366,
+          "height": 64,
+          "right": 1366,
+          "bottom": 64
+        },
+        "hero": {
+          "x": 0,
+          "y": 64,
+          "width": 1366,
+          "height": 704,
+          "right": 1366,
+          "bottom": 768
+        },
+        "brand": {
+          "x": 72.390625,
+          "y": 15.5,
+          "width": 204.890625,
+          "height": 33,
+          "right": 277.28125,
+          "bottom": 48.5
+        },
+        "nav": {
+          "x": 508.59375,
+          "y": 22.5,
+          "width": 348.78125,
+          "height": 19,
+          "right": 857.375,
+          "bottom": 41.5
+        },
+        "heading": {
+          "x": 72.390625,
+          "y": 82.421875,
+          "width": 1091.1875,
+          "height": 312.34375,
+          "right": 1163.578125,
+          "bottom": 394.765625
+        },
+        "mainArt": {
+          "x": 486.265625,
+          "y": 359.015625,
+          "width": 515.546875,
+          "height": 382.875,
+          "right": 1001.8125,
+          "bottom": 741.890625
+        },
+        "swatch": {
+          "x": 976.09375,
+          "y": 376.203125,
+          "width": 317.5,
+          "height": 286.203125,
+          "right": 1293.59375,
+          "bottom": 662.40625
+        },
+        "supportingCopy": {
+          "x": 72.390625,
+          "y": 487.078125,
+          "width": 244.203125,
+          "height": 161.25,
+          "right": 316.59375,
+          "bottom": 648.328125
+        },
+        "cta": {
+          "x": 72.390625,
+          "y": 602.125,
+          "width": 191.171875,
+          "height": 46.203125,
+          "right": 263.5625,
+          "bottom": 648.328125
+        },
+        "ctaHit": true
+      },
+      "composition": {
+        "leftInset": 72.4,
+        "rightInset": 72.4,
+        "chairVisibleX": [
+          0.356,
+          0.733
+        ],
+        "silhouetteCenterX": 0.538,
+        "alphaSilhouetteCoveredByCard": 7104,
+        "chairClearanceAtCta": 222.7
+      },
+      "overlap": {
+        "upper": {
+          "glyphPx": 113320,
+          "hiddenPx": 0
+        },
+        "lower": {
+          "glyphPx": 67229,
+          "hiddenPx": 3643
+        },
+        "bounds": [
+          0.436,
+          0.891,
+          0.602,
+          0.981
+        ]
+      },
+      "support": [
+        {
+          "index": 0,
+          "feet": [
+            [
+              403,
+              292
+            ],
+            [
+              456,
+              320
+            ],
+            [
+              490,
+              279
+            ],
+            [
+              553,
+              304
+            ]
+          ],
+          "shadowNearFoot": [
+            91,
+            91,
+            77,
+            89
+          ]
+        },
+        {
+          "index": 1,
+          "feet": [
+            [
+              289,
+              313
+            ],
+            [
+              349,
+              344
+            ],
+            [
+              387,
+              299
+            ],
+            [
+              458,
+              327
+            ]
+          ],
+          "shadowNearFoot": [
+            100,
+            118,
+            89,
+            104
+          ]
+        },
+        {
+          "index": 2,
+          "feet": [
+            [
+              138,
+              338
+            ],
+            [
+              205,
+              373
+            ],
+            [
+              248,
+              322
+            ],
+            [
+              327,
+              354
+            ]
+          ],
+          "shadowNearFoot": [
+            103,
+            119,
+            89,
+            91
+          ]
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "outside": [],
+      "ctaAction": true,
+      "geometry": {
+        "scrollY": 0,
+        "width": 1280,
+        "height": 720,
+        "scrollWidth": 1280,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 64,
+          "right": 1280,
+          "bottom": 64
+        },
+        "hero": {
+          "x": 0,
+          "y": 64,
+          "width": 1280,
+          "height": 656,
+          "right": 1280,
+          "bottom": 720
+        },
+        "brand": {
+          "x": 67.84375,
+          "y": 15.5,
+          "width": 192,
+          "height": 33,
+          "right": 259.84375,
+          "bottom": 48.5
+        },
+        "nav": {
+          "x": 469.21875,
+          "y": 22.5,
+          "width": 341.5625,
+          "height": 19,
+          "right": 810.78125,
+          "bottom": 41.5
+        },
+        "heading": {
+          "x": 67.84375,
+          "y": 81.265625,
+          "width": 1016.796875,
+          "height": 291.046875,
+          "right": 1084.640625,
+          "bottom": 372.3125
+        },
+        "mainArt": {
+          "x": 457.046875,
+          "y": 338.8125,
+          "width": 480.328125,
+          "height": 356.71875,
+          "right": 937.375,
+          "bottom": 695.53125
+        },
+        "swatch": {
+          "x": 914.640625,
+          "y": 354.328125,
+          "width": 297.515625,
+          "height": 267.28125,
+          "right": 1212.15625,
+          "bottom": 621.609375
+        },
+        "supportingCopy": {
+          "x": 67.84375,
+          "y": 453.28125,
+          "width": 228.828125,
+          "height": 155.203125,
+          "right": 296.671875,
+          "bottom": 608.484375
+        },
+        "cta": {
+          "x": 67.84375,
+          "y": 562.28125,
+          "width": 191.171875,
+          "height": 46.203125,
+          "right": 259.015625,
+          "bottom": 608.484375
+        },
+        "ctaHit": true
+      },
+      "composition": {
+        "leftInset": 67.8,
+        "rightInset": 67.8,
+        "chairVisibleX": [
+          0.357,
+          0.731
+        ],
+        "silhouetteCenterX": 0.538,
+        "alphaSilhouetteCoveredByCard": 5596,
+        "chairClearanceAtCta": 198
+      },
+      "overlap": {
+        "upper": {
+          "glyphPx": 97158,
+          "hiddenPx": 0
+        },
+        "lower": {
+          "glyphPx": 57214,
+          "hiddenPx": 2992
+        },
+        "bounds": [
+          0.436,
+          0.89,
+          0.601,
+          0.976
+        ]
+      },
+      "support": [
+        {
+          "index": 0,
+          "feet": [
+            [
+              377,
+              273
+            ],
+            [
+              428,
+              299
+            ],
+            [
+              460,
+              261
+            ],
+            [
+              518,
+              285
+            ]
+          ],
+          "shadowNearFoot": [
+            79,
+            53,
+            69,
+            79
+          ]
+        },
+        {
+          "index": 1,
+          "feet": [
+            [
+              271,
+              294
+            ],
+            [
+              327,
+              323
+            ],
+            [
+              363,
+              280
+            ],
+            [
+              429,
+              307
+            ]
+          ],
+          "shadowNearFoot": [
+            97,
+            112,
+            77,
+            88
+          ]
+        },
+        {
+          "index": 2,
+          "feet": [
+            [
+              129,
+              317
+            ],
+            [
+              192,
+              350
+            ],
+            [
+              232,
+              302
+            ],
+            [
+              306,
+              332
+            ]
+          ],
+          "shadowNearFoot": [
+            91,
+            105,
+            77,
+            82
+          ]
+        }
+      ]
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "outside": [],
+      "ctaAction": true,
+      "geometry": {
+        "scrollY": 0,
+        "width": 1024,
+        "height": 768,
+        "scrollWidth": 1024,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "width": 1024,
+          "height": 64,
+          "right": 1024,
+          "bottom": 64
+        },
+        "hero": {
+          "x": 0,
+          "y": 64,
+          "width": 1024,
+          "height": 675.828125,
+          "right": 1024,
+          "bottom": 739.828125
+        },
+        "brand": {
+          "x": 54.265625,
+          "y": 15.5,
+          "width": 153.59375,
+          "height": 33,
+          "right": 207.859375,
+          "bottom": 48.5
+        },
+        "nav": {
+          "x": 351.9375,
+          "y": 22.5,
+          "width": 320.09375,
+          "height": 19,
+          "right": 672.03125,
+          "bottom": 41.5
+        },
+        "heading": {
+          "x": 54.265625,
+          "y": 82.421875,
+          "width": 906.296875,
+          "height": 259.421875,
+          "right": 960.5625,
+          "bottom": 341.84375
+        },
+        "mainArt": {
+          "x": 288.4375,
+          "y": 313.703125,
+          "width": 538.625,
+          "height": 400.015625,
+          "right": 827.0625,
+          "bottom": 713.71875
+        },
+        "swatch": {
+          "x": 731.703125,
+          "y": 391.578125,
+          "width": 238.015625,
+          "height": 219.84375,
+          "right": 969.71875,
+          "bottom": 611.421875
+        },
+        "supportingCopy": {
+          "x": 54.265625,
+          "y": 507.96875,
+          "width": 191.171875,
+          "height": 137.25,
+          "right": 245.4375,
+          "bottom": 645.21875
+        },
+        "cta": {
+          "x": 54.265625,
+          "y": 599.015625,
+          "width": 191.171875,
+          "height": 46.203125,
+          "right": 245.4375,
+          "bottom": 645.21875
+        },
+        "ctaHit": true
+      },
+      "composition": {
+        "leftInset": 54.3,
+        "rightInset": 54.3,
+        "chairVisibleX": [
+          0.282,
+          0.807
+        ],
+        "silhouetteCenterX": 0.521,
+        "alphaSilhouetteCoveredByCard": 20726,
+        "chairClearanceAtCta": 43
+      },
+      "overlap": {
+        "upper": {
+          "glyphPx": 77489,
+          "hiddenPx": 0
+        },
+        "lower": {
+          "glyphPx": 45669,
+          "hiddenPx": 2743
+        },
+        "bounds": [
+          0.303,
+          0.904,
+          0.584,
+          0.981
+        ]
+      },
+      "support": [
+        {
+          "index": 0,
+          "feet": [
+            [
+              302,
+              219
+            ],
+            [
+              342,
+              240
+            ],
+            [
+              368,
+              209
+            ],
+            [
+              415,
+              228
+            ]
+          ],
+          "shadowNearFoot": [
+            86,
+            94,
+            77,
+            102
+          ]
+        },
+        {
+          "index": 1,
+          "feet": [
+            [
+              217,
+              235
+            ],
+            [
+              262,
+              258
+            ],
+            [
+              290,
+              224
+            ],
+            [
+              343,
+              245
+            ]
+          ],
+          "shadowNearFoot": [
+            90,
+            109,
+            79,
+            85
+          ]
+        },
+        {
+          "index": 2,
+          "feet": [
+            [
+              103,
+              254
+            ],
+            [
+              154,
+              280
+            ],
+            [
+              186,
+              241
+            ],
+            [
+              245,
+              266
+            ]
+          ],
+          "shadowNearFoot": [
+            83,
+            100,
+            75,
+            84
+          ]
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "outside": [],
+      "ctaAction": true,
+      "geometry": {
+        "scrollY": 0,
+        "width": 768,
+        "height": 1024,
+        "scrollWidth": 768,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "width": 768,
+          "height": 83.953125,
+          "right": 768,
+          "bottom": 83.953125
+        },
+        "hero": {
+          "x": 0,
+          "y": 83.953125,
+          "width": 768,
+          "height": 565,
+          "right": 768,
+          "bottom": 648.953125
+        },
+        "brand": {
+          "x": 40.703125,
+          "y": 25.46875,
+          "width": 146,
+          "height": 33,
+          "right": 186.703125,
+          "bottom": 58.46875
+        },
+        "nav": {
+          "x": 645.65625,
+          "y": 22.375,
+          "width": 81.625,
+          "height": 39.1875,
+          "right": 727.28125,
+          "bottom": 61.5625
+        },
+        "heading": {
+          "x": 40.703125,
+          "y": 108.515625,
+          "width": 679.703125,
+          "height": 194.5625,
+          "right": 720.40625,
+          "bottom": 303.078125
+        },
+        "mainArt": {
+          "x": 230.703125,
+          "y": 278.3125,
+          "width": 452.203125,
+          "height": 335.828125,
+          "right": 682.90625,
+          "bottom": 614.140625
+        },
+        "swatch": {
+          "x": 548.78125,
+          "y": 363.0625,
+          "width": 178.5,
+          "height": 178.546875,
+          "right": 727.28125,
+          "bottom": 541.609375
+        },
+        "supportingCopy": {
+          "x": 40.703125,
+          "y": 441.046875,
+          "width": 171.015625,
+          "height": 128.8125,
+          "right": 211.71875,
+          "bottom": 569.859375
+        },
+        "cta": {
+          "x": 40.703125,
+          "y": 523.65625,
+          "width": 171.015625,
+          "height": 46.203125,
+          "right": 211.71875,
+          "bottom": 569.859375
+        },
+        "ctaHit": true
+      },
+      "composition": {
+        "leftInset": 40.7,
+        "rightInset": 40.7,
+        "chairVisibleX": [
+          0.3,
+          0.888
+        ],
+        "silhouetteCenterX": 0.556,
+        "alphaSilhouetteCoveredByCard": 23713,
+        "chairClearanceAtCta": 19
+      },
+      "overlap": {
+        "upper": {
+          "glyphPx": 42549,
+          "hiddenPx": 0
+        },
+        "lower": {
+          "glyphPx": 25018,
+          "hiddenPx": 2087
+        },
+        "bounds": [
+          0.327,
+          0.878,
+          0.599,
+          0.969
+        ]
+      },
+      "support": [
+        {
+          "index": 0,
+          "feet": [
+            [
+              226,
+              164
+            ],
+            [
+              257,
+              180
+            ],
+            [
+              276,
+              157
+            ],
+            [
+              311,
+              171
+            ]
+          ],
+          "shadowNearFoot": [
+            84,
+            94,
+            74,
+            93
+          ]
+        },
+        {
+          "index": 1,
+          "feet": [
+            [
+              163,
+              176
+            ],
+            [
+              196,
+              194
+            ],
+            [
+              218,
+              168
+            ],
+            [
+              257,
+              184
+            ]
+          ],
+          "shadowNearFoot": [
+            85,
+            106,
+            71,
+            81
+          ]
+        },
+        {
+          "index": 2,
+          "feet": [
+            [
+              78,
+              190
+            ],
+            [
+              115,
+              210
+            ],
+            [
+              139,
+              181
+            ],
+            [
+              184,
+              199
+            ]
+          ],
+          "shadowNearFoot": [
+            91,
+            105,
+            83,
+            81
+          ]
+        }
+      ]
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "outside": [],
+      "ctaAction": true,
+      "geometry": {
+        "scrollY": 0,
+        "width": 430,
+        "height": 932,
+        "scrollWidth": 430,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "width": 430,
+          "height": 76.421875,
+          "right": 430,
+          "bottom": 76.421875
+        },
+        "hero": {
+          "x": 0,
+          "y": 76.421875,
+          "width": 430,
+          "height": 583,
+          "right": 430,
+          "bottom": 659.421875
+        },
+        "brand": {
+          "x": 22.796875,
+          "y": 21.703125,
+          "width": 146,
+          "height": 33,
+          "right": 168.796875,
+          "bottom": 54.703125
+        },
+        "nav": {
+          "x": 325.578125,
+          "y": 18.609375,
+          "width": 81.625,
+          "height": 39.1875,
+          "right": 407.203125,
+          "bottom": 57.796875
+        },
+        "heading": {
+          "x": 22.796875,
+          "y": 88.421875,
+          "width": 384.40625,
+          "height": 110.03125,
+          "right": 407.203125,
+          "bottom": 198.453125
+        },
+        "mainArt": {
+          "x": 22.796875,
+          "y": 197.453125,
+          "width": 384.40625,
+          "height": 285.484375,
+          "right": 407.203125,
+          "bottom": 482.9375
+        },
+        "swatch": {
+          "x": 246.390625,
+          "y": 493.9375,
+          "width": 160.8125,
+          "height": 141.484375,
+          "right": 407.203125,
+          "bottom": 635.421875
+        },
+        "supportingCopy": {
+          "x": 22.796875,
+          "y": 493.9375,
+          "width": 211.59375,
+          "height": 122.40625,
+          "right": 234.390625,
+          "bottom": 616.34375
+        },
+        "cta": {
+          "x": 22.796875,
+          "y": 572.5625,
+          "width": 153.21875,
+          "height": 43.78125,
+          "right": 176.015625,
+          "bottom": 616.34375
+        },
+        "ctaHit": true
+      },
+      "composition": {
+        "leftInset": 22.8,
+        "rightInset": 22.8,
+        "chairVisibleX": [
+          0.058,
+          0.937
+        ],
+        "silhouetteCenterX": 0.481,
+        "alphaSilhouetteCoveredByCard": 0,
+        "chairClearanceAtCta": null
+      },
+      "overlap": {
+        "upper": {
+          "glyphPx": 13609,
+          "hiddenPx": 0
+        },
+        "lower": {
+          "glyphPx": 7880,
+          "hiddenPx": 0
+        },
+        "bounds": null
+      },
+      "support": [
+        {
+          "index": 0,
+          "feet": [
+            [
+              244,
+              177
+            ],
+            [
+              277,
+              194
+            ],
+            [
+              298,
+              169
+            ],
+            [
+              336,
+              185
+            ]
+          ],
+          "shadowNearFoot": [
+            85,
+            84,
+            74,
+            90
+          ]
+        },
+        {
+          "index": 1,
+          "feet": [
+            [
+              176,
+              190
+            ],
+            [
+              212,
+              209
+            ],
+            [
+              235,
+              181
+            ],
+            [
+              278,
+              199
+            ]
+          ],
+          "shadowNearFoot": [
+            80,
+            98,
+            74,
+            93
+          ]
+        },
+        {
+          "index": 2,
+          "feet": [
+            [
+              84,
+              205
+            ],
+            [
+              124,
+              226
+            ],
+            [
+              150,
+              195
+            ],
+            [
+              198,
+              215
+            ]
+          ],
+          "shadowNearFoot": [
+            102,
+            118,
+            85,
+            97
+          ]
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "outside": [],
+      "ctaAction": true,
+      "geometry": {
+        "scrollY": 0,
+        "width": 390,
+        "height": 844,
+        "scrollWidth": 390,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 69.203125,
+          "right": 390,
+          "bottom": 69.203125
+        },
+        "hero": {
+          "x": 0,
+          "y": 69.203125,
+          "width": 390,
+          "height": 537.453125,
+          "right": 390,
+          "bottom": 606.65625
+        },
+        "brand": {
+          "x": 20.671875,
+          "y": 18.09375,
+          "width": 146,
+          "height": 33,
+          "right": 166.671875,
+          "bottom": 51.09375
+        },
+        "nav": {
+          "x": 287.703125,
+          "y": 15,
+          "width": 81.625,
+          "height": 39.1875,
+          "right": 369.328125,
+          "bottom": 54.1875
+        },
+        "heading": {
+          "x": 20.671875,
+          "y": 81.203125,
+          "width": 348.65625,
+          "height": 99.796875,
+          "right": 369.328125,
+          "bottom": 181
+        },
+        "mainArt": {
+          "x": 20.671875,
+          "y": 180,
+          "width": 348.65625,
+          "height": 258.9375,
+          "right": 369.328125,
+          "bottom": 438.9375
+        },
+        "swatch": {
+          "x": 223.953125,
+          "y": 449.9375,
+          "width": 145.375,
+          "height": 132.71875,
+          "right": 369.328125,
+          "bottom": 582.65625
+        },
+        "supportingCopy": {
+          "x": 20.671875,
+          "y": 449.9375,
+          "width": 191.28125,
+          "height": 122.40625,
+          "right": 211.953125,
+          "bottom": 572.34375
+        },
+        "cta": {
+          "x": 20.671875,
+          "y": 528.5625,
+          "width": 153.21875,
+          "height": 43.78125,
+          "right": 173.890625,
+          "bottom": 572.34375
+        },
+        "ctaHit": true
+      },
+      "composition": {
+        "leftInset": 20.7,
+        "rightInset": 20.7,
+        "chairVisibleX": [
+          0.058,
+          0.94
+        ],
+        "silhouetteCenterX": 0.482,
+        "alphaSilhouetteCoveredByCard": 0,
+        "chairClearanceAtCta": null
+      },
+      "overlap": {
+        "upper": {
+          "glyphPx": 11017,
+          "hiddenPx": 0
+        },
+        "lower": {
+          "glyphPx": 6491,
+          "hiddenPx": 0
+        },
+        "bounds": null
+      },
+      "support": [
+        {
+          "index": 0,
+          "feet": [
+            [
+              222,
+              161
+            ],
+            [
+              251,
+              176
+            ],
+            [
+              270,
+              153
+            ],
+            [
+              304,
+              167
+            ]
+          ],
+          "shadowNearFoot": [
+            77,
+            89,
+            70,
+            90
+          ]
+        },
+        {
+          "index": 1,
+          "feet": [
+            [
+              159,
+              172
+            ],
+            [
+              192,
+              189
+            ],
+            [
+              213,
+              164
+            ],
+            [
+              252,
+              180
+            ]
+          ],
+          "shadowNearFoot": [
+            95,
+            112,
+            77,
+            94
+          ]
+        },
+        {
+          "index": 2,
+          "feet": [
+            [
+              76,
+              186
+            ],
+            [
+              113,
+              205
+            ],
+            [
+              136,
+              177
+            ],
+            [
+              180,
+              195
+            ]
+          ],
+          "shadowNearFoot": [
+            101,
+            114,
+            96,
+            117
+          ]
+        }
+      ]
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "outside": [],
+      "ctaAction": true,
+      "geometry": {
+        "scrollY": 0,
+        "width": 360,
+        "height": 740,
+        "scrollWidth": 360,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "width": 360,
+          "height": 64,
+          "right": 360,
+          "bottom": 64
+        },
+        "hero": {
+          "x": 0,
+          "y": 64,
+          "width": 360,
+          "height": 517.9375,
+          "right": 360,
+          "bottom": 581.9375
+        },
+        "brand": {
+          "x": 20,
+          "y": 15.5,
+          "width": 146,
+          "height": 33,
+          "right": 166,
+          "bottom": 48.5
+        },
+        "nav": {
+          "x": 258.375,
+          "y": 12.40625,
+          "width": 81.625,
+          "height": 39.1875,
+          "right": 340,
+          "bottom": 51.59375
+        },
+        "heading": {
+          "x": 20,
+          "y": 76,
+          "width": 320,
+          "height": 91.59375,
+          "right": 340,
+          "bottom": 167.59375
+        },
+        "mainArt": {
+          "x": 20,
+          "y": 166.59375,
+          "width": 320,
+          "height": 237.65625,
+          "right": 340,
+          "bottom": 404.25
+        },
+        "swatch": {
+          "x": 207,
+          "y": 415.25,
+          "width": 133,
+          "height": 142.6875,
+          "right": 340,
+          "bottom": 557.9375
+        },
+        "supportingCopy": {
+          "x": 20,
+          "y": 415.25,
+          "width": 175,
+          "height": 122.40625,
+          "right": 195,
+          "bottom": 537.65625
+        },
+        "cta": {
+          "x": 20,
+          "y": 493.875,
+          "width": 153.21875,
+          "height": 43.78125,
+          "right": 173.21875,
+          "bottom": 537.65625
+        },
+        "ctaHit": true
+      },
+      "composition": {
+        "leftInset": 20,
+        "rightInset": 20,
+        "chairVisibleX": [
+          0.061,
+          0.936
+        ],
+        "silhouetteCenterX": 0.481,
+        "alphaSilhouetteCoveredByCard": 0,
+        "chairClearanceAtCta": null
+      },
+      "overlap": {
+        "upper": {
+          "glyphPx": 9337,
+          "hiddenPx": 0
+        },
+        "lower": {
+          "glyphPx": 5610,
+          "hiddenPx": 0
+        },
+        "bounds": null
+      },
+      "support": [
+        {
+          "index": 0,
+          "feet": [
+            [
+              203,
+              147
+            ],
+            [
+              230,
+              161
+            ],
+            [
+              248,
+              141
+            ],
+            [
+              279,
+              154
+            ]
+          ],
+          "shadowNearFoot": [
+            87,
+            90,
+            92,
+            102
+          ]
+        },
+        {
+          "index": 1,
+          "feet": [
+            [
+              146,
+              158
+            ],
+            [
+              176,
+              174
+            ],
+            [
+              196,
+              151
+            ],
+            [
+              231,
+              165
+            ]
+          ],
+          "shadowNearFoot": [
+            86,
+            113,
+            95,
+            93
+          ]
+        },
+        {
+          "index": 2,
+          "feet": [
+            [
+              70,
+              171
+            ],
+            [
+              104,
+              189
+            ],
+            [
+              125,
+              163
+            ],
+            [
+              165,
+              179
+            ]
+          ],
+          "shadowNearFoot": [
+            83,
+            102,
+            77,
+            85
+          ]
+        }
+      ]
+    },
+    {
+      "width": 360,
+      "height": 620,
+      "outside": [],
+      "ctaAction": true,
+      "geometry": {
+        "scrollY": 0,
+        "width": 360,
+        "height": 620,
+        "scrollWidth": 360,
+        "header": {
+          "x": 0,
+          "y": 0,
+          "width": 360,
+          "height": 64,
+          "right": 360,
+          "bottom": 64
+        },
+        "hero": {
+          "x": 0,
+          "y": 64,
+          "width": 360,
+          "height": 517.9375,
+          "right": 360,
+          "bottom": 581.9375
+        },
+        "brand": {
+          "x": 20,
+          "y": 15.5,
+          "width": 146,
+          "height": 33,
+          "right": 166,
+          "bottom": 48.5
+        },
+        "nav": {
+          "x": 258.375,
+          "y": 12.40625,
+          "width": 81.625,
+          "height": 39.1875,
+          "right": 340,
+          "bottom": 51.59375
+        },
+        "heading": {
+          "x": 20,
+          "y": 76,
+          "width": 320,
+          "height": 91.59375,
+          "right": 340,
+          "bottom": 167.59375
+        },
+        "mainArt": {
+          "x": 20,
+          "y": 166.59375,
+          "width": 320,
+          "height": 237.65625,
+          "right": 340,
+          "bottom": 404.25
+        },
+        "swatch": {
+          "x": 207,
+          "y": 415.25,
+          "width": 133,
+          "height": 142.6875,
+          "right": 340,
+          "bottom": 557.9375
+        },
+        "supportingCopy": {
+          "x": 20,
+          "y": 415.25,
+          "width": 175,
+          "height": 122.40625,
+          "right": 195,
+          "bottom": 537.65625
+        },
+        "cta": {
+          "x": 20,
+          "y": 493.875,
+          "width": 153.21875,
+          "height": 43.78125,
+          "right": 173.21875,
+          "bottom": 537.65625
+        },
+        "ctaHit": true
+      },
+      "composition": {
+        "leftInset": 20,
+        "rightInset": 20,
+        "chairVisibleX": [
+          0.061,
+          0.936
+        ],
+        "silhouetteCenterX": 0.481,
+        "alphaSilhouetteCoveredByCard": 0,
+        "chairClearanceAtCta": null
+      },
+      "overlap": {
+        "upper": {
+          "glyphPx": 9337,
+          "hiddenPx": 0
+        },
+        "lower": {
+          "glyphPx": 5610,
+          "hiddenPx": 0
+        },
+        "bounds": null
+      },
+      "support": [
+        {
+          "index": 0,
+          "feet": [
+            [
+              203,
+              147
+            ],
+            [
+              230,
+              161
+            ],
+            [
+              248,
+              141
+            ],
+            [
+              279,
+              154
+            ]
+          ],
+          "shadowNearFoot": [
+            87,
+            90,
+            92,
+            102
+          ]
+        },
+        {
+          "index": 1,
+          "feet": [
+            [
+              146,
+              158
+            ],
+            [
+              176,
+              174
+            ],
+            [
+              196,
+              151
+            ],
+            [
+              231,
+              165
+            ]
+          ],
+          "shadowNearFoot": [
+            86,
+            113,
+            95,
+            93
+          ]
+        },
+        {
+          "index": 2,
+          "feet": [
+            [
+              70,
+              171
+            ],
+            [
+              104,
+              189
+            ],
+            [
+              125,
+              163
+            ],
+            [
+              165,
+              179
+            ]
+          ],
+          "shadowNearFoot": [
+            83,
+            102,
+            77,
+            85
+          ]
+        }
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "device": "desktop 1440×900, DPR1, no throttle",
+      "results": [
+        {
+          "cache": "cold",
+          "lcp": {
+            "time": 404,
+            "size": 465375,
+            "url": "http://127.0.0.1:3046/_next/image?url=%2Fmedia%2Fh1.webp&w=1920&q=75",
+            "element": ""
+          },
+          "shift": [],
+          "tasks": [
+            {
+              "start": 70.20000000298023,
+              "duration": 216,
+              "name": "self"
+            },
+            {
+              "start": 383.29999999701977,
+              "duration": 84,
+              "name": "self"
+            }
+          ],
+          "events": [
+            {
+              "start": 1145.7999999970198,
+              "duration": 40,
+              "name": "pointerover",
+              "interactionId": 0
+            },
+            {
+              "start": 1145.7999999970198,
+              "duration": 40,
+              "name": "pointerenter",
+              "interactionId": 0
+            },
+            {
+              "start": 1145.7999999970198,
+              "duration": 40,
+              "name": "pointerenter",
+              "interactionId": 0
+            },
+            {
+              "start": 1145.7999999970198,
+              "duration": 40,
+              "name": "pointerenter",
+              "interactionId": 0
+            },
+            {
+              "start": 1145.7999999970198,
+              "duration": 40,
+              "name": "pointerenter",
+              "interactionId": 0
+            },
+            {
+              "start": 1145.7999999970198,
+              "duration": 40,
+              "name": "pointerenter",
+              "interactionId": 0
+            },
+            {
+              "start": 1145.7999999970198,
+              "duration": 40,
+              "name": "pointerenter",
+              "interactionId": 0
+            },
+            {
+              "start": 1145.7999999970198,
+              "duration": 40,
+              "name": "pointerenter",
+              "interactionId": 0
+            },
+            {
+              "start": 1145.7999999970198,
+              "duration": 40,
+              "name": "pointerenter",
+              "interactionId": 0
+            },
+            {
+              "start": 1145.7999999970198,
+              "duration": 40,
+              "name": "pointerenter",
+              "interactionId": 0
+            },
+            {
+              "start": 1145.7999999970198,
+              "duration": 40,
+              "name": "mouseover",
+              "interactionId": 0
+            },
+            {
+              "start": 1146,
+              "duration": 40,
+              "name": "pointerdown",
+              "interactionId": 6591
+            },
+            {
+              "start": 1146,
+              "duration": 40,
+              "name": "mousedown",
+              "interactionId": 0
+            },
+            {
+              "start": 1146.2000000029802,
+              "duration": 40,
+              "name": "pointerup",
+              "interactionId": 6591
+            },
+            {
+              "start": 1146.2000000029802,
+              "duration": 40,
+              "name": "mouseup",
+              "interactionId": 0
+            },
+            {
+              "start": 1146.2000000029802,
+              "duration": 40,
+              "name": "click",
+              "interactionId": 6591
+            },
+            {
+              "start": 1156.7000000029802,
+              "duration": 32,
+              "name": "pointerout",
+              "interactionId": 0
+            },
+            {
+              "start": 1156.7000000029802,
+              "duration": 32,
+              "name": "pointerleave",
+              "interactionId": 0
+            },
+            {
+              "start": 1156.7000000029802,
+              "duration": 32,
+              "name": "pointerleave",
+              "interactionId": 0
+            },
+            {
+              "start": 1156.7000000029802,
+              "duration": 32,
+              "name": "pointerleave",
+              "interactionId": 0
+            },
+            {
+              "start": 1156.7000000029802,
+              "duration": 32,
+              "name": "pointerleave",
+              "interactionId": 0
+            },
+            {
+              "start": 1156.7000000029802,
+              "duration": 32,
+              "name": "pointerleave",
+              "interactionId": 0
+            },
+            {
+              "start": 1156.7000000029802,
+              "duration": 32,
+              "name": "pointerover",
+              "interactionId": 0
+            },
+            {
+              "start": 1156.7000000029802,
+              "duration": 32,
+              "name": "pointerenter",
+              "interactionId": 0
+            },
+            {
+              "start": 1156.7000000029802,
+              "duration": 32,
+              "name": "mouseout",
+              "interactionId": 0
+            },
+            {
+              "start": 1156.7000000029802,
+              "duration": 32,
+              "name": "mouseover",
+              "interactionId": 0
+            }
+          ],
+          "cls": 0,
+          "tbt": 200,
+          "waterfall": [
+            {
+              "path": "/_next/static/media/inter_cyrillic_wght_normal.p.2cxlyxah-fd35.woff2",
+              "from": "link",
+              "start": 28,
+              "duration": 22,
+              "transfer": 19048,
+              "encoded": 18748
+            },
+            {
+              "path": "/_next/static/chunks/24lb5ctorcphi.css",
+              "from": "link",
+              "start": 28,
+              "duration": 38,
+              "transfer": 5901,
+              "encoded": 5601
+            },
+            {
+              "path": "/_next/static/chunks/1yao06bulhi7y.js",
+              "from": "link",
+              "start": 28,
+              "duration": 44,
+              "transfer": 7762,
+              "encoded": 7462
+            },
+            {
+              "path": "/_next/static/chunks/06u3fo34cc4ga.js",
+              "from": "script",
+              "start": 29,
+              "duration": 81,
+              "transfer": 72490,
+              "encoded": 72190
+            },
+            {
+              "path": "/_next/static/chunks/3b7hjlakse058.js",
+              "from": "script",
+              "start": 29,
+              "duration": 66,
+              "transfer": 49797,
+              "encoded": 49497
+            },
+            {
+              "path": "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+              "from": "script",
+              "start": 29,
+              "duration": 48,
+              "transfer": 4465,
+              "encoded": 4165
+            },
+            {
+              "path": "/_next/static/chunks/12zzghlqdi8c5.js",
+              "from": "script",
+              "start": 29,
+              "duration": 50,
+              "transfer": 3815,
+              "encoded": 3515
+            },
+            {
+              "path": "/_next/static/chunks/136ijbc4fk6zr.js",
+              "from": "script",
+              "start": 30,
+              "duration": 68,
+              "transfer": 9349,
+              "encoded": 9049
+            },
+            {
+              "path": "/_next/image?url=%2Fmedia%2Fbrand.webp&w=256&q=75",
+              "from": "img",
+              "start": 30,
+              "duration": 68,
+              "transfer": 2794,
+              "encoded": 2494
+            },
+            {
+              "path": "/_next/image?url=%2Fmedia%2Fh1.webp&w=1920&q=75",
+              "from": "link",
+              "start": 30,
+              "duration": 44,
+              "transfer": 68580,
+              "encoded": 68280
+            },
+            {
+              "path": "/_next/image?url=%2Fmedia%2Fhero-shadow.webp&w=750&q=75",
+              "from": "img",
+              "start": 30,
+              "duration": 68,
+              "transfer": 16468,
+              "encoded": 16168
+            },
+            {
+              "path": "/_next/image?url=%2Fmedia%2Fhero.webp&w=828&q=68",
+              "from": "img",
+              "start": 30,
+              "duration": 76,
+              "transfer": 91160,
+              "encoded": 90860
+            },
+            {
+              "path": "/_next/image?url=%2Fmedia%2Folive.webp&w=384&q=75",
+              "from": "img",
+              "start": 30,
+              "duration": 81,
+              "transfer": 17892,
+              "encoded": 17592
+            },
+            {
+              "path": "/_next/static/media/inter_latin_wght_normal-s.0gsaq8ukbf34m.woff2",
+              "from": "css",
+              "start": 301,
+              "duration": 125,
+              "transfer": 48556,
+              "encoded": 48256
+            },
+            {
+              "path": "/_next/image?url=%2Fmedia%2Fh2.webp&w=640&q=75",
+              "from": "img",
+              "start": 379,
+              "duration": 35,
+              "transfer": 24392,
+              "encoded": 24092
+            },
+            {
+              "path": "/_next/image?url=%2Fmedia%2Fcase-before.webp&w=640&q=75",
+              "from": "img",
+              "start": 379,
+              "duration": 35,
+              "transfer": 13230,
+              "encoded": 12930
+            },
+            {
+              "path": "/_next/image?url=%2Fmedia%2Fcase-after.webp&w=640&q=75",
+              "from": "img",
+              "start": 379,
+              "duration": 35,
+              "transfer": 10028,
+              "encoded": 9728
+            },
+            {
+              "path": "/_next/image?url=%2Fmedia%2Fsofa.webp&w=640&q=75",
+              "from": "img",
+              "start": 379,
+              "duration": 37,
+              "transfer": 6630,
+              "encoded": 6330
+            },
+            {
+              "path": "/_next/image?url=%2Fmedia%2Farmchair.webp&w=640&q=75",
+              "from": "img",
+              "start": 379,
+              "duration": 35,
+              "transfer": 9262,
+              "encoded": 8962
+            },
+            {
+              "path": "/_next/image?url=%2Fmedia%2Fchair.webp&w=640&q=75",
+              "from": "img",
+              "start": 380,
+              "duration": 35,
+              "transfer": 8936,
+              "encoded": 8636
+            },
+            {
+              "path": "/icon.png?icon.3-ol-2b156haw.png",
+              "from": "other",
+              "start": 523,
+              "duration": 7,
+              "transfer": 3327,
+              "encoded": 3027
+            },
+            {
+              "path": "/icon.png?icon.3-ol-2b156haw.png",
+              "from": "other",
+              "start": 1177,
+              "duration": 9,
+              "transfer": 3327,
+              "encoded": 3027
+            }
+          ],
+          "priorities": [
+            {
+              "url": "/media/brand.webp",
+              "priority": "Low"
+            },
+            {
+              "url": "/media/h1.webp",
+              "priority": "High"
+            },
+            {
+              "url": "/media/hero-shadow.webp",
+              "priority": "Low"
+            },
+            {
+              "url": "/media/hero.webp",
+              "priority": "Low"
+            },
+            {
+              "url": "/media/olive.webp",
+              "priority": "Low"
+            },
+            {
+              "url": "/media/h2.webp",
+              "priority": "Low"
+            },
+            {
+              "url": "/media/case-before.webp",
+              "priority": "Low"
+            },
+            {
+              "url": "/media/case-after.webp",
+              "priority": "Low"
+            },
+            {
+              "url": "/media/sofa.webp",
+              "priority": "Low"
+            },
+            {
+              "url": "/media/armchair.webp",
+              "priority": "Low"
+            },
+            {
+              "url": "/media/chair.webp",
+              "priority": "Low"
+            }
+          ],
+          "chromeMetrics": [
+            {
+              "name": "LayoutCount",
+              "value": 4
+            },
+            {
+              "name": "ScriptDuration",
+              "value": 0.073746
+            },
+            {
+              "name": "TaskDuration",
+              "value": 0.588117
+            },
+            {
+              "name": "JSHeapUsedSize",
+              "value": 4904372
+            }
+          ]
+        },
+        {
+          "cache": "warm",
+          "lcp": {
+            "time": 160,
+            "size": 465375,
+            "url": "http://127.0.0.1:3046/_next/image?url=%2Fmedia%2Fh1.webp&w=1920&q=75",
+            "element": ""
+          },
+          "shift": [],
+          "tasks": [],
+          "events": [
+            {
+              "start": 766.5,
+              "duration": 24,
+              "name": "pointerover",
+              "interactionId": 0
+            },
+            {
+              "start": 766.5,
+              "duration": 24,
+              "name": "pointerenter",
+              "interactionId": 0
+            },
+            {
+              "start": 766.5,
+              "duration": 24,
+              "name": "pointerenter",
+              "interactionId": 0
+            },
+            {
+              "start": 766.5,
+              "duration": 24,
+              "name": "pointerenter",
+              "interactionId": 0
+            },
+            {
+              "start": 766.5,
+              "duration": 24,
+              "name": "pointerenter",
+              "interactionId": 0
+            },
+            {
+              "start": 766.5,
+              "duration": 24,
+              "name": "pointerenter",
+              "interactionId": 0
+            },
+            {
+              "start": 766.5,
+              "duration": 24,
+              "name": "pointerenter",
+              "interactionId": 0
+            },
+            {
+              "start": 766.5,
+              "duration": 24,
+              "name": "pointerenter",
+              "interactionId": 0
+            },
+            {
+              "start": 766.5,
+              "duration": 24,
+              "name": "pointerenter",
+              "interactionId": 0
+            },
+            {
+              "start": 766.5,
+              "duration": 24,
+              "name": "pointerenter",
+              "interactionId": 0
+            },
+            {
+              "start": 766.5,
+              "duration": 24,
+              "name": "mouseover",
+              "interactionId": 0
+            },
+            {
+              "start": 766.7000000029802,
+              "duration": 24,
+              "name": "pointerdown",
+              "interactionId": 212
+            },
+            {
+              "start": 766.7000000029802,
+              "duration": 24,
+              "name": "mousedown",
+              "interactionId": 0
+            },
+            {
+              "start": 766.7999999970198,
+              "duration": 24,
+              "name": "pointerup",
+              "interactionId": 212
+            },
+            {
+              "start": 766.7999999970198,
+              "duration": 24,
+              "name": "mouseup",
+              "interactionId": 0
+            },
+            {
+              "start": 766.7999999970198,
+              "duration": 24,
+              "name": "click",
+              "interactionId": 212
+            },
+            {
+              "start": 775.2000000029802,
+              "duration": 16,
+              "name": "pointerout",
+              "interactionId": 0
+            },
+            {
+              "start": 775.2000000029802,
+              "duration": 16,
+              "name": "pointerleave",
+              "interactionId": 0
+            },
+            {
+              "start": 775.2000000029802,
+              "duration": 16,
+              "name": "pointerleave",
+              "interactionId": 0
+            },
+            {
+              "start": 775.2000000029802,
+              "duration": 16,
+              "name": "pointerleave",
+              "interactionId": 0
+            },
+            {
+              "start": 775.2000000029802,
+              "duration": 16,
+              "name": "pointerleave",
+              "interactionId": 0
+            },
+            {
+              "start": 775.2000000029802,
+              "duration": 16,
+              "name": "pointerleave",
+              "interactionId": 0
+            },
+            {
+              "start": 775.2000000029802,
+              "duration": 16,
+              "name": "pointerover",
+              "interactionId": 0
+            },
+            {
+              "start": 775.2000000029802,
+              "duration": 16,
+              "name": "pointerenter",
+              "interactionId": 0
+            },
+            {
+              "start": 775.2000000029802,
+              "duration": 16,
+              "name": "mouseout",
+              "interactionId": 0
+            },
+            {
+              "start": 775.2000000029802,
+              "duration": 16,
+              "name": "mouseover",
+              "interactionId": 0
+            }
+          ],
+          "cls": 0,
+          "tbt": 0,
+          "waterfall": [
+            {
+              "path": "/_next/static/media/inter_cyrillic_wght_normal.p.2cxlyxah-fd35.woff2",
+              "from": "link",
+              "start": 37,
+              "duration": 0,
+              "transfer": 0,
+              "encoded": 18748
+            },
+            {
+              "path": "/_next/static/chunks/24lb5ctorcphi.css",
+              "from": "link",
+              "start": 37,
+              "duration": 0,
+              "transfer": 0,
+              "encoded": 5601
+            },
+            {
+              "path": "/_next/static/chunks/1yao06bulhi7y.js",
+              "from": "link",
+              "start": 37,
+              "duration": 0,
+              "transfer": 0,
+              "encoded": 7462
+            },
+            {
+              "path": "/_next/static/chunks/06u3fo34cc4ga.js",
+              "from": "script",
+              "start": 37,
+              "duration": 0,
+              "transfer": 0,
+              "encoded": 72190
+            },
+            {
+              "path": "/_next/static/chunks/3b7hjlakse058.js",
+              "from": "script",
+              "start": 37,
+              "duration": 0,
+              "transfer": 0,
+              "encoded": 49497
+            },
+            {
+              "path": "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+              "from": "script",
+              "start": 38,
+              "duration": 0,
+              "transfer": 0,
+              "encoded": 4165
+            },
+            {
+              "path": "/_next/static/chunks/12zzghlqdi8c5.js",
+              "from": "script",
+              "start": 38,
+              "duration": 0,
+              "transfer": 0,
+              "encoded": 3515
+            },
+            {
+              "path": "/_next/static/chunks/136ijbc4fk6zr.js",
+              "from": "script",
+              "start": 38,
+              "duration": 0,
+              "transfer": 0,
+              "encoded": 9049
+            },
+            {
+              "path": "/_next/image?url=%2Fmedia%2Fbrand.webp&w=256&q=75",
+              "from": "img",
+              "start": 38,
+              "duration": 0,
+              "transfer": 0,
+              "encoded": 2494
+            },
+            {
+              "path": "/_next/image?url=%2Fmedia%2Fh1.webp&w=1920&q=75",
+              "from": "link",
+              "start": 38,
+              "duration": 0,
+              "transfer": 0,
+              "encoded": 68280
+            },
+            {
+              "path": "/_next/image?url=%2Fmedia%2Fhero-shadow.webp&w=750&q=75",
+              "from": "img",
+              "start": 38,
+              "duration": 0,
+              "transfer": 0,
+              "encoded": 16168
+            },
+            {
+              "path": "/_next/image?url=%2Fmedia%2Fhero.webp&w=828&q=68",
+              "from": "img",
+              "start": 38,
+              "duration": 0,
+              "transfer": 0,
+              "encoded": 90860
+            },
+            {
+              "path": "/_next/image?url=%2Fmedia%2Folive.webp&w=384&q=75",
+              "from": "img",
+              "start": 39,
+              "duration": 0,
+              "transfer": 0,
+              "encoded": 17592
+            },
+            {
+              "path": "/_next/image?url=%2Fmedia%2Fh2.webp&w=640&q=75",
+              "from": "img",
+              "start": 48,
+              "duration": 0,
+              "transfer": 0,
+              "encoded": 24092
+            },
+            {
+              "path": "/_next/image?url=%2Fmedia%2Fcase-before.webp&w=640&q=75",
+              "from": "img",
+              "start": 48,
+              "duration": 0,
+              "transfer": 0,
+              "encoded": 12930
+            },
+            {
+              "path": "/_next/image?url=%2Fmedia%2Fcase-after.webp&w=640&q=75",
+              "from": "img",
+              "start": 49,
+              "duration": 0,
+              "transfer": 0,
+              "encoded": 9728
+            },
+            {
+              "path": "/_next/image?url=%2Fmedia%2Fsofa.webp&w=640&q=75",
+              "from": "img",
+              "start": 49,
+              "duration": 0,
+              "transfer": 0,
+              "encoded": 6330
+            },
+            {
+              "path": "/_next/image?url=%2Fmedia%2Farmchair.webp&w=640&q=75",
+              "from": "img",
+              "start": 49,
+              "duration": 0,
+              "transfer": 0,
+              "encoded": 8962
+            },
+            {
+              "path": "/_next/image?url=%2Fmedia%2Fchair.webp&w=640&q=75",
+              "from": "img",
+              "start": 50,
+              "duration": 0,
+              "transfer": 0,
+              "encoded": 8636
+            },
+            {
+              "path": "/_next/static/media/inter_latin_wght_normal-s.0gsaq8ukbf34m.woff2",
+              "from": "css",
+              "start": 53,
+              "duration": 0,
+              "transfer": 0,
+              "encoded": 48256
+            },
+            {
+              "path": "/icon.png?icon.3-ol-2b156haw.png",
+              "from": "other",
+              "start": 143,
+              "duration": 7,
+              "transfer": 3327,
+              "encoded": 3027
+            },
+            {
+              "path": "/icon.png?icon.3-ol-2b156haw.png",
+              "from": "other",
+              "start": 790,
+              "duration": 7,
+              "transfer": 3327,
+              "encoded": 3027
+            }
+          ],
+          "priorities": [
+            {
+              "url": "/media/brand.webp",
+              "priority": "Low"
+            },
+            {
+              "url": "/media/h1.webp",
+              "priority": "High"
+            },
+            {
+              "url": "/media/hero-shadow.webp",
+              "priority": "Low"
+            },
+            {
+              "url": "/media/hero.webp",
+              "priority": "Low"
+            },
+            {
+              "url": "/media/olive.webp",
+              "priority": "Low"
+            },
+            {
+              "url": "/media/h2.webp",
+              "priority": "Low"
+            },
+            {
+              "url": "/media/case-before.webp",
+              "priority": "Low"
+            },
+            {
+              "url": "/media/case-after.webp",
+              "priority": "Low"
+            },
+            {
+              "url": "/media/sofa.webp",
+              "priority": "Low"
+            },
+            {
+              "url": "/media/armchair.webp",
+              "priority": "Low"
+            },
+            {
+              "url": "/media/chair.webp",
+              "priority": "Low"
+            }
+          ],
+          "chromeMetrics": [
+            {
+              "name": "LayoutCount",
+              "value": 2
+            },
+            {
+              "name": "ScriptDuration",
+              "value": 0.022094
+            },
+            {
+              "name": "TaskDuration",
+              "value": 0.17
+            },
+            {
+              "name": "JSHeapUsedSize",
+              "value": 6907300
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "device": "mobile 390×844, DPR2, 4x CPU, 1.6 Mbit/s, 120ms",
+      "results": [
+        {
+          "cache": "cold",
+          "lcp": {
+            "time": 2756,
+            "size": 90132,
+            "url": "http://127.0.0.1:3046/media/hero-fit-v15-640.webp",
+            "element": ""
+          },
+          "shift": [],
+          "tasks": [
+            {
+              "start": 542,
+              "duration": 1361,
+              "name": "self"
+            },
+            {
+              "start": 2779.2000000029802,
+              "duration": 915,
+              "name": "self"
+            },
+            {
+              "start": 4825,
+              "duration": 373,
+              "name": "self"
+            }
+          ],
+          "events": [
+            {
+              "start": 4806,
+              "duration": 448,
+              "name": "pointerover",
+              "interactionId": 0
+            },
+            {
+              "start": 4806,
+              "duration": 448,
+              "name": "pointerenter",
+              "interactionId": 0
+            },
+            {
+              "start": 4806,
+              "duration": 448,
+              "name": "pointerenter",
+              "interactionId": 0
+            },
+            {
+              "start": 4806,
+              "duration": 448,
+              "name": "pointerenter",
+              "interactionId": 0
+            },
+            {
+              "start": 4806,
+              "duration": 448,
+              "name": "pointerenter",
+              "interactionId": 0
+            },
+            {
+              "start": 4806,
+              "duration": 448,
+              "name": "pointerenter",
+              "interactionId": 0
+            },
+            {
+              "start": 4806,
+              "duration": 448,
+              "name": "pointerenter",
+              "interactionId": 0
+            },
+            {
+              "start": 4806,
+              "duration": 448,
+              "name": "pointerenter",
+              "interactionId": 0
+            },
+            {
+              "start": 4806,
+              "duration": 448,
+              "name": "pointerenter",
+              "interactionId": 0
+            },
+            {
+              "start": 4806,
+              "duration": 448,
+              "name": "pointerenter",
+              "interactionId": 0
+            },
+            {
+              "start": 4806,
+              "duration": 448,
+              "name": "mouseover",
+              "interactionId": 0
+            },
+            {
+              "start": 4806.20000000298,
+              "duration": 448,
+              "name": "pointerdown",
+              "interactionId": 4212
+            },
+            {
+              "start": 4806.20000000298,
+              "duration": 448,
+              "name": "mousedown",
+              "interactionId": 0
+            },
+            {
+              "start": 4806.4000000059605,
+              "duration": 448,
+              "name": "pointerup",
+              "interactionId": 4212
+            },
+            {
+              "start": 4806.4000000059605,
+              "duration": 448,
+              "name": "mouseup",
+              "interactionId": 0
+            },
+            {
+              "start": 4806.4000000059605,
+              "duration": 448,
+              "name": "click",
+              "interactionId": 4212
+            },
+            {
+              "start": 5199.29999999702,
+              "duration": 56,
+              "name": "pointerout",
+              "interactionId": 0
+            },
+            {
+              "start": 5199.29999999702,
+              "duration": 56,
+              "name": "pointerleave",
+              "interactionId": 0
+            },
+            {
+              "start": 5199.29999999702,
+              "duration": 56,
+              "name": "pointerleave",
+              "interactionId": 0
+            },
+            {
+              "start": 5199.29999999702,
+              "duration": 56,
+              "name": "pointerleave",
+              "interactionId": 0
+            },
+            {
+              "start": 5199.29999999702,
+              "duration": 56,
+              "name": "pointerleave",
+              "interactionId": 0
+            },
+            {
+              "start": 5199.29999999702,
+              "duration": 56,
+              "name": "pointerleave",
+              "interactionId": 0
+            },
+            {
+              "start": 5199.29999999702,
+              "duration": 56,
+              "name": "pointerover",
+              "interactionId": 0
+            },
+            {
+              "start": 5199.29999999702,
+              "duration": 56,
+              "name": "pointerenter",
+              "interactionId": 0
+            },
+            {
+              "start": 5199.29999999702,
+              "duration": 56,
+              "name": "pointerenter",
+              "interactionId": 0
+            },
+            {
+              "start": 5199.29999999702,
+              "duration": 56,
+              "name": "pointerenter",
+              "interactionId": 0
+            },
+            {
+              "start": 5199.29999999702,
+              "duration": 56,
+              "name": "pointerenter",
+              "interactionId": 0
+            },
+            {
+              "start": 5199.29999999702,
+              "duration": 56,
+              "name": "pointerenter",
+              "interactionId": 0
+            },
+            {
+              "start": 5199.29999999702,
+              "duration": 56,
+              "name": "pointerenter",
+              "interactionId": 0
+            },
+            {
+              "start": 5199.29999999702,
+              "duration": 56,
+              "name": "pointerenter",
+              "interactionId": 0
+            },
+            {
+              "start": 5199.29999999702,
+              "duration": 56,
+              "name": "mouseout",
+              "interactionId": 0
+            },
+            {
+              "start": 5199.29999999702,
+              "duration": 56,
+              "name": "mouseover",
+              "interactionId": 0
+            }
+          ],
+          "cls": 0,
+          "tbt": 2499,
+          "waterfall": [
+            {
+              "path": "/_next/static/media/inter_cyrillic_wght_normal.p.2cxlyxah-fd35.woff2",
+              "from": "link",
+              "start": 239,
+              "duration": 584,
+              "transfer": 19048,
+              "encoded": 18748
+            },
+            {
+              "path": "/_next/static/chunks/24lb5ctorcphi.css",
+              "from": "link",
+              "start": 243,
+              "duration": 270,
+              "transfer": 5901,
+              "encoded": 5601
+            },
+            {
+              "path": "/_next/static/chunks/1yao06bulhi7y.js",
+              "from": "link",
+              "start": 245,
+              "duration": 392,
+              "transfer": 7762,
+              "encoded": 7462
+            },
+            {
+              "path": "/_next/static/chunks/06u3fo34cc4ga.js",
+              "from": "script",
+              "start": 246,
+              "duration": 1580,
+              "transfer": 72490,
+              "encoded": 72190
+            },
+            {
+              "path": "/_next/static/chunks/3b7hjlakse058.js",
+              "from": "script",
+              "start": 247,
+              "duration": 1439,
+              "transfer": 49797,
+              "encoded": 49497
+            },
+            {
+              "path": "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+              "from": "script",
+              "start": 248,
+              "duration": 543,
+              "transfer": 4465,
+              "encoded": 4165
+            },
+            {
+              "path": "/_next/static/chunks/12zzghlqdi8c5.js",
+              "from": "script",
+              "start": 250,
+              "duration": 619,
+              "transfer": 3815,
+              "encoded": 3515
+            },
+            {
+              "path": "/_next/static/chunks/136ijbc4fk6zr.js",
+              "from": "script",
+              "start": 252,
+              "duration": 932,
+              "transfer": 9349,
+              "encoded": 9049
+            },
+            {
+              "path": "/_next/image?url=%2Fmedia%2Fbrand.webp&w=384&q=75",
+              "from": "img",
+              "start": 253,
+              "duration": 853,
+              "transfer": 4598,
+              "encoded": 4298
+            },
+            {
+              "path": "/_next/image?url=%2Fmedia%2Fh1.webp&w=750&q=75",
+              "from": "img",
+              "start": 253,
+              "duration": 1401,
+              "transfer": 24274,
+              "encoded": 23974
+            },
+            {
+              "path": "/_next/image?url=%2Fmedia%2Fhero-shadow.webp&w=384&q=75",
+              "from": "img",
+              "start": 254,
+              "duration": 1116,
+              "transfer": 5428,
+              "encoded": 5128
+            },
+            {
+              "path": "/media/hero-fit-v15-640.webp",
+              "from": "link",
+              "start": 260,
+              "duration": 1379,
+              "transfer": 49780,
+              "encoded": 49480
+            },
+            {
+              "path": "/_next/image?url=%2Fmedia%2Folive.webp&w=384&q=75",
+              "from": "img",
+              "start": 262,
+              "duration": 1470,
+              "transfer": 17892,
+              "encoded": 17592
+            },
+            {
+              "path": "/_next/static/media/inter_latin_wght_normal-s.0gsaq8ukbf34m.woff2",
+              "from": "css",
+              "start": 2076,
+              "duration": 1400,
+              "transfer": 48556,
+              "encoded": 48256
+            },
+            {
+              "path": "/_next/image?url=%2Fmedia%2Fh2.webp&w=640&q=75",
+              "from": "img",
+              "start": 2728,
+              "duration": 560,
+              "transfer": 24392,
+              "encoded": 24092
+            },
+            {
+              "path": "/_next/image?url=%2Fmedia%2Fcase-before.webp&w=384&q=75",
+              "from": "img",
+              "start": 2728,
+              "duration": 264,
+              "transfer": 5320,
+              "encoded": 5020
+            },
+            {
+              "path": "/_next/image?url=%2Fmedia%2Fcase-after.webp&w=384&q=75",
+              "from": "img",
+              "start": 2737,
+              "duration": 287,
+              "transfer": 4654,
+              "encoded": 4354
+            },
+            {
+              "path": "/_next/image?url=%2Fmedia%2Fsofa.webp&w=750&q=75",
+              "from": "img",
+              "start": 2740,
+              "duration": 376,
+              "transfer": 9326,
+              "encoded": 9026
+            },
+            {
+              "path": "/_next/image?url=%2Fmedia%2Farmchair.webp&w=750&q=75",
+              "from": "img",
+              "start": 2745,
+              "duration": 450,
+              "transfer": 12906,
+              "encoded": 12606
+            },
+            {
+              "path": "/_next/image?url=%2Fmedia%2Fchair.webp&w=750&q=75",
+              "from": "img",
+              "start": 2753,
+              "duration": 411,
+              "transfer": 11312,
+              "encoded": 11012
+            },
+            {
+              "path": "/icon.png?icon.3-ol-2b156haw.png",
+              "from": "other",
+              "start": 4293,
+              "duration": 164,
+              "transfer": 3327,
+              "encoded": 3027
+            },
+            {
+              "path": "/icon.png?icon.3-ol-2b156haw.png",
+              "from": "other",
+              "start": 5254,
+              "duration": 160,
+              "transfer": 3327,
+              "encoded": 3027
+            }
+          ],
+          "priorities": [
+            {
+              "url": "/media/brand.webp",
+              "priority": "Low"
+            },
+            {
+              "url": "/media/h1.webp",
+              "priority": "Low"
+            },
+            {
+              "url": "/media/hero-shadow.webp",
+              "priority": "Low"
+            },
+            {
+              "url": "/media/hero-fit-v15-640.webp",
+              "priority": "High"
+            },
+            {
+              "url": "/media/olive.webp",
+              "priority": "Low"
+            },
+            {
+              "url": "/media/h2.webp",
+              "priority": "Low"
+            },
+            {
+              "url": "/media/case-before.webp",
+              "priority": "Low"
+            },
+            {
+              "url": "/media/case-after.webp",
+              "priority": "Low"
+            },
+            {
+              "url": "/media/sofa.webp",
+              "priority": "Low"
+            },
+            {
+              "url": "/media/armchair.webp",
+              "priority": "Low"
+            },
+            {
+              "url": "/media/chair.webp",
+              "priority": "Low"
+            }
+          ],
+          "chromeMetrics": [
+            {
+              "name": "LayoutCount",
+              "value": 6
+            },
+            {
+              "name": "ScriptDuration",
+              "value": 0.77194
+            },
+            {
+              "name": "TaskDuration",
+              "value": 5.006532
+            },
+            {
+              "name": "JSHeapUsedSize",
+              "value": 5260104
+            }
+          ]
+        },
+        {
+          "cache": "warm",
+          "lcp": {
+            "time": 692,
+            "size": 90132,
+            "url": "http://127.0.0.1:3046/media/hero-fit-v15-640.webp",
+            "element": ""
+          },
+          "shift": [],
+          "tasks": [
+            {
+              "start": 365.8999999910593,
+              "duration": 71,
+              "name": "self"
+            },
+            {
+              "start": 458.5,
+              "duration": 66,
+              "name": "self"
+            },
+            {
+              "start": 709.3999999910593,
+              "duration": 55,
+              "name": "self"
+            },
+            {
+              "start": 1046.2999999970198,
+              "duration": 56,
+              "name": "self"
+            },
+            {
+              "start": 2150,
+              "duration": 71,
+              "name": "self"
+            }
+          ],
+          "events": [
+            {
+              "start": 2127.5999999940395,
+              "duration": 112,
+              "name": "pointerover",
+              "interactionId": 0
+            },
+            {
+              "start": 2127.5999999940395,
+              "duration": 112,
+              "name": "pointerenter",
+              "interactionId": 0
+            },
+            {
+              "start": 2127.5999999940395,
+              "duration": 112,
+              "name": "pointerenter",
+              "interactionId": 0
+            },
+            {
+              "start": 2127.5999999940395,
+              "duration": 112,
+              "name": "pointerenter",
+              "interactionId": 0
+            },
+            {
+              "start": 2127.5999999940395,
+              "duration": 112,
+              "name": "pointerenter",
+              "interactionId": 0
+            },
+            {
+              "start": 2127.5999999940395,
+              "duration": 112,
+              "name": "pointerenter",
+              "interactionId": 0
+            },
+            {
+              "start": 2127.5999999940395,
+              "duration": 112,
+              "name": "pointerenter",
+              "interactionId": 0
+            },
+            {
+              "start": 2127.5999999940395,
+              "duration": 112,
+              "name": "pointerenter",
+              "interactionId": 0
+            },
+            {
+              "start": 2127.5999999940395,
+              "duration": 112,
+              "name": "pointerenter",
+              "interactionId": 0
+            },
+            {
+              "start": 2127.5999999940395,
+              "duration": 112,
+              "name": "pointerenter",
+              "interactionId": 0
+            },
+            {
+              "start": 2127.5999999940395,
+              "duration": 112,
+              "name": "mouseover",
+              "interactionId": 0
+            },
+            {
+              "start": 2127.7999999970198,
+              "duration": 112,
+              "name": "pointerdown",
+              "interactionId": 8324
+            },
+            {
+              "start": 2127.7999999970198,
+              "duration": 112,
+              "name": "mousedown",
+              "interactionId": 0
+            },
+            {
+              "start": 2128,
+              "duration": 112,
+              "name": "pointerup",
+              "interactionId": 8324
+            },
+            {
+              "start": 2128,
+              "duration": 112,
+              "name": "mouseup",
+              "interactionId": 0
+            },
+            {
+              "start": 2128,
+              "duration": 112,
+              "name": "click",
+              "interactionId": 8324
+            },
+            {
+              "start": 2200.0999999940395,
+              "duration": 40,
+              "name": "pointerout",
+              "interactionId": 0
+            },
+            {
+              "start": 2200.0999999940395,
+              "duration": 40,
+              "name": "pointerleave",
+              "interactionId": 0
+            },
+            {
+              "start": 2200.0999999940395,
+              "duration": 40,
+              "name": "pointerleave",
+              "interactionId": 0
+            },
+            {
+              "start": 2200.0999999940395,
+              "duration": 40,
+              "name": "pointerleave",
+              "interactionId": 0
+            },
+            {
+              "start": 2200.0999999940395,
+              "duration": 40,
+              "name": "pointerleave",
+              "interactionId": 0
+            },
+            {
+              "start": 2200.0999999940395,
+              "duration": 40,
+              "name": "pointerleave",
+              "interactionId": 0
+            },
+            {
+              "start": 2200.0999999940395,
+              "duration": 40,
+              "name": "pointerover",
+              "interactionId": 0
+            },
+            {
+              "start": 2200.0999999940395,
+              "duration": 40,
+              "name": "pointerenter",
+              "interactionId": 0
+            },
+            {
+              "start": 2200.0999999940395,
+              "duration": 40,
+              "name": "pointerenter",
+              "interactionId": 0
+            },
+            {
+              "start": 2200.0999999940395,
+              "duration": 40,
+              "name": "pointerenter",
+              "interactionId": 0
+            },
+            {
+              "start": 2200.0999999940395,
+              "duration": 40,
+              "name": "pointerenter",
+              "interactionId": 0
+            },
+            {
+              "start": 2200.0999999940395,
+              "duration": 40,
+              "name": "pointerenter",
+              "interactionId": 0
+            },
+            {
+              "start": 2200.0999999940395,
+              "duration": 40,
+              "name": "pointerenter",
+              "interactionId": 0
+            },
+            {
+              "start": 2200.0999999940395,
+              "duration": 40,
+              "name": "pointerenter",
+              "interactionId": 0
+            },
+            {
+              "start": 2200.0999999940395,
+              "duration": 40,
+              "name": "mouseout",
+              "interactionId": 0
+            },
+            {
+              "start": 2200.0999999940395,
+              "duration": 40,
+              "name": "mouseover",
+              "interactionId": 0
+            }
+          ],
+          "cls": 0,
+          "tbt": 69,
+          "waterfall": [
+            {
+              "path": "/_next/static/media/inter_cyrillic_wght_normal.p.2cxlyxah-fd35.woff2",
+              "from": "link",
+              "start": 259,
+              "duration": 0,
+              "transfer": 0,
+              "encoded": 18748
+            },
+            {
+              "path": "/_next/static/chunks/24lb5ctorcphi.css",
+              "from": "link",
+              "start": 261,
+              "duration": 0,
+              "transfer": 0,
+              "encoded": 5601
+            },
+            {
+              "path": "/_next/static/chunks/1yao06bulhi7y.js",
+              "from": "link",
+              "start": 262,
+              "duration": 0,
+              "transfer": 0,
+              "encoded": 7462
+            },
+            {
+              "path": "/_next/static/chunks/06u3fo34cc4ga.js",
+              "from": "script",
+              "start": 264,
+              "duration": 0,
+              "transfer": 0,
+              "encoded": 72190
+            },
+            {
+              "path": "/_next/static/chunks/3b7hjlakse058.js",
+              "from": "script",
+              "start": 265,
+              "duration": 0,
+              "transfer": 0,
+              "encoded": 49497
+            },
+            {
+              "path": "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+              "from": "script",
+              "start": 267,
+              "duration": 0,
+              "transfer": 0,
+              "encoded": 4165
+            },
+            {
+              "path": "/_next/static/chunks/12zzghlqdi8c5.js",
+              "from": "script",
+              "start": 269,
+              "duration": 0,
+              "transfer": 0,
+              "encoded": 3515
+            },
+            {
+              "path": "/_next/static/chunks/136ijbc4fk6zr.js",
+              "from": "script",
+              "start": 271,
+              "duration": 0,
+              "transfer": 0,
+              "encoded": 9049
+            },
+            {
+              "path": "/_next/image?url=%2Fmedia%2Fbrand.webp&w=384&q=75",
+              "from": "img",
+              "start": 275,
+              "duration": 0,
+              "transfer": 0,
+              "encoded": 4298
+            },
+            {
+              "path": "/_next/image?url=%2Fmedia%2Fh1.webp&w=750&q=75",
+              "from": "img",
+              "start": 278,
+              "duration": 0,
+              "transfer": 0,
+              "encoded": 23974
+            },
+            {
+              "path": "/_next/image?url=%2Fmedia%2Fhero-shadow.webp&w=384&q=75",
+              "from": "img",
+              "start": 281,
+              "duration": 0,
+              "transfer": 0,
+              "encoded": 5128
+            },
+            {
+              "path": "/media/hero-fit-v15-640.webp",
+              "from": "link",
+              "start": 283,
+              "duration": 146,
+              "transfer": 300,
+              "encoded": 0
+            },
+            {
+              "path": "/_next/image?url=%2Fmedia%2Folive.webp&w=384&q=75",
+              "from": "img",
+              "start": 288,
+              "duration": 0,
+              "transfer": 0,
+              "encoded": 17592
+            },
+            {
+              "path": "/_next/static/media/inter_latin_wght_normal-s.0gsaq8ukbf34m.woff2",
+              "from": "css",
+              "start": 446,
+              "duration": 0,
+              "transfer": 0,
+              "encoded": 48256
+            },
+            {
+              "path": "/_next/image?url=%2Fmedia%2Fh2.webp&w=640&q=75",
+              "from": "img",
+              "start": 620,
+              "duration": 0,
+              "transfer": 0,
+              "encoded": 24092
+            },
+            {
+              "path": "/_next/image?url=%2Fmedia%2Fcase-before.webp&w=384&q=75",
+              "from": "img",
+              "start": 678,
+              "duration": 0,
+              "transfer": 0,
+              "encoded": 5020
+            },
+            {
+              "path": "/_next/image?url=%2Fmedia%2Fcase-after.webp&w=384&q=75",
+              "from": "img",
+              "start": 682,
+              "duration": 0,
+              "transfer": 0,
+              "encoded": 4354
+            },
+            {
+              "path": "/_next/image?url=%2Fmedia%2Fsofa.webp&w=750&q=75",
+              "from": "img",
+              "start": 704,
+              "duration": 0,
+              "transfer": 0,
+              "encoded": 9026
+            },
+            {
+              "path": "/_next/image?url=%2Fmedia%2Farmchair.webp&w=750&q=75",
+              "from": "img",
+              "start": 708,
+              "duration": 0,
+              "transfer": 0,
+              "encoded": 12606
+            },
+            {
+              "path": "/_next/image?url=%2Fmedia%2Fchair.webp&w=750&q=75",
+              "from": "img",
+              "start": 790,
+              "duration": 0,
+              "transfer": 0,
+              "encoded": 11012
+            },
+            {
+              "path": "/icon.png?icon.3-ol-2b156haw.png",
+              "from": "other",
+              "start": 1138,
+              "duration": 149,
+              "transfer": 3327,
+              "encoded": 3027
+            },
+            {
+              "path": "/icon.png?icon.3-ol-2b156haw.png",
+              "from": "other",
+              "start": 2231,
+              "duration": 154,
+              "transfer": 3327,
+              "encoded": 3027
+            }
+          ],
+          "priorities": [
+            {
+              "url": "/media/brand.webp",
+              "priority": "Low"
+            },
+            {
+              "url": "/media/h1.webp",
+              "priority": "Low"
+            },
+            {
+              "url": "/media/hero-shadow.webp",
+              "priority": "Low"
+            },
+            {
+              "url": "/media/hero-fit-v15-640.webp",
+              "priority": "High"
+            },
+            {
+              "url": "/media/olive.webp",
+              "priority": "Low"
+            },
+            {
+              "url": "/media/h2.webp",
+              "priority": "Low"
+            },
+            {
+              "url": "/media/case-before.webp",
+              "priority": "Low"
+            },
+            {
+              "url": "/media/case-after.webp",
+              "priority": "Low"
+            },
+            {
+              "url": "/media/sofa.webp",
+              "priority": "Low"
+            },
+            {
+              "url": "/media/armchair.webp",
+              "priority": "Low"
+            },
+            {
+              "url": "/media/chair.webp",
+              "priority": "Low"
+            }
+          ],
+          "chromeMetrics": [
+            {
+              "name": "LayoutCount",
+              "value": 10
+            },
+            {
+              "name": "ScriptDuration",
+              "value": 0.262895
+            },
+            {
+              "name": "TaskDuration",
+              "value": 1.621644
+            },
+            {
+              "name": "JSHeapUsedSize",
+              "value": 7488376
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

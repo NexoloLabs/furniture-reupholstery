@@ -1,0 +1,482 @@
+{
+  "browser": "158.0.8127.108",
+  "conditions": "Cold browser cache, 150ms latency, 1.6 Mbit/s down, 0.75 Mbit/s up, no CPU throttling, no scroll",
+  "profiles": [
+    {
+      "width": 1440,
+      "entryLcp": 2256,
+      "fonts": [
+        {
+          "family": "cyrillic",
+          "status": "loaded"
+        },
+        {
+          "family": "latin",
+          "status": "loaded"
+        },
+        {
+          "family": "latin Fallback",
+          "status": "loaded"
+        }
+      ],
+      "rows": [
+        {
+          "name": "/_next/static/media/inter_cyrillic_wght_normal.p.2cxlyxah-fd35.woff2",
+          "role": "other",
+          "initialPriority": "High",
+          "initiator": "link",
+          "start": 183,
+          "end": 771,
+          "bytes": 19048
+        },
+        {
+          "name": "/_next/static/chunks/1k1ah3hfu4ejg.css",
+          "role": "other",
+          "initialPriority": "VeryHigh",
+          "initiator": "link",
+          "start": 184,
+          "end": 502,
+          "bytes": 6060
+        },
+        {
+          "name": "/_next/static/chunks/1yao06bulhi7y.js",
+          "role": "other",
+          "initialPriority": "Low",
+          "initiator": "link",
+          "start": 184,
+          "end": 550,
+          "bytes": 7762
+        },
+        {
+          "name": "/media/brand.webp",
+          "role": "initial",
+          "initialPriority": "Low",
+          "initiator": "img",
+          "start": 184,
+          "end": 1051,
+          "bytes": 2794
+        },
+        {
+          "name": "/media/h1.webp",
+          "role": "initial",
+          "initialPriority": "High",
+          "initiator": "link",
+          "start": 184,
+          "end": 2236,
+          "bytes": 68580
+        },
+        {
+          "name": "/media/hero-shadow.webp",
+          "role": "initial",
+          "initialPriority": "Low",
+          "initiator": "img",
+          "start": 184,
+          "end": 1705,
+          "bytes": 16468
+        },
+        {
+          "name": "/media/hero.webp",
+          "role": "initial",
+          "initialPriority": "Low",
+          "initiator": "img",
+          "start": 184,
+          "end": 3485,
+          "bytes": 91160
+        },
+        {
+          "name": "/media/boucle-macro.webp",
+          "role": "initial",
+          "initialPriority": "Low",
+          "initiator": "img",
+          "start": 185,
+          "end": 2346,
+          "bytes": 20094
+        },
+        {
+          "name": "/media/hero-terracotta.webp",
+          "role": "variant",
+          "initialPriority": "Low",
+          "initiator": "img",
+          "start": 662,
+          "end": 3219,
+          "bytes": 37310
+        },
+        {
+          "name": "/media/hero-olive.webp",
+          "role": "variant",
+          "initialPriority": "Low",
+          "initiator": "img",
+          "start": 662,
+          "end": 3624,
+          "bytes": 88498
+        },
+        {
+          "name": "/media/olive-macro.webp",
+          "role": "variant",
+          "initialPriority": "Low",
+          "initiator": "img",
+          "start": 662,
+          "end": 2628,
+          "bytes": 7634
+        },
+        {
+          "name": "/media/terracotta-macro.webp",
+          "role": "variant",
+          "initialPriority": "Low",
+          "initiator": "img",
+          "start": 662,
+          "end": 2660,
+          "bytes": 7196
+        },
+        {
+          "name": "/media/h2.webp",
+          "role": "other",
+          "initialPriority": "Low",
+          "initiator": "img",
+          "start": 662,
+          "end": 3189,
+          "bytes": 24392
+        },
+        {
+          "name": "/media/case-before.webp",
+          "role": "other",
+          "initialPriority": "Low",
+          "initiator": "img",
+          "start": 662,
+          "end": 3157,
+          "bytes": 13230
+        },
+        {
+          "name": "/media/case-after.webp",
+          "role": "other",
+          "initialPriority": "Low",
+          "initiator": "img",
+          "start": 663,
+          "end": 3126,
+          "bytes": 10028
+        },
+        {
+          "name": "/media/sofa.webp",
+          "role": "other",
+          "initialPriority": "Low",
+          "initiator": "img",
+          "start": 663,
+          "end": 3422,
+          "bytes": 6630
+        },
+        {
+          "name": "/media/armchair.webp",
+          "role": "other",
+          "initialPriority": "Low",
+          "initiator": "img",
+          "start": 663,
+          "end": 3532,
+          "bytes": 9262
+        },
+        {
+          "name": "/media/chair.webp",
+          "role": "other",
+          "initialPriority": "Low",
+          "initiator": "img",
+          "start": 663,
+          "end": 3547,
+          "bytes": 8936
+        },
+        {
+          "name": "/_next/static/media/inter_latin_wght_normal-s.0gsaq8ukbf34m.woff2",
+          "role": "other",
+          "initialPriority": "VeryHigh",
+          "initiator": "css",
+          "start": 784,
+          "end": 2299,
+          "bytes": 48556
+        }
+      ],
+      "sources": [
+        {
+          "name": "/media/brand.webp",
+          "role": "initial",
+          "naturalWidth": 216
+        },
+        {
+          "name": "/media/h1.webp",
+          "role": "initial",
+          "naturalWidth": 1080
+        },
+        {
+          "name": "/media/hero-shadow.webp",
+          "role": "initial",
+          "naturalWidth": 691
+        },
+        {
+          "name": "/media/hero.webp",
+          "role": "initial",
+          "naturalWidth": 763
+        },
+        {
+          "name": "/media/hero-olive.webp",
+          "role": "variant",
+          "naturalWidth": 763
+        },
+        {
+          "name": "/media/hero-terracotta.webp",
+          "role": "variant",
+          "naturalWidth": 763
+        },
+        {
+          "name": "/media/boucle-macro.webp",
+          "role": "initial",
+          "naturalWidth": 316
+        },
+        {
+          "name": "/media/olive-macro.webp",
+          "role": "variant",
+          "naturalWidth": 316
+        },
+        {
+          "name": "/media/terracotta-macro.webp",
+          "role": "variant",
+          "naturalWidth": 316
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "entryLcp": 2040,
+      "fonts": [
+        {
+          "family": "cyrillic",
+          "status": "loaded"
+        },
+        {
+          "family": "latin",
+          "status": "loaded"
+        },
+        {
+          "family": "latin Fallback",
+          "status": "loaded"
+        }
+      ],
+      "rows": [
+        {
+          "name": "/_next/static/media/inter_cyrillic_wght_normal.p.2cxlyxah-fd35.woff2",
+          "role": "other",
+          "initialPriority": "High",
+          "initiator": "link",
+          "start": 183,
+          "end": 808,
+          "bytes": 19048
+        },
+        {
+          "name": "/_next/static/chunks/1k1ah3hfu4ejg.css",
+          "role": "other",
+          "initialPriority": "VeryHigh",
+          "initiator": "link",
+          "start": 184,
+          "end": 531,
+          "bytes": 6060
+        },
+        {
+          "name": "/_next/static/chunks/1yao06bulhi7y.js",
+          "role": "other",
+          "initialPriority": "Low",
+          "initiator": "link",
+          "start": 184,
+          "end": 591,
+          "bytes": 7762
+        },
+        {
+          "name": "/media/brand.webp",
+          "role": "initial",
+          "initialPriority": "Low",
+          "initiator": "img",
+          "start": 184,
+          "end": 1320,
+          "bytes": 9852
+        },
+        {
+          "name": "/media/h1.webp",
+          "role": "initial",
+          "initialPriority": "Low",
+          "initiator": "img",
+          "start": 184,
+          "end": 2427,
+          "bytes": 39978
+        },
+        {
+          "name": "/media/hero-shadow.webp",
+          "role": "initial",
+          "initialPriority": "Low",
+          "initiator": "img",
+          "start": 184,
+          "end": 1852,
+          "bytes": 12602
+        },
+        {
+          "name": "/media/hero-fit-v15-768.webp",
+          "role": "initial",
+          "initialPriority": "High",
+          "initiator": "link",
+          "start": 184,
+          "end": 2006,
+          "bytes": 66802
+        },
+        {
+          "name": "/media/boucle-macro.webp",
+          "role": "initial",
+          "initialPriority": "Low",
+          "initiator": "img",
+          "start": 185,
+          "end": 2941,
+          "bytes": 43010
+        },
+        {
+          "name": "/media/hero-olive.webp",
+          "role": "variant",
+          "initialPriority": "Low",
+          "initiator": "img",
+          "start": 665,
+          "end": 4304,
+          "bytes": 148984
+        },
+        {
+          "name": "/media/olive-macro.webp",
+          "role": "variant",
+          "initialPriority": "Low",
+          "initiator": "img",
+          "start": 665,
+          "end": 3020,
+          "bytes": 25122
+        },
+        {
+          "name": "/media/hero-terracotta.webp",
+          "role": "variant",
+          "initialPriority": "Low",
+          "initiator": "img",
+          "start": 665,
+          "end": 3646,
+          "bytes": 59976
+        },
+        {
+          "name": "/media/terracotta-macro.webp",
+          "role": "variant",
+          "initialPriority": "Low",
+          "initiator": "img",
+          "start": 666,
+          "end": 3024,
+          "bytes": 20052
+        },
+        {
+          "name": "/media/h2.webp",
+          "role": "other",
+          "initialPriority": "Low",
+          "initiator": "img",
+          "start": 666,
+          "end": 3410,
+          "bytes": 30042
+        },
+        {
+          "name": "/media/case-before.webp",
+          "role": "other",
+          "initialPriority": "Low",
+          "initiator": "img",
+          "start": 666,
+          "end": 3457,
+          "bytes": 13230
+        },
+        {
+          "name": "/media/case-after.webp",
+          "role": "other",
+          "initialPriority": "Low",
+          "initiator": "img",
+          "start": 666,
+          "end": 3458,
+          "bytes": 10028
+        },
+        {
+          "name": "/media/sofa.webp",
+          "role": "other",
+          "initialPriority": "Low",
+          "initiator": "img",
+          "start": 666,
+          "end": 3693,
+          "bytes": 21068
+        },
+        {
+          "name": "/media/armchair.webp",
+          "role": "other",
+          "initialPriority": "Low",
+          "initiator": "img",
+          "start": 666,
+          "end": 4006,
+          "bytes": 28076
+        },
+        {
+          "name": "/media/chair.webp",
+          "role": "other",
+          "initialPriority": "Low",
+          "initiator": "img",
+          "start": 666,
+          "end": 3942,
+          "bytes": 18576
+        },
+        {
+          "name": "/_next/static/media/inter_latin_wght_normal-s.0gsaq8ukbf34m.woff2",
+          "role": "other",
+          "initialPriority": "VeryHigh",
+          "initiator": "css",
+          "start": 820,
+          "end": 2302,
+          "bytes": 48556
+        }
+      ],
+      "sources": [
+        {
+          "name": "/media/brand.webp",
+          "role": "initial",
+          "naturalWidth": 146
+        },
+        {
+          "name": "/media/h1.webp",
+          "role": "initial",
+          "naturalWidth": 351
+        },
+        {
+          "name": "/media/hero-shadow.webp",
+          "role": "initial",
+          "naturalWidth": 179
+        },
+        {
+          "name": "/media/hero-fit-v15-768.webp",
+          "role": "initial",
+          "naturalWidth": 315
+        },
+        {
+          "name": "/media/hero-olive.webp",
+          "role": "variant",
+          "naturalWidth": 315
+        },
+        {
+          "name": "/media/hero-terracotta.webp",
+          "role": "variant",
+          "naturalWidth": 315
+        },
+        {
+          "name": "/media/boucle-macro.webp",
+          "role": "initial",
+          "naturalWidth": 132
+        },
+        {
+          "name": "/media/olive-macro.webp",
+          "role": "variant",
+          "naturalWidth": 132
+        },
+        {
+          "name": "/media/terracotta-macro.webp",
+          "role": "variant",
+          "naturalWidth": 132
+        }
+      ]
+    }
+  ]
+}

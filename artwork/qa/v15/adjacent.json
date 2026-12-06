@@ -1,0 +1,1162 @@
+[
+  {
+    "width": 700,
+    "height": 840,
+    "outside": [],
+    "ctaAction": true,
+    "geometry": {
+      "scrollY": 0,
+      "width": 700,
+      "height": 840,
+      "scrollWidth": 700,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 700,
+        "height": 68.875,
+        "right": 700,
+        "bottom": 68.875
+      },
+      "hero": {
+        "x": 0,
+        "y": 68.875,
+        "width": 700,
+        "height": 736.859375,
+        "right": 700,
+        "bottom": 805.734375
+      },
+      "brand": {
+        "x": 37.09375,
+        "y": 17.9375,
+        "width": 146,
+        "height": 33,
+        "right": 183.09375,
+        "bottom": 50.9375
+      },
+      "nav": {
+        "x": 581.265625,
+        "y": 14.84375,
+        "width": 81.625,
+        "height": 39.1875,
+        "right": 662.890625,
+        "bottom": 54.03125
+      },
+      "heading": {
+        "x": 37.09375,
+        "y": 80.875,
+        "width": 625.796875,
+        "height": 179.125,
+        "right": 662.890625,
+        "bottom": 260
+      },
+      "mainArt": {
+        "x": 108.0625,
+        "y": 259,
+        "width": 483.859375,
+        "height": 359.34375,
+        "right": 591.921875,
+        "bottom": 618.34375
+      },
+      "swatch": {
+        "x": 482.890625,
+        "y": 629.34375,
+        "width": 180,
+        "height": 152.390625,
+        "right": 662.890625,
+        "bottom": 781.734375
+      },
+      "supportingCopy": {
+        "x": 37.09375,
+        "y": 629.34375,
+        "width": 348.734375,
+        "height": 137.546875,
+        "right": 385.828125,
+        "bottom": 766.890625
+      },
+      "cta": {
+        "x": 37.09375,
+        "y": 723.109375,
+        "width": 153.21875,
+        "height": 43.78125,
+        "right": 190.3125,
+        "bottom": 766.890625
+      },
+      "ctaHit": true
+    },
+    "composition": {
+      "leftInset": 37.1,
+      "rightInset": 37.1,
+      "chairVisibleX": [
+        0.159,
+        0.84
+      ],
+      "silhouetteCenterX": 0.486,
+      "alphaSilhouetteCoveredByCard": 0,
+      "chairClearanceAtCta": null
+    },
+    "overlap": {
+      "upper": {
+        "glyphPx": 36358,
+        "hiddenPx": 0
+      },
+      "lower": {
+        "glyphPx": 21361,
+        "hiddenPx": 0
+      },
+      "bounds": null
+    },
+    "support": [
+      {
+        "index": 0,
+        "feet": [
+          [
+            398,
+            288
+          ],
+          [
+            451,
+            316
+          ],
+          [
+            484,
+            275
+          ],
+          [
+            546,
+            300
+          ]
+        ],
+        "shadowNearFoot": [
+          74,
+          17,
+          73,
+          77
+        ]
+      },
+      {
+        "index": 1,
+        "feet": [
+          [
+            286,
+            309
+          ],
+          [
+            345,
+            340
+          ],
+          [
+            383,
+            295
+          ],
+          [
+            452,
+            323
+          ]
+        ],
+        "shadowNearFoot": [
+          100,
+          120,
+          99,
+          117
+        ]
+      },
+      {
+        "index": 2,
+        "feet": [
+          [
+            136,
+            334
+          ],
+          [
+            203,
+            369
+          ],
+          [
+            245,
+            318
+          ],
+          [
+            323,
+            350
+          ]
+        ],
+        "shadowNearFoot": [
+          95,
+          106,
+          82,
+          102
+        ]
+      }
+    ]
+  },
+  {
+    "width": 701,
+    "height": 840,
+    "outside": [],
+    "ctaAction": true,
+    "geometry": {
+      "scrollY": 0,
+      "width": 701,
+      "height": 840,
+      "scrollWidth": 701,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 701,
+        "height": 68.875,
+        "right": 701,
+        "bottom": 68.875
+      },
+      "hero": {
+        "x": 0,
+        "y": 68.875,
+        "width": 701,
+        "height": 565,
+        "right": 701,
+        "bottom": 633.875
+      },
+      "brand": {
+        "x": 37.15625,
+        "y": 17.9375,
+        "width": 146,
+        "height": 33,
+        "right": 183.15625,
+        "bottom": 50.9375
+      },
+      "nav": {
+        "x": 582.21875,
+        "y": 14.84375,
+        "width": 81.625,
+        "height": 39.1875,
+        "right": 663.84375,
+        "bottom": 54.03125
+      },
+      "heading": {
+        "x": 37.15625,
+        "y": 89.03125,
+        "width": 620.40625,
+        "height": 177.578125,
+        "right": 657.5625,
+        "bottom": 266.609375
+      },
+      "mainArt": {
+        "x": 227.15625,
+        "y": 279.546875,
+        "width": 438.671875,
+        "height": 325.78125,
+        "right": 665.828125,
+        "bottom": 605.328125
+      },
+      "swatch": {
+        "x": 500.90625,
+        "y": 358.5,
+        "width": 162.9375,
+        "height": 168.03125,
+        "right": 663.84375,
+        "bottom": 526.53125
+      },
+      "supportingCopy": {
+        "x": 37.15625,
+        "y": 425.96875,
+        "width": 162.9375,
+        "height": 128.8125,
+        "right": 200.09375,
+        "bottom": 554.78125
+      },
+      "cta": {
+        "x": 37.15625,
+        "y": 508.578125,
+        "width": 162.9375,
+        "height": 46.203125,
+        "right": 200.09375,
+        "bottom": 554.78125
+      },
+      "ctaHit": true
+    },
+    "composition": {
+      "leftInset": 37.2,
+      "rightInset": 37.2,
+      "chairVisibleX": [
+        0.324,
+        0.949
+      ],
+      "silhouetteCenterX": 0.591,
+      "alphaSilhouetteCoveredByCard": 27185,
+      "chairClearanceAtCta": 27.1
+    },
+    "overlap": {
+      "upper": {
+        "glyphPx": 35641,
+        "hiddenPx": 0
+      },
+      "lower": {
+        "glyphPx": 20939,
+        "hiddenPx": 0
+      },
+      "bounds": null
+    },
+    "support": [
+      {
+        "index": 0,
+        "feet": [
+          [
+            207,
+            150
+          ],
+          [
+            234,
+            164
+          ],
+          [
+            252,
+            143
+          ],
+          [
+            284,
+            156
+          ]
+        ],
+        "shadowNearFoot": [
+          68,
+          89,
+          53,
+          71
+        ]
+      },
+      {
+        "index": 1,
+        "feet": [
+          [
+            148,
+            161
+          ],
+          [
+            179,
+            177
+          ],
+          [
+            199,
+            153
+          ],
+          [
+            235,
+            168
+          ]
+        ],
+        "shadowNearFoot": [
+          94,
+          104,
+          74,
+          99
+        ]
+      },
+      {
+        "index": 2,
+        "feet": [
+          [
+            71,
+            174
+          ],
+          [
+            105,
+            192
+          ],
+          [
+            127,
+            165
+          ],
+          [
+            168,
+            182
+          ]
+        ],
+        "shadowNearFoot": [
+          78,
+          101,
+          79,
+          86
+        ]
+      }
+    ]
+  },
+  {
+    "width": 800,
+    "height": 900,
+    "outside": [],
+    "ctaAction": true,
+    "geometry": {
+      "scrollY": 0,
+      "width": 800,
+      "height": 900,
+      "scrollWidth": 800,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 800,
+        "height": 73.796875,
+        "right": 800,
+        "bottom": 73.796875
+      },
+      "hero": {
+        "x": 0,
+        "y": 73.796875,
+        "width": 800,
+        "height": 565,
+        "right": 800,
+        "bottom": 638.796875
+      },
+      "brand": {
+        "x": 42.40625,
+        "y": 20.390625,
+        "width": 146,
+        "height": 33,
+        "right": 188.40625,
+        "bottom": 53.390625
+      },
+      "nav": {
+        "x": 675.96875,
+        "y": 17.296875,
+        "width": 81.625,
+        "height": 39.1875,
+        "right": 757.59375,
+        "bottom": 56.484375
+      },
+      "heading": {
+        "x": 42.40625,
+        "y": 95.390625,
+        "width": 708.03125,
+        "height": 202.671875,
+        "right": 750.4375,
+        "bottom": 298.0625
+      },
+      "mainArt": {
+        "x": 249.609375,
+        "y": 273.28125,
+        "width": 450.96875,
+        "height": 334.921875,
+        "right": 700.578125,
+        "bottom": 608.203125
+      },
+      "swatch": {
+        "x": 571.65625,
+        "y": 347.890625,
+        "width": 185.9375,
+        "height": 183.5625,
+        "right": 757.59375,
+        "bottom": 531.453125
+      },
+      "supportingCopy": {
+        "x": 42.40625,
+        "y": 430.890625,
+        "width": 171.015625,
+        "height": 128.8125,
+        "right": 213.421875,
+        "bottom": 559.703125
+      },
+      "cta": {
+        "x": 42.40625,
+        "y": 513.5,
+        "width": 171.015625,
+        "height": 46.203125,
+        "right": 213.421875,
+        "bottom": 559.703125
+      },
+      "ctaHit": true
+    },
+    "composition": {
+      "leftInset": 42.4,
+      "rightInset": 42.4,
+      "chairVisibleX": [
+        0.312,
+        0.875
+      ],
+      "silhouetteCenterX": 0.556,
+      "alphaSilhouetteCoveredByCard": 23447,
+      "chairClearanceAtCta": 36.2
+    },
+    "overlap": {
+      "upper": {
+        "glyphPx": 46452,
+        "hiddenPx": 0
+      },
+      "lower": {
+        "glyphPx": 27246,
+        "hiddenPx": 2025
+      },
+      "bounds": [
+        0.339,
+        0.882,
+        0.599,
+        0.971
+      ]
+    },
+    "support": [
+      {
+        "index": 0,
+        "feet": [
+          [
+            236,
+            171
+          ],
+          [
+            267,
+            187
+          ],
+          [
+            287,
+            163
+          ],
+          [
+            324,
+            178
+          ]
+        ],
+        "shadowNearFoot": [
+          90,
+          85,
+          77,
+          78
+        ]
+      },
+      {
+        "index": 1,
+        "feet": [
+          [
+            169,
+            183
+          ],
+          [
+            205,
+            202
+          ],
+          [
+            227,
+            175
+          ],
+          [
+            268,
+            192
+          ]
+        ],
+        "shadowNearFoot": [
+          76,
+          99,
+          70,
+          81
+        ]
+      },
+      {
+        "index": 2,
+        "feet": [
+          [
+            81,
+            198
+          ],
+          [
+            120,
+            219
+          ],
+          [
+            145,
+            189
+          ],
+          [
+            191,
+            207
+          ]
+        ],
+        "shadowNearFoot": [
+          78,
+          101,
+          76,
+          84
+        ]
+      }
+    ]
+  },
+  {
+    "width": 801,
+    "height": 900,
+    "outside": [],
+    "ctaAction": true,
+    "geometry": {
+      "scrollY": 0,
+      "width": 801,
+      "height": 900,
+      "scrollWidth": 801,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 801,
+        "height": 73.796875,
+        "right": 801,
+        "bottom": 73.796875
+      },
+      "hero": {
+        "x": 0,
+        "y": 73.796875,
+        "width": 801,
+        "height": 565,
+        "right": 801,
+        "bottom": 638.796875
+      },
+      "brand": {
+        "x": 42.453125,
+        "y": 20.390625,
+        "width": 146,
+        "height": 33,
+        "right": 188.453125,
+        "bottom": 53.390625
+      },
+      "nav": {
+        "x": 249.828125,
+        "y": 27.390625,
+        "width": 301.34375,
+        "height": 19,
+        "right": 551.171875,
+        "bottom": 46.390625
+      },
+      "heading": {
+        "x": 42.453125,
+        "y": 95.390625,
+        "width": 708.921875,
+        "height": 202.921875,
+        "right": 751.375,
+        "bottom": 298.3125
+      },
+      "mainArt": {
+        "x": 257.453125,
+        "y": 265.25,
+        "width": 461.796875,
+        "height": 342.953125,
+        "right": 719.25,
+        "bottom": 608.203125
+      },
+      "swatch": {
+        "x": 572.375,
+        "y": 347.734375,
+        "width": 186.171875,
+        "height": 183.71875,
+        "right": 758.546875,
+        "bottom": 531.453125
+      },
+      "supportingCopy": {
+        "x": 42.453125,
+        "y": 413.75,
+        "width": 186.171875,
+        "height": 145.953125,
+        "right": 228.625,
+        "bottom": 559.703125
+      },
+      "cta": {
+        "x": 42.453125,
+        "y": 496.359375,
+        "width": 186.171875,
+        "height": 63.34375,
+        "right": 228.625,
+        "bottom": 559.703125
+      },
+      "ctaHit": true
+    },
+    "composition": {
+      "leftInset": 42.5,
+      "rightInset": 42.5,
+      "chairVisibleX": [
+        0.321,
+        0.897
+      ],
+      "silhouetteCenterX": 0.569,
+      "alphaSilhouetteCoveredByCard": 26921,
+      "chairClearanceAtCta": 28.8
+    },
+    "overlap": {
+      "upper": {
+        "glyphPx": 46457,
+        "hiddenPx": 0
+      },
+      "lower": {
+        "glyphPx": 27485,
+        "hiddenPx": 3254
+      },
+      "bounds": [
+        0.335,
+        0.843,
+        0.6,
+        0.971
+      ]
+    },
+    "support": [
+      {
+        "index": 0,
+        "feet": [
+          [
+            236,
+            171
+          ],
+          [
+            268,
+            187
+          ],
+          [
+            288,
+            163
+          ],
+          [
+            324,
+            178
+          ]
+        ],
+        "shadowNearFoot": [
+          90,
+          103,
+          78,
+          78
+        ]
+      },
+      {
+        "index": 1,
+        "feet": [
+          [
+            170,
+            184
+          ],
+          [
+            205,
+            202
+          ],
+          [
+            227,
+            175
+          ],
+          [
+            268,
+            192
+          ]
+        ],
+        "shadowNearFoot": [
+          96,
+          106,
+          76,
+          81
+        ]
+      },
+      {
+        "index": 2,
+        "feet": [
+          [
+            81,
+            198
+          ],
+          [
+            120,
+            219
+          ],
+          [
+            145,
+            189
+          ],
+          [
+            192,
+            208
+          ]
+        ],
+        "shadowNearFoot": [
+          99,
+          118,
+          90,
+          112
+        ]
+      }
+    ]
+  },
+  {
+    "width": 1599,
+    "height": 900,
+    "outside": [],
+    "ctaAction": true,
+    "geometry": {
+      "scrollY": 0,
+      "width": 1599,
+      "height": 900,
+      "scrollWidth": 1599,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1599,
+        "height": 73.796875,
+        "right": 1599,
+        "bottom": 73.796875
+      },
+      "hero": {
+        "x": 0,
+        "y": 73.796875,
+        "width": 1599,
+        "height": 826.1875,
+        "right": 1599,
+        "bottom": 899.984375
+      },
+      "brand": {
+        "x": 84.75,
+        "y": 20.390625,
+        "width": 239.84375,
+        "height": 33,
+        "right": 324.59375,
+        "bottom": 53.390625
+      },
+      "nav": {
+        "x": 615.3125,
+        "y": 27.390625,
+        "width": 368.375,
+        "height": 19,
+        "right": 983.6875,
+        "bottom": 46.390625
+      },
+      "heading": {
+        "x": 84.75,
+        "y": 95.390625,
+        "width": 1340,
+        "height": 383.5625,
+        "right": 1424.75,
+        "bottom": 478.953125
+      },
+      "mainArt": {
+        "x": 579.890625,
+        "y": 437.0625,
+        "width": 582.140625,
+        "height": 432.328125,
+        "right": 1162.03125,
+        "bottom": 869.390625
+      },
+      "swatch": {
+        "x": 1142.59375,
+        "y": 410.453125,
+        "width": 371.65625,
+        "height": 324.296875,
+        "right": 1514.25,
+        "bottom": 734.75
+      },
+      "supportingCopy": {
+        "x": 84.75,
+        "y": 581.9375,
+        "width": 285.84375,
+        "height": 177.609375,
+        "right": 370.59375,
+        "bottom": 759.546875
+      },
+      "cta": {
+        "x": 84.75,
+        "y": 713.34375,
+        "width": 191.171875,
+        "height": 46.203125,
+        "right": 275.921875,
+        "bottom": 759.546875
+      },
+      "ctaHit": true
+    },
+    "composition": {
+      "leftInset": 84.8,
+      "rightInset": 84.8,
+      "chairVisibleX": [
+        0.363,
+        0.726
+      ],
+      "silhouetteCenterX": 0.54,
+      "alphaSilhouetteCoveredByCard": 5497,
+      "chairClearanceAtCta": 304
+    },
+    "overlap": {
+      "upper": {
+        "glyphPx": 170790,
+        "hiddenPx": 0
+      },
+      "lower": {
+        "glyphPx": 105944,
+        "hiddenPx": 4943
+      },
+      "bounds": [
+        0.393,
+        0.898,
+        0.6,
+        0.982
+      ]
+    },
+    "support": [
+      {
+        "index": 0,
+        "feet": [
+          [
+            471,
+            341
+          ],
+          [
+            534,
+            374
+          ],
+          [
+            574,
+            326
+          ],
+          [
+            647,
+            356
+          ]
+        ],
+        "shadowNearFoot": [
+          100,
+          56,
+          81,
+          92
+        ]
+      },
+      {
+        "index": 1,
+        "feet": [
+          [
+            339,
+            367
+          ],
+          [
+            409,
+            403
+          ],
+          [
+            453,
+            350
+          ],
+          [
+            536,
+            383
+          ]
+        ],
+        "shadowNearFoot": [
+          102,
+          120,
+          93,
+          106
+        ]
+      },
+      {
+        "index": 2,
+        "feet": [
+          [
+            162,
+            396
+          ],
+          [
+            240,
+            437
+          ],
+          [
+            290,
+            377
+          ],
+          [
+            382,
+            415
+          ]
+        ],
+        "shadowNearFoot": [
+          114,
+          126,
+          99,
+          111
+        ]
+      }
+    ]
+  },
+  {
+    "width": 1600,
+    "height": 900,
+    "outside": [],
+    "ctaAction": true,
+    "geometry": {
+      "scrollY": 0,
+      "width": 1600,
+      "height": 900,
+      "scrollWidth": 1600,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1600,
+        "height": 73.796875,
+        "right": 1600,
+        "bottom": 73.796875
+      },
+      "hero": {
+        "x": 0,
+        "y": 73.796875,
+        "width": 1600,
+        "height": 826.1875,
+        "right": 1600,
+        "bottom": 899.984375
+      },
+      "brand": {
+        "x": 84.796875,
+        "y": 20.390625,
+        "width": 240,
+        "height": 33,
+        "right": 324.796875,
+        "bottom": 53.390625
+      },
+      "nav": {
+        "x": 615.75,
+        "y": 27.390625,
+        "width": 368.46875,
+        "height": 19,
+        "right": 984.21875,
+        "bottom": 46.390625
+      },
+      "heading": {
+        "x": 84.796875,
+        "y": 95.390625,
+        "width": 1340,
+        "height": 383.5625,
+        "right": 1424.796875,
+        "bottom": 478.953125
+      },
+      "mainArt": {
+        "x": 597.640625,
+        "y": 430.75,
+        "width": 590.625,
+        "height": 438.640625,
+        "right": 1188.265625,
+        "bottom": 869.390625
+      },
+      "swatch": {
+        "x": 1143.296875,
+        "y": 410.296875,
+        "width": 371.890625,
+        "height": 324.453125,
+        "right": 1515.1875,
+        "bottom": 734.75
+      },
+      "supportingCopy": {
+        "x": 84.796875,
+        "y": 581.84375,
+        "width": 286.03125,
+        "height": 177.703125,
+        "right": 370.828125,
+        "bottom": 759.546875
+      },
+      "cta": {
+        "x": 84.796875,
+        "y": 713.34375,
+        "width": 191.171875,
+        "height": 46.203125,
+        "right": 275.96875,
+        "bottom": 759.546875
+      },
+      "ctaHit": true
+    },
+    "composition": {
+      "leftInset": 84.8,
+      "rightInset": 84.8,
+      "chairVisibleX": [
+        0.374,
+        0.742
+      ],
+      "silhouetteCenterX": 0.549,
+      "alphaSilhouetteCoveredByCard": 13531,
+      "chairClearanceAtCta": 321.7
+    },
+    "overlap": {
+      "upper": {
+        "glyphPx": 170790,
+        "hiddenPx": 0
+      },
+      "lower": {
+        "glyphPx": 105929,
+        "hiddenPx": 6186
+      },
+      "bounds": [
+        0.437,
+        0.883,
+        0.603,
+        0.982
+      ]
+    },
+    "support": [
+      {
+        "index": 0,
+        "feet": [
+          [
+            472,
+            342
+          ],
+          [
+            534,
+            374
+          ],
+          [
+            574,
+            326
+          ],
+          [
+            648,
+            356
+          ]
+        ],
+        "shadowNearFoot": [
+          90,
+          103,
+          72,
+          79
+        ]
+      },
+      {
+        "index": 1,
+        "feet": [
+          [
+            339,
+            367
+          ],
+          [
+            409,
+            403
+          ],
+          [
+            454,
+            350
+          ],
+          [
+            536,
+            383
+          ]
+        ],
+        "shadowNearFoot": [
+          101,
+          114,
+          88,
+          87
+        ]
+      },
+      {
+        "index": 2,
+        "feet": [
+          [
+            162,
+            396
+          ],
+          [
+            240,
+            437
+          ],
+          [
+            290,
+            377
+          ],
+          [
+            383,
+            415
+          ]
+        ],
+        "shadowNearFoot": [
+          96,
+          113,
+          87,
+          93
+        ]
+      }
+    ]
+  }
+]

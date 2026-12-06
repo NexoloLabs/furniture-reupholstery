@@ -1,0 +1,589 @@
+{
+  "browser": "158.0.8127.108",
+  "profiles": [
+    {
+      "w": 1440,
+      "h": 900,
+      "cache": "cold",
+      "state": "ready",
+      "fonts": "decoded_or_ready",
+      "reveal": 651,
+      "lcp": 752,
+      "cls": 0,
+      "longTasks": 2,
+      "variantRequests": [
+        672,
+        672,
+        672,
+        672
+      ],
+      "scriptTransferBytes": 142092,
+      "sources": [
+        {
+          "asset": "/media/brand.webp",
+          "state": "decoded_or_ready",
+          "current": "/media/brand.webp",
+          "width": 216
+        },
+        {
+          "asset": "/media/h1.webp",
+          "state": "decoded_or_ready",
+          "current": "/media/h1.webp",
+          "width": 1080
+        },
+        {
+          "asset": "/media/hero-shadow.webp",
+          "state": "decoded_or_ready",
+          "current": "/media/hero-shadow.webp",
+          "width": 691
+        },
+        {
+          "asset": "/media/hero.webp",
+          "state": "decoded_or_ready",
+          "current": "/media/hero.webp",
+          "width": 763
+        },
+        {
+          "asset": "/media/boucle-macro.webp",
+          "state": "decoded_or_ready",
+          "current": "/media/boucle-macro.webp",
+          "width": 316
+        }
+      ],
+      "fits": true,
+      "overflow": false,
+      "motion": "decoded_or_ready"
+    },
+    {
+      "w": 1440,
+      "h": 900,
+      "cache": "warm",
+      "state": "ready",
+      "fonts": "decoded_or_ready",
+      "reveal": 135,
+      "lcp": 168,
+      "cls": 0,
+      "longTasks": 0,
+      "variantRequests": [
+        144,
+        145,
+        145,
+        146
+      ],
+      "scriptTransferBytes": 0,
+      "sources": [
+        {
+          "asset": "/media/brand.webp",
+          "state": "decoded_or_ready",
+          "current": "/media/brand.webp",
+          "width": 216
+        },
+        {
+          "asset": "/media/h1.webp",
+          "state": "decoded_or_ready",
+          "current": "/media/h1.webp",
+          "width": 1080
+        },
+        {
+          "asset": "/media/hero-shadow.webp",
+          "state": "decoded_or_ready",
+          "current": "/media/hero-shadow.webp",
+          "width": 691
+        },
+        {
+          "asset": "/media/hero.webp",
+          "state": "decoded_or_ready",
+          "current": "/media/hero.webp",
+          "width": 763
+        },
+        {
+          "asset": "/media/boucle-macro.webp",
+          "state": "decoded_or_ready",
+          "current": "/media/boucle-macro.webp",
+          "width": 316
+        }
+      ],
+      "fits": true,
+      "overflow": false,
+      "motion": "decoded_or_ready"
+    },
+    {
+      "w": 1920,
+      "h": 1080,
+      "cache": "cold",
+      "state": "ready",
+      "fonts": "decoded_or_ready",
+      "reveal": 362,
+      "lcp": 396,
+      "cls": 0,
+      "longTasks": 1,
+      "variantRequests": [
+        374,
+        374,
+        374,
+        375
+      ],
+      "scriptTransferBytes": 142092,
+      "sources": [
+        {
+          "asset": "/media/brand.webp",
+          "state": "decoded_or_ready",
+          "current": "/media/brand.webp",
+          "width": 247
+        },
+        {
+          "asset": "/media/h1.webp",
+          "state": "decoded_or_ready",
+          "current": "/media/h1.webp",
+          "width": 1116
+        },
+        {
+          "asset": "/media/hero-shadow.webp",
+          "state": "decoded_or_ready",
+          "current": "/media/hero-shadow.webp",
+          "width": 921
+        },
+        {
+          "asset": "/media/hero.webp",
+          "state": "decoded_or_ready",
+          "current": "/media/hero.webp",
+          "width": 840
+        },
+        {
+          "asset": "/media/boucle-macro.webp",
+          "state": "decoded_or_ready",
+          "current": "/media/boucle-macro.webp",
+          "width": 410
+        }
+      ],
+      "fits": true,
+      "overflow": false,
+      "motion": "decoded_or_ready"
+    },
+    {
+      "w": 1366,
+      "h": 768,
+      "cache": "cold",
+      "state": "ready",
+      "fonts": "decoded_or_ready",
+      "reveal": 464,
+      "lcp": 500,
+      "cls": 0,
+      "longTasks": 1,
+      "variantRequests": [
+        477,
+        477,
+        477,
+        477
+      ],
+      "scriptTransferBytes": 142092,
+      "sources": [
+        {
+          "asset": "/media/brand.webp",
+          "state": "decoded_or_ready",
+          "current": "/media/brand.webp",
+          "width": 204
+        },
+        {
+          "asset": "/media/h1.webp",
+          "state": "decoded_or_ready",
+          "current": "/media/h1.webp",
+          "width": 1024
+        },
+        {
+          "asset": "/media/hero-shadow.webp",
+          "state": "decoded_or_ready",
+          "current": "/media/hero-shadow.webp",
+          "width": 655
+        },
+        {
+          "asset": "/media/hero.webp",
+          "state": "decoded_or_ready",
+          "current": "/media/hero.webp",
+          "width": 628
+        },
+        {
+          "asset": "/media/boucle-macro.webp",
+          "state": "decoded_or_ready",
+          "current": "/media/boucle-macro.webp",
+          "width": 300
+        }
+      ],
+      "fits": true,
+      "overflow": false,
+      "motion": "decoded_or_ready"
+    },
+    {
+      "w": 1280,
+      "h": 720,
+      "cache": "cold",
+      "state": "ready",
+      "fonts": "decoded_or_ready",
+      "reveal": 346,
+      "lcp": 416,
+      "cls": 0,
+      "longTasks": 1,
+      "variantRequests": [
+        360,
+        360,
+        360,
+        360
+      ],
+      "scriptTransferBytes": 142092,
+      "sources": [
+        {
+          "asset": "/media/brand.webp",
+          "state": "decoded_or_ready",
+          "current": "/media/brand.webp",
+          "width": 192
+        },
+        {
+          "asset": "/media/h1.webp",
+          "state": "decoded_or_ready",
+          "current": "/media/h1.webp",
+          "width": 1152
+        },
+        {
+          "asset": "/media/hero-shadow.webp",
+          "state": "decoded_or_ready",
+          "current": "/media/hero-shadow.webp",
+          "width": 614
+        },
+        {
+          "asset": "/media/hero.webp",
+          "state": "decoded_or_ready",
+          "current": "/media/hero.webp",
+          "width": 588
+        },
+        {
+          "asset": "/media/boucle-macro.webp",
+          "state": "decoded_or_ready",
+          "current": "/media/boucle-macro.webp",
+          "width": 281
+        }
+      ],
+      "fits": true,
+      "overflow": false,
+      "motion": "decoded_or_ready"
+    },
+    {
+      "w": 1024,
+      "h": 768,
+      "cache": "cold",
+      "state": "ready",
+      "fonts": "decoded_or_ready",
+      "reveal": 436,
+      "lcp": 504,
+      "cls": 0,
+      "longTasks": 1,
+      "variantRequests": [
+        449,
+        449,
+        450,
+        450
+      ],
+      "scriptTransferBytes": 142092,
+      "sources": [
+        {
+          "asset": "/media/brand.webp",
+          "state": "decoded_or_ready",
+          "current": "/media/brand.webp",
+          "width": 153
+        },
+        {
+          "asset": "/media/h1.webp",
+          "state": "decoded_or_ready",
+          "current": "/media/h1.webp",
+          "width": 921
+        },
+        {
+          "asset": "/media/hero-shadow.webp",
+          "state": "decoded_or_ready",
+          "current": "/media/hero-shadow.webp",
+          "width": 491
+        },
+        {
+          "asset": "/media/hero.webp",
+          "state": "decoded_or_ready",
+          "current": "/media/hero.webp",
+          "width": 471
+        },
+        {
+          "asset": "/media/boucle-macro.webp",
+          "state": "decoded_or_ready",
+          "current": "/media/boucle-macro.webp",
+          "width": 225
+        }
+      ],
+      "fits": true,
+      "overflow": false,
+      "motion": "decoded_or_ready"
+    },
+    {
+      "w": 768,
+      "h": 1024,
+      "cache": "cold",
+      "state": "ready",
+      "fonts": "decoded_or_ready",
+      "reveal": 554,
+      "lcp": 640,
+      "cls": 0,
+      "longTasks": 2,
+      "variantRequests": [
+        570,
+        570,
+        570,
+        570
+      ],
+      "scriptTransferBytes": 142092,
+      "sources": [
+        {
+          "asset": "/media/brand.webp",
+          "state": "decoded_or_ready",
+          "current": "/media/brand.webp",
+          "width": 146
+        },
+        {
+          "asset": "/media/h1.webp",
+          "state": "decoded_or_ready",
+          "current": "/media/h1.webp",
+          "width": 288
+        },
+        {
+          "asset": "/media/hero-shadow.webp",
+          "state": "decoded_or_ready",
+          "current": "/media/hero-shadow.webp",
+          "width": 368
+        },
+        {
+          "asset": "/media/hero.webp",
+          "state": "decoded_or_ready",
+          "current": "/media/hero.webp",
+          "width": 267
+        },
+        {
+          "asset": "/media/boucle-macro.webp",
+          "state": "decoded_or_ready",
+          "current": "/media/boucle-macro.webp",
+          "width": 168
+        }
+      ],
+      "fits": true,
+      "overflow": false,
+      "motion": "decoded_or_ready"
+    },
+    {
+      "w": 430,
+      "h": 932,
+      "cache": "cold",
+      "state": "ready",
+      "fonts": "decoded_or_ready",
+      "reveal": 462,
+      "lcp": 512,
+      "cls": 0,
+      "longTasks": 2,
+      "variantRequests": [
+        480,
+        481,
+        481,
+        481
+      ],
+      "scriptTransferBytes": 142092,
+      "sources": [
+        {
+          "asset": "/media/brand.webp",
+          "state": "decoded_or_ready",
+          "current": "/media/brand.webp",
+          "width": 146
+        },
+        {
+          "asset": "/media/h1.webp",
+          "state": "decoded_or_ready",
+          "current": "/media/h1.webp",
+          "width": 387
+        },
+        {
+          "asset": "/media/hero-shadow.webp",
+          "state": "decoded_or_ready",
+          "current": "/media/hero-shadow.webp",
+          "width": 197
+        },
+        {
+          "asset": "/media/hero.webp",
+          "state": "decoded_or_ready",
+          "current": "/media/hero-fit-v15-768.webp",
+          "width": 348
+        },
+        {
+          "asset": "/media/boucle-macro.webp",
+          "state": "decoded_or_ready",
+          "current": "/media/boucle-macro.webp",
+          "width": 146
+        }
+      ],
+      "fits": true,
+      "overflow": false,
+      "motion": "decoded_or_ready"
+    },
+    {
+      "w": 390,
+      "h": 844,
+      "cache": "cold",
+      "state": "ready",
+      "fonts": "decoded_or_ready",
+      "reveal": 3267,
+      "lcp": 3484,
+      "cls": 0,
+      "longTasks": 4,
+      "variantRequests": [
+        3499,
+        3500,
+        3502,
+        3503
+      ],
+      "scriptTransferBytes": 142092,
+      "sources": [
+        {
+          "asset": "/media/brand.webp",
+          "state": "decoded_or_ready",
+          "current": "/media/brand.webp",
+          "width": 146
+        },
+        {
+          "asset": "/media/h1.webp",
+          "state": "decoded_or_ready",
+          "current": "/media/h1.webp",
+          "width": 351
+        },
+        {
+          "asset": "/media/hero-shadow.webp",
+          "state": "decoded_or_ready",
+          "current": "/media/hero-shadow.webp",
+          "width": 179
+        },
+        {
+          "asset": "/media/hero.webp",
+          "state": "decoded_or_ready",
+          "current": "/media/hero-fit-v15-768.webp",
+          "width": 315
+        },
+        {
+          "asset": "/media/boucle-macro.webp",
+          "state": "decoded_or_ready",
+          "current": "/media/boucle-macro.webp",
+          "width": 132
+        }
+      ],
+      "fits": true,
+      "overflow": false,
+      "motion": "decoded_or_ready"
+    },
+    {
+      "w": 390,
+      "h": 844,
+      "cache": "warm",
+      "state": "ready",
+      "fonts": "decoded_or_ready",
+      "reveal": 988,
+      "lcp": 1088,
+      "cls": 0,
+      "longTasks": 3,
+      "variantRequests": [
+        1093,
+        1100,
+        1105,
+        1109
+      ],
+      "scriptTransferBytes": 0,
+      "sources": [
+        {
+          "asset": "/media/brand.webp",
+          "state": "decoded_or_ready",
+          "current": "/media/brand.webp",
+          "width": 146
+        },
+        {
+          "asset": "/media/h1.webp",
+          "state": "decoded_or_ready",
+          "current": "/media/h1.webp",
+          "width": 351
+        },
+        {
+          "asset": "/media/hero-shadow.webp",
+          "state": "decoded_or_ready",
+          "current": "/media/hero-shadow.webp",
+          "width": 179
+        },
+        {
+          "asset": "/media/hero.webp",
+          "state": "decoded_or_ready",
+          "current": "/media/hero-fit-v15-768.webp",
+          "width": 315
+        },
+        {
+          "asset": "/media/boucle-macro.webp",
+          "state": "decoded_or_ready",
+          "current": "/media/boucle-macro.webp",
+          "width": 132
+        }
+      ],
+      "fits": true,
+      "overflow": false,
+      "motion": "decoded_or_ready"
+    },
+    {
+      "w": 360,
+      "h": 740,
+      "cache": "cold",
+      "state": "ready",
+      "fonts": "decoded_or_ready",
+      "reveal": 372,
+      "lcp": 424,
+      "cls": 0,
+      "longTasks": 1,
+      "variantRequests": [
+        388,
+        388,
+        388,
+        388
+      ],
+      "scriptTransferBytes": 142092,
+      "sources": [
+        {
+          "asset": "/media/brand.webp",
+          "state": "decoded_or_ready",
+          "current": "/media/brand.webp",
+          "width": 146
+        },
+        {
+          "asset": "/media/h1.webp",
+          "state": "decoded_or_ready",
+          "current": "/media/h1.webp",
+          "width": 324
+        },
+        {
+          "asset": "/media/hero-shadow.webp",
+          "state": "decoded_or_ready",
+          "current": "/media/hero-shadow.webp",
+          "width": 165
+        },
+        {
+          "asset": "/media/hero.webp",
+          "state": "decoded_or_ready",
+          "current": "/media/hero-fit-v15-768.webp",
+          "width": 291
+        },
+        {
+          "asset": "/media/boucle-macro.webp",
+          "state": "decoded_or_ready",
+          "current": "/media/boucle-macro.webp",
+          "width": 122
+        }
+      ],
+      "fits": true,
+      "overflow": false,
+      "motion": "decoded_or_ready"
+    }
+  ],
+  "faults": {}
+}

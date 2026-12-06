@@ -1,0 +1,212 @@
+{
+  "browser": "158.0.8127.108",
+  "profiles": [
+    {
+      "width": 1440,
+      "height": 900,
+      "touch": false,
+      "samples": [
+        {
+          "cache": "cold",
+          "lcp": 856,
+          "cls": 0,
+          "longTasks": 1,
+          "initialScriptTransferBytes": 140744,
+          "resources": 25,
+          "ctaBottom": 760,
+          "cardBottom": 735,
+          "fits": true,
+          "overflow": false
+        },
+        {
+          "cache": "warm",
+          "lcp": 140,
+          "cls": 0,
+          "longTasks": 0,
+          "initialScriptTransferBytes": 0,
+          "resources": 25,
+          "ctaBottom": 760,
+          "cardBottom": 735,
+          "fits": true,
+          "overflow": false
+        }
+      ],
+      "errors": [],
+      "form": "CTA, local validation and form preview, Escape"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "touch": false,
+      "samples": [
+        {
+          "cache": "cold",
+          "lcp": 320,
+          "cls": 0,
+          "longTasks": 2,
+          "initialScriptTransferBytes": 140744,
+          "resources": 25,
+          "ctaBottom": 890,
+          "cardBottom": 861,
+          "fits": true,
+          "overflow": false
+        }
+      ],
+      "errors": []
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "touch": false,
+      "samples": [
+        {
+          "cache": "cold",
+          "lcp": 400,
+          "cls": 0,
+          "longTasks": 2,
+          "initialScriptTransferBytes": 140744,
+          "resources": 25,
+          "ctaBottom": 648,
+          "cardBottom": 662,
+          "fits": true,
+          "overflow": false
+        }
+      ],
+      "errors": []
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "touch": false,
+      "samples": [
+        {
+          "cache": "cold",
+          "lcp": 332,
+          "cls": 0,
+          "longTasks": 2,
+          "initialScriptTransferBytes": 140744,
+          "resources": 25,
+          "ctaBottom": 608,
+          "cardBottom": 622,
+          "fits": true,
+          "overflow": false
+        }
+      ],
+      "errors": []
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "touch": false,
+      "samples": [
+        {
+          "cache": "cold",
+          "lcp": 352,
+          "cls": 0,
+          "longTasks": 2,
+          "initialScriptTransferBytes": 140744,
+          "resources": 25,
+          "ctaBottom": 645,
+          "cardBottom": 611,
+          "fits": true,
+          "overflow": false
+        }
+      ],
+      "errors": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "touch": true,
+      "samples": [
+        {
+          "cache": "cold",
+          "lcp": 1464,
+          "cls": 0,
+          "longTasks": 2,
+          "initialScriptTransferBytes": 140744,
+          "resources": 28,
+          "ctaBottom": 570,
+          "cardBottom": 542,
+          "fits": true,
+          "overflow": false
+        }
+      ],
+      "errors": []
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "touch": true,
+      "samples": [
+        {
+          "cache": "cold",
+          "lcp": 292,
+          "cls": 0,
+          "longTasks": 2,
+          "initialScriptTransferBytes": 140744,
+          "resources": 25,
+          "ctaBottom": 616,
+          "cardBottom": 635,
+          "fits": true,
+          "overflow": false
+        }
+      ],
+      "errors": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "touch": true,
+      "samples": [
+        {
+          "cache": "cold",
+          "lcp": 2064,
+          "cls": 0,
+          "longTasks": 3,
+          "initialScriptTransferBytes": 140744,
+          "resources": 24,
+          "ctaBottom": 572,
+          "cardBottom": 583,
+          "fits": true,
+          "overflow": false
+        },
+        {
+          "cache": "warm",
+          "lcp": 512,
+          "cls": 0,
+          "longTasks": 1,
+          "initialScriptTransferBytes": 0,
+          "resources": 25,
+          "ctaBottom": 572,
+          "cardBottom": 583,
+          "fits": true,
+          "overflow": false
+        }
+      ],
+      "errors": [],
+      "throttle": "150ms, 1.6 Mbit/s down, 0.75 Mbit/s up, CPU x4",
+      "form": "CTA, local validation and form preview, Escape"
+    },
+    {
+      "width": 360,
+      "height": 740,
+      "touch": true,
+      "samples": [
+        {
+          "cache": "cold",
+          "lcp": 300,
+          "cls": 0,
+          "longTasks": 2,
+          "initialScriptTransferBytes": 140744,
+          "resources": 26,
+          "ctaBottom": 538,
+          "cardBottom": 558,
+          "fits": true,
+          "overflow": false
+        }
+      ],
+      "errors": []
+    }
+  ]
+}

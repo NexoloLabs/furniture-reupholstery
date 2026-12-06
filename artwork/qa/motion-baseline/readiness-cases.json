@@ -1,0 +1,56 @@
+{
+  "browser": "158.0.8127.108",
+  "failedVariantDesktop": {
+    "running": false,
+    "chairWidth": 763,
+    "titleWidth": 1080,
+    "fabricWidth": 316
+  },
+  "failedVariantMobile": {
+    "running": false,
+    "chairWidth": 315,
+    "titleWidth": 351,
+    "fabricWidth": 132
+  },
+  "delayedVariant": {
+    "before": {
+      "running": false,
+      "chairWidth": 763,
+      "titleWidth": 1080,
+      "fabricWidth": 316
+    },
+    "offscreen": {
+      "running": false,
+      "chairWidth": 763,
+      "titleWidth": 1080,
+      "fabricWidth": 316
+    },
+    "reentry": {
+      "running": true,
+      "chairWidth": 763,
+      "titleWidth": 1080,
+      "fabricWidth": 316
+    }
+  },
+  "failedLettering": {
+    "running": true,
+    "chairWidth": 763,
+    "titleWidth": 0,
+    "fabricWidth": 316,
+    "accessibleHeading": true,
+    "ctaReachable": true,
+    "visibleRaster": false
+  },
+  "directRequestMobile": {
+    "running": false,
+    "chairWidth": 315,
+    "titleWidth": 351,
+    "fabricWidth": 132,
+    "sectionTop": 0
+  },
+  "noJavaScript": {
+    "pageVisible": true,
+    "formMarkupVisible": true,
+    "playbackHidden": true
+  }
+}

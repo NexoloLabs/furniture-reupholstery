@@ -1,0 +1,6 @@
+{
+  "name": "Вторая форма",
+  "description": "Перетяжка, ремонт и реставрация мягкой мебели для дома и бизнеса.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

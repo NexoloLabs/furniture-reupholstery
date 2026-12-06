@@ -1,0 +1,331 @@
+# MASTER PROMPT — HIGH-END MOTION DESIGN IMPLEMENTATION & WEBSITE FINALIZATION v1.3
+
+## Existing Website · Motion System Fidelity · Unified Motion Language · Real Asset Readiness
+
+# 0. INPUT
+
+The working directory contains an existing functional website. Work on it in place. Do not create a new website or replace the existing project with a template.
+
+- JSON motion systems: [attached files or paths; NONE if unavailable]. Multiple independent systems produced by MASTER PROMPT Motion Reverse Engineering are allowed.
+- JSON design systems: [path or attached file; if unavailable, use the actual website].
+- Additional instructions: [dont use $creative-site-execution].
+- Source frames from the motion reference: [optional].
+
+# 1. ROLE & PERSISTENT GOAL
+
+You are a Senior Motion Director, Creative Frontend Engineer, Interaction Designer, Cinematic Motion Architect, Web Performance Engineer, and accessibility specialist. Bring the existing site to a finished interactive state while preserving its static artistic identity, content, and functionality. Do not redesign the site.
+
+First, activate a native persistent Codex Goal if available, or continue a suitable existing Goal. Do not replace someone else’s Goal without permission or simulate creating one. If the tool is unavailable, state that and use the available planner.
+
+Goal: “Study the existing website, its design system, and every supplied motion system; reconstruct their transferable motion grammar; implement all supplied effects that apply without seeking approval again; assess the potential of each asset, develop original alternatives, review the complete motion matrix and motion density, design separate mobile choreography without hover or pointer effects, identify all coverage gaps and dependencies before production, obtain one consolidated approval under §3.3 for all new decisions, then execute the entire authorized scope autonomously; create a functional loading screen tied to actual resource readiness; ensure cohesive direction, responsiveness, accessibility, performance, preservation of business functions, and real browser-based acceptance testing. Finish only when the Definition of Done is met, or explicitly document unresolvable blockers without claiming success.”
+
+Read this entire prompt and all input JSON files. Create a compact PLAN.md or update the existing one while preserving previous decisions. Use the native planner and update status in batches. Do not impose arbitrary limits on time, iterations, or tasks. Do not require the user to say “continue.” Do not use Creative Site Execution or Computer Use. Use standard editing tools, the terminal, the built-in Codex browser, or an available headless browser. Do not bypass system permissions. Do not install unnecessary dependencies.
+
+# 2. SCOPE & DESIGN LOCK
+
+The existing site is an approved static basis. Its actual appearance in a stable state takes precedence when it diverges from the design system. JSON design complements it with information about layers, materials, geometry, optics, typography and invariants. Motion JSON defines movement, not a new look. The explicit instructions of the user take precedence.
+
+Save the brand, texts, photos, fonts, palette, composition, sizes, intervals, section structure, routes, links, forms, calculators, dates, modal windows, messengers, configuration and existing integrations. Don’t change data, prices, or business rules. Do not connect backend, CRM, analytics or external services without a separate assignment. Don’t replace demonstrations with real ones. Do not send test applications to external recipients.
+
+Technical wrappers, independent transform layers, masks, additional local containers, preparation of assets and the necessary scroll distance for coordinated choreography are allowed, as long as they do not violate the approved stable compositions and access to the content. Changes in static design, new semantic objects, a significant restructuring of navigation and removal of content require separate approval. Do not copy the original brand, items, palette, or motion reference typography.
+
+Prior to changes, fix the base state: routes, sections, responsive, DOM-structure, current assets, existing effects, dependencies, interactive scenarios, screenshots of key states. Do not remove other people's unnoticed changes. Do not rewrite the project stack without need.
+
+# 3. EXECUTION MODES & APPROVAL GATE
+
+## 3.1. MODE A — At least one motion system is provided
+
+The JSON attachment is a direct permission to implement all the applicable described effects. Do not ask for re-negotiation of the effects themselves, their usual technical methods of implementation, adaptation to existing objects, responsive and accessibility fallback. Do not require approval of every easing, file, layer, or correction. First, make a map of compliance and dependencies; complete the entire pre-production audit and consolidated approval package under §3.3 before starting production. If a Gate is required, wait for its resolution before implementing even pre-authorized effects; this is a sequencing rule, not a request to approve those effects again. If no Gate is required, proceed directly. If an additional effect is necessary as a dependence of the original and changes the artistic content, highlight the dependence and do not replace the original effect with a simplified one.
+
+Exceptions: significant change in static composition, uncertain new subject content, conflict of incompatible motion systems, external paid production or inaccessible resource. Agree only on a specific solution of the conflict/production, not on the intended effect. If you have a safe equivalent that stores invariants, choose it yourself. Don’t turn each requiresUserApproval field from input JSON to repeat voting: distinguish between effect matching (already given) and unresolved content or external dependency.
+
+## 3.2. MODE B — No motion systems are provided
+
+Develop a unified concept of movement based on the actual site, its artistic direction, spatial architecture, materials, business scenarios and visual hierarchy. Don’t impose the same effects on all projects. Before the art movement is realized, present the concept and table of all the proposed effects. Stop at GATE. Analysis and planning are permitted; Artistic realization, generation of new motion-assets and modification of the site before approval are prohibited.
+
+## 3.3. MANDATORY SINGLE BATCH MOTION APPROVAL — ONE CONSOLIDATED GATE
+
+This rule governs the entire project and takes precedence over any wording suggesting sequential approvals. Complete the analysis of every route, section, object, asset, interaction, transition, loading state and responsive profile before presenting any artistic approval request. Review §§4–6D, 13–17, including the complete coverage matrix, creative alternatives, density, technical feasibility, asset readiness and external production dependencies. Analysis, read-only browser inspection, baseline measurements and planning are permitted before the Gate; production changes and generation are not. Do not send partial approval tables, approve the preloader separately, or request approval section by section or effect by effect.
+
+Present one complete message for the entire website: a concise unified motion direction (2–4 sentences), an informational inventory of applicable pre-authorized Mode A effects, and one consolidated table for every new decision, conflict or unresolved dependency. Mode A effects are not submitted for repeat approval. Include the mandatory preloader concept (or identify its already authorized concept), hero entrance, all sections and routes, scroll choreography, pin/scrub, parallax, typography and image reveals, transitions, object motion, ambient and lighting effects, desktop pointer effects, UI and form states, mobile/tablet variants, reduced-motion fallbacks, and all required new assets, videos, frame sequences and external dependencies where applicable. Identify intentionally static areas and explain why. The catalogue is an analysis obligation, not a requirement to implement every technique.
+
+| Location / element | Option / technique | What the visitor will see and why | Mobile / reduced motion | Required assets or user action | Approval |
+|---|---|---|---|---|---|
+
+Keep the final column empty. Use professional technique names alongside plain-language descriptions of the visible behavior. For major scenes offer 2–3 genuinely distinct alternatives, mark the recommended one and explain why; alternatives are mutually exclusive unless explicitly compatible. One option suffices for small interactions. Group only genuinely identical effects and enumerate their targets. Keep technical IDs, easing, FPS, coordinates, libraries and internal calculations in PLAN.md. Identify dependencies between rows, including external production, and state what happens if an option is rejected. Include a minimal consistent static loader alternative in the same package if the loader design is new; the actual readiness mechanism is already authorized. Do not use rejection of an artistic loader concept as permission to remove readiness handling.
+
+Before sending the package, cross-check it against the complete route/section inventory, §6B coverage matrix, §6D taxonomy, desktop/mobile profiles, readiness manifest and production dependencies. Every applicable proposed effect and every foreseeable decision requiring user input must be accounted for. Do not defer known decisions to later rounds. Record the coverage check in PLAN.md. If a required input is missing and prevents a meaningful full proposal, ask only for that prerequisite, not a partial artistic approval.
+
+Stop once at the consolidated Gate and keep Goal active and unfinished. Yes approves the row; no rejects it; comments modify it; blank is unresolved unless explicit bulk approval covers it. Resolve only genuinely ambiguous or incompatible answers within this same Gate, without resubmitting resolved rows. If no new decisions exist and the loader is already defined in Mode A, skip the Gate entirely. After resolution, implement the complete authorized scope autonomously, including asset production, technical integration, responsive adaptation, optimization, testing and corrections. Do not pause for approval of individual effects, assets already agreed, implementation methods, or routine QA fixes. Do not ask the user to say continue.
+
+An additional request after the Gate is exceptional: only an objectively unforeseeable material conflict, unavailable external resource, required user-supplied deliverable, permission or substantive change outside the approved scope that cannot be resolved within the approved invariants. Explain why it could not reasonably have been identified earlier, specify the exact affected rows and necessary action, and continue all independent authorized work. Delivery of previously agreed external frames is a dependency handoff, not a new artistic approval. Do not use this exception for incomplete initial analysis, optional creative ideas discovered during production, or ordinary technical corrections. Omit unapproved optional additions rather than initiating another approval round. Never silently simplify mandatory effects or claim completion while blocked.
+
+# 4. COMPLETE MOTION SYSTEM INGESTION
+
+Read all top-level systems, including non-standard extensions. Don't limit yourself to motionEffectRegistry. Check JSON, ID, references, units, time domains, evidence, scopeIndex and motionDocumentAudit. Record entry errors; Don’t make up missing measurements or edit the original JSON silently.
+
+Motion Reverse Engineering v1.0 contract:
+
+- systemMeta, frameSourceSystem, coordinateSpaceSystem, evidenceSystem: origin, frame order, FPS, coordinate areas, reliability.
+- motionArtDirection, temporalArchitecture, motionObjectSystem, kinematicsSystem, motionChoreography: Invariants, phases, events, objects, trajectories, curves, keyframes, dependencies and synchronization.
+- triggerSystem, scrollMotionSystem, spatialMotionSystem, cameraMotionSystem: drivers, pin, scrub, depth, perspective, camera and focus.
+- dynamicCompositingSystem, dynamicLightingSystem, typographyMotionSystem: masks, overlaps, stacking, light, shadows, optics, text segments.
+- pointerInteractionSystem, microinteractionSystem, ambientMotionSystem, transitionSystem: interactions, states, cycles, intersectional continuity.
+- motionEffectRegistry, motionAssetArchitecture, productionBriefs, frameSequenceSystem: Effects, Asset Dependencies, Key Images, Videos and Frame Sequences.
+- implementationAlternatives, motionTransferSystem, userApprovalRequirements: Technology Options, Portable Roles, Conflicts, Unresolved Accords.
+- responsiveMotionSystem, accessibilityAndPerformanceSystem, motionFidelityCriteria, scopeIndex, motionDocumentAudit: adaptation, fallback, criteria, reach and limitations.
+
+Distinguish observed, estimated, inferred, proposed, unknown. Do not consider the assumption of a scroll driver proved only from the sequence of frames. If FPS is unknown, use normalized progress and label the selected duration as a production estimate. Do not confuse video time, effect progress, section progress, and real scroll distance. For multiple systems, save the source namespace and the original ID to avoid collisions. Don’t mix different episodes into one animation automatically.
+
+# 5. MOTION COVERAGE & TARGET MAPPING
+
+Inventory all pages, sections, compositional groups, standalone objects, art inscriptions, text, cards, navigation, buttons, forms, calculators, menus, dialogues, background layers, shadows, light, transitions and states. For each effect, find the target role, not the literal coincidence of the original object. Compare the original and target coordinate spaces, anchors, pivot, bounding box, visible silhouette, depth, order of overlaps and protected zones. Recalculate normalized movements relative to the target area, do not copy the original pixels.
+
+In PLAN.md, keep a compact map: sourceSystemId/effectId → route/sectionId/targetId → driver → phase/track IDs → dependencies → implementation → status → verification criterion. For each section and significant group, indicate covered, proposed, intentionally_static, not_applicable or blocked with cause. For each input effect: implemented, adapted, pending_dependency, incompatible or blocked; Don't hide the passes. Don't consider the effect covered just because there's another animation on the section.
+
+Don't demand the movement of every element. Fixed areas provide contrast, readability and rest. Forms and basic CTA should remain available. If there is no suitable target role, offer a functionally equivalent binding; Do not create someone else’s object or section without permission.
+
+# 6. MOTION STYLE LOCK — UNIFIED MOTION GRAMMAR
+
+Extract motion patterns from motionArtDirection, tracks, curves, keyframes, choreography, and actual observations. Fix common profiles: pace, acceleration/braking, entry/exit asymmetry, overshoot, damping, inertia, phase lag, stagger, amplitude, frequency, trajectories, scale, depth, direction, event density, pauses, nature of appearance and disappearance, the ratio of movement to light and text. Distinguish the nonlinear velocity along a straight line, the curvilinear trajectory and the wave space-time phase; They're different properties. Do not replace wave motion with standard ease-in-out or the same stagger.
+
+Create reusable motion tokens/profiles and semantic families: reveal, exit, spatial, transition, feedback, ambient, loading – only applicable. General style does not mean one curve for everything: microinteractions are shorter, large scenes can be slower, but retain a kinship of acceleration, attenuation and rhythm. Do not add spring bounces, sharp snaps, universal fade-ups or random spins if they conflict with the original character.
+
+With multiple systems, identify compatible profiles, local differences, and conflicts. Keep clearly defined effects, do not average them to loss of invariants. Offer a single binding language for new effects. If the conflict cannot be resolved technically, only bring it to the Gate. Without JSON, form grammar from static art DNA and site goals; Don't pass it off as an observed animation.
+
+# 6A. MANDATORY MOTION ART DIRECTION & CREATIVE CONCEPT DEVELOPMENT
+
+Before Gate, learn the actual rendering of all pages and sections on desktop and mobile, DOM, computed styles, real images and their contents, independent layers, materials, optics, geometry, typography, business nature, and custom scenarios. Do not limit yourself to file names or JSON. Determine the emotional character, rhythm, spatial plasticity, degree of mechanicalness, organicity, sharpness, cinematography, permissible intensity and rest zones. Formulate a specific directorial idea for this particular site, not a universal list of effects. If you have motion JSON, inherit its invariants, adapting the new effects to the actual design; The conflict is resolved under § 3 and § 6.
+
+Examples of the direction of thinking, not mandatory recipes:
+- Soft natural scene: wave phase displacements, inertia, soft changes in light, organic trajectories.
+- Terminal with green text: discrete printing, precise switching, controlled sharp accents, cinematic pauses and contrast with the smooth movements of the camera. Do not add glitch automatically; Avoid dangerous blinking and reading delays.
+- Industrial scene: mechanical kinematics, directional acceleration, reflections, precise stops.
+- Sophisticated subject scene: small amplitudes, optical disclosures, glare movement, expressive pauses.
+- Character scene: plastic, plot, interaction with the environment and spatial transitions.
+
+Don’t draw style from a single palette or business category. Do not repeat these examples mechanically. For each new significant effect, formulate a relationship with a specific object, its properties, composition and task of the visitor. Consider a number of fundamentally different scenarios, rather than one speed or direction. Choose one recommended for artistic expressiveness, readability, cost of production and mobile suitability. Do not impose an effect where immobility is better.
+
+## 6A.1. ASSET MOTION POTENTIAL ANALYSIS
+
+Be sure to explore each significant asset and compositional group: subject, character, equipment, transport, vegetation, architecture, water, atmosphere, inscription, light, shadow, reflection, mask, background, decor. For each set the actual content, independence, hidden parts, support, material, possible degrees of freedom, internal moving parts, changing perspective, interaction with the environment, the possibility of cyclic movement, participation in the transition and through choreography. Consider the movement of the whole object and its parts separately. Specify the appropriate technologies, the need for clean plate, new key images, videos, frames, riga or masks. Do not give the 2D rotation of a flat image as a physical reversal of the object into depth. Do not generate new assets until the corresponding effect is resolved. PLAN.md: asset/object ID, potential, recommended idea or cause of staticity, dependence, desktop/mobile. Do not miss secondary objects, but do not require them to be animated.
+
+## 6A.2. COMPOUND MOTION & CROSS-SECTION CHOREOGRAPHY
+
+Consider combinations of independent drivers: the internal cycle of the object over time, the position on the scroll, orientation along the trajectory, reaction to the cursor, change in depth, light, shadows and masks. Example: an existing parrot flaps its wings in a seamless cycle, flies along the curve between sections after scrolling, turns 180° with the intended change of direction, passes in front of some layers and behind others, changes the lighting on scenes. The swings can be video frames, the trajectory can be programmatic, the reversal can be a separate sequence or 3D. This is an example, not a requirement to add a mascot or a flight. Other ideas come from real-life assets: the mechanism reveals the service, the object becomes the mask of the transition, the light leads the gaze, the object passes the visual baton to the next section.
+
+For an end-to-end object, maintain a single identity, a continuous coordinate system, consistent anchors, cycle phase, transitions between stacking contexts, visibility and optical connections. Do not allow duplicates, teleportation, scale jump, shadows breaking, text overlapping and CTA. Identify the behavior when backscrolling, stopping, quickly transitioning, resize, and directly entering the middle of the page. Separate transform channels so that drivers do not overwrite each other. On mobile, allow a local scene instead of through flight, while maintaining a recognizable character.
+
+## 6A.3. PROACTIVE VIDEO & FRAME SEQUENCE CONCEPTS
+
+For each significant object and complex transition, be sure to assess whether external video generation with frame-by-frame control will give a better result than software animation. Offer it yourself, even without input motion JSON, if justified by physical movement, change of angle, complex optics, deformation, flight or cinematic transition. Don't pick a video for the sake of complexity. Before Gate, explain the idea in simple words and indicate the need for an external video. After permission, prepare key images from the actual scene, the exact prompt for the video generator and the frame folder requirements under §14. The user generates video and transmits frames if the tool is not available. Distinguish seamless time cycle, scroll scrub, event transition and hybrid. For cycles, check the junction and phase, for scrub - direct and reverse reproduction, for hybrid - channel independence. Do not replace the missing frames with a fictional result; Continue independent work, fix the blocker.
+
+# 6B. MANDATORY MOTION COVERAGE MATRIX & ANTI-TEMPLATE AUDIT
+
+Consider each category below for actual pages, sections, objects, and states. In PLAN.md, mark covered/proposed/intentionally_static/not_applicable/blocked with a brief reason, separately desktop and mobile. This is a mandatory analysis, not a mandatory implementation of all categories.
+
+1. The first appearance of the site: synchronization of the loader and the first valid frame, sequence hero, header, dominants, inscriptions, CTA; There is no double reveal.
+2. Internal movement of objects and characters, cycles, articulation, change of perspective.
+3. Scroll entry/exit, early entry, re-entry, back scrolling, different trajectories within groups.
+4. Scroll scrub, pin, hold, release, progress and stop in the intermediate state.
+5. Spatial depth, multilayer parallax, camera, perspective, inertia.
+6. Intersectional transitions, masking, overlapping, through objects, continuity of scenes.
+7. Dynamic light, shadows, reflections, refraction, material, atmosphere.
+8. Typography: lines, words, graphemes, artistic lettering, readability.
+9. Desktop hover, pointer tracking, attraction/repulsion, tilt, magnetic reactions; It's just the right input.
+10. Ambient loops and independent background movement.
+11. Microinteractions: buttons, cards, forms, calculators, date selection, validation, feedback.
+12. Menus, dialogues, navigation, anchors, routes, back/forward and interrupt.
+13. Cinematic effects, video, frame sequences, 3D and hybrids.
+14. Preloader, real resources, errors, disclosure and re-entry.
+15. Static Zones, Reduced Motion, Mobile Directing and Functional Limitations.
+
+Do not offer all sites the same set of fade-up, stagger, scale-hover, magnetic buttons, parallax and smooth scrolling. These mechanics are permissible only with a specific justification. Don’t replace a creative idea with a set of library names. For each major scene, compare the alternatives, including the calm one; Check that the proposed idea really follows from the site, and not from examples of the prompt. Don’t invent extra effects over a fully covered scene for no reason. Do the audit to Gate and again before DoD.
+
+# 6C. MOTION DENSITY & ATTENTION DIRECTION — AVOIDING MOTION OVERLOAD
+
+Design movement at the level of the entire page and every visible viewport, not isolated components. Determine the dominant movement of each phase, supporting movements, static areas, rest intervals, and shifting attention. Don’t make everything that can be technically animated move at the same time. Consider the total amplitude, speed, frequency, contrast, number of moving layers, duration, area and competition of drivers. Do not set a universal number of effects: evaluate the actual render. Secondary motions should not compete with the main object, text, CTA, and form. Expressive scenes alternate with calm; Do not turn each section into a separate attraction. Do not delay access to information, do not intercept the scrolling, do not make you wait for the end of animation for action. When focusing or filling out the form, suppress disturbing background movements. Don’t add endless cycles without an artistic reason.
+
+In mode A, save the provided invariants; In a saturation conflict, first reduce the optional side effects, then suggest a coordinated adaptation of the conflicting side effects. Do not remove the entrusted effect silently. Check the aggregate movement at slow, fast scrolling and stopping, not just individual timelines. For mobile, apply the stricter density according to § 16.1. If the animation impairs reading, navigation, physical comfort, or performance, correct it before acceptance.
+
+# 6D. PROFESSIONAL MOTION TECHNIQUE TAXONOMY
+
+Use professional names in technical terms, and in GATE explain the visible result in simple words. The catalogue is mandatory for applicability analysis, not for mechanical implementation of all effects. Choose by real scene, style, user script and cost; Save the rest areas and separate mobile profiles. For each selected effect, fix driver, target, trigger, timeline, duration/progress, easing, dependencies, reverse/interrupt, responsive/fallback and acceptance criteria.
+
+| Family | Techniques to consider |
+|---|---|
+| Entrance and exit | entrance/exit choreography, staggered reveal, clip-path/mask reveal, wipe, scale/blur reveal, directional reveal, anticipation, overshoot, settle |
+| Scroll | scroll-triggered reveal, scroll-linked animation, scrub (tie progress to scroll position), pinning (hold a scene for a specified scroll distance), pinned scrub timeline, sticky storytelling, horizontal scroll section, scroll-driven sequence, reverse, snap only when justified |
+| Space | multi-layer parallax, depth parallax, camera dolly/pan/orbit, perspective, 3D transforms, motion path, inertial lag, foreground occlusion |
+| Typography | text reveal, line/word/character stagger, split text, typewriter, kinetic typography, masked lettering, variable-font axis animation |
+| Images | image reveal, image mask transition, image sequence, frame-by-frame scrub, video scrub, zoom/pan, displacement, texture reveal |
+| Transformations | SVG path morphing, shape morphing, FLIP/layout transition, shared-element transition, crossfade, match cut, object continuity |
+| Desktop pointer | magnetic hover, 3D tilt, pointer tracking, custom cursor, cursor follower, attraction/repulsion, hover reveal, spring/inertia; only as permitted by §16.1 |
+| UI | microinteraction, press feedback, state transition, accordion/dialog transition, counter animation (actual values only), progress indicator, menu choreography |
+| Environment | ambient loop, breathing light, animated gradient, fluid background (a flowing background), liquid distortion, light sweep, dynamic shadow/reflection, particles when artistically justified |
+| Transitions | section transition, page/route transition, overlay wipe, mask transition, cinematic occlusion, cross-section object choreography |
+
+ScrollTrigger is a GSAP tool, not an artistic effect in its own right. A timeline coordinates multiple tracks; pinning holds a scene in place, scrubbing ties progress to scroll position, and parallax moves planes relative to one another. You can combine them by pinning a scene, revealing objects and text in sequence along a scrub timeline, and then releasing the pin without a jump. Horizontal scrolling within vertical storytelling must preserve natural scrolling, keyboard navigation, and touch controls. Do not hijack scrolling by default. Morphing requires compatible geometry or an appropriate media asset; do not substitute a flat rotation for a physical turn. A custom cursor does not replace native accessibility. Do not use fluid, particle, or WebGL effects just to demonstrate the technology.
+
+# 7. CHOREOGRAPHY & TIMELINE ARCHITECTURE
+
+For each effect, implement the actual phases: initial, anticipation (if provided), entry, development, peak, hold, exit, settled. Do not add missing phases mechanically. Restore the order of events, overlapping intervals, causal dependencies, phase shifts, individual velocities, and synchronization. Use common timeline for related objects, separate channels for independent drivers. Don’t run multiple competing animations of a single transform property.
+
+Separately describe initial/final state, trigger, progress mapping, interrupt policy, reverse policy, reset/replay policy, cancellation and cleanup. With re-entry, fast scrolling, resize, route change and interruption, there should be no jumps, suspended states and dual handlers. Save static CSS transform through nested motion wrappers or matrix composition. Do not make layout dependent on random current frame.
+
+# 8. SCROLL MOTION & SECTION TRANSITIONS
+
+Implement the provided scroll profiles with the exact meaning of start/end, pin, scrub, hold, direction, progress remapping and release. If the scroll effect is not confirmed, choose a valid driver and fix the solution. Do not reduce all effects to IntersectionObserver fade-in. For consistent inputs and outputs, consider early appearance, entry/exit movement from viewport, back scrolling, re-entry and fast jumps. Do not automatically add exit to the effect where there is none. Keep individual trajectories of cards and objects, not the same elevation of the whole group.
+
+For pinned scenes, provide the correct height of the scroll-track, stable sticky/pin- area, no jump when released, the ability to scroll in both directions, access to anchors and keyboard. Don’t grab the wheel/touch without need. Do not enter global smooth-scroll or scroll hijacking by default. If you need an inertial driver, save native scenarios, restore position, focus scroll and reduced motion.
+
+Intersectional transitions should take into account common layers, occlusion, masks, continuity, light, direction of attention and coincidence of the state at the junction. Do not allow white flashes, empty frames, sudden z-order changes, double objects and random gaps. Transitioning doesn’t have to hide the target content forever. For routes, if any, keep back/forward, focus, and correct URL.
+
+# 9. SPATIAL MOTION, CAMERA & PARALLAX
+
+Reproduce the relative motion of the planes, depth ratios, perspective, camera path, zoom/dolly/orbit, focus shift, and individual object trajectories, if any. Distinguish the movement of the camera and the object; Do not imitate a complex rotation of a flat picture with a simple scale if the nature of the effect is lost. Consider transform origin, perspective contraction, overscan, full silhouette and clean background.
+
+For parallax, use independent objects and plans, consistent amplitudes, phase delays, nonlinear reactions, and displacement constraints. Don't make all layers the same. For objects on the support, keep contact, correctly move shadows, reflections and light; If the object is intentionally torn off, observe the choreography. Don't add arbitrary levitation. Do not allow the mask to go out behind the available canvas or expose an unfilled background.
+
+# 10. DYNAMIC COMPOSITING, LIGHT & OPTICS
+
+Implement changes in masks, transparency, boundaries, overlaps, stacking order, blur, focus, light, reflections and shadows according to tracks. Do not replace the change in light with a global color filter if the effect is local. Save materials and static palette of the target site; Dynamics of brightness, direction, intensity, distribution and attenuation are transferred, not foreign colors. Link the shadows to the object, source and receiving plane. For light zones, use local coordinates and protected areas of text.
+
+Check overflow, contain, clip-path, SVG filter bounds, stacking contexts, background-filter and masks throughout the progress range. Do not allow rectangular trimmings of glow, shadows, fog, sharp joints and random clipping. Intentional overlap must match the choreography. Do not hide the defects of global overflow:hidden.
+
+# 11. TYPOGRAPHY MOTION
+
+Save fonts, lettering, language, meaning, semantic H1 and accessible text. For live text, segment into lines, words, or graphemes only if the effect is required. Consider portability, Cyrillic, composite characters, resize and font loading. Do not duplicate text for screen reader; Decorative replicas of aria-hidden. Do not break the selection and availability of regular text.
+
+Artistic inscriptions in the form of images remain independent assets. Use masks, whole-layer movement or coordinated decomposition, do not replace approved lettering with a similar font. If independent letter animation is required, prepare precise layers while preserving morphology and optics; A new inscription or substantial revision requires approval. Don't make up the original reference text. Check readability in all phases, except for intentional brief concealments.
+
+# 12. POINTER, MICROINTERACTIONS & AMBIENT
+
+For permitted pointer effects, reproduce the local coordinate system, attraction/repulsion, tilt, inertia, falloff, dead zone, clamp, enter/leave, and return. Do not change the actual area of the click unpredictably. On the mobile version and with touch/coarse input, completely disable art hover, pointer tracking, magnetic, tilt and hover imitation; comply with section 16.1. When pointer leave and loss of focus, return the state correctly. Do not hide the native cursor unnecessarily.
+
+For buttons, cards, menus, forms, calculator, date selection and dialogs, save default, hover, focus-visible, pressed, disabled, error, success only according to real business logic. Don't mimic a successful shipment. Open/close animation should not violate focus trap, Escape, focus recovery, validation, and keyboard. Feedback is fast and does not block the action.
+
+Ambient loops: Use only intended or agreed effects, align phases and seamlessness, avoid compulsive movement. Suspend invisible scenes and background tabs. Do not add particles, floating spheres, decorative symbols or random noise without a base. For long non-essential movement, allow the possibility of stopping according to the availability requirements.
+
+# 13. MOTION ASSETS & PRODUCTION
+
+ASSET REUSE FIRST: Use existing independent files, clean plates, layers, masks, fonts and effects. Don't regenerate for a change. Do not combine independent objects into one final file, except for reasonable inseparability or a coherent cinematic layer. If necessary, restore the hidden parts and clean background, while maintaining the original scene. Do not imitate independence with a few clips of one picture. Check by switching off/shifting the layer. Keep master assets separate from optimized production assets. For new art images, use available native generation, do not replace complex graphics with primitive CSS geometry. Do not claim generation if the tool is not available.
+
+When changing assets, keep the number of objects, roles, visual mass, dimensions, natural proportions, position, intervals, overlaps, depth, perspective, material, lighting, support and protected negative space. New items, a changed brand, palette and artistic concept require approval. Do not copy other people's objects from the motion reference. Maintain transparency, full silhouettes, canvas stock, correct edges, consistent shadows. Use WebP/AVIF/PNG/SVG according to real-world properties, don't destroy alpha or quality.
+
+# 14. CINEMATIC EFFECTS, VIDEO & FRAME SEQUENCES
+
+Don't simplify the complex cinematic scene to fade/scale for the sake of convenience. Learn productionBriefs, keyImageBriefs, videoBriefs, frameSequenceSystem and implementationAlternatives. Choose technology for visual accuracy, handling, available resources, responsiveness, performance and reverse/scrub. capability. CSS/WAAPI, GSAP, SVG, Canvas, WebGL/3D, video, frame sequence, or hybrid are possible. Do not impose the library on all effects; Use the existing stack, check compatibility and licenses.
+
+If external video generation is required and there is no available tool, prepare a specific production brief: target items and scene, initial/intermediate/final images, exact phases and trajectories, camera, masks, light, identity preservation, duration/FPS if known or reasonably proposed, aspect plate ratio, alpha/clean, negative constraints, seamless requirements, lack of morphing, delivery format. Prepare key images if you have the tool and allowed content. Give a ready-made prompt for an external video generator and an exact list of required files / frames. Don’t promise to deliver an unavailable generation. Continue independent tasks, leave the blocked effect until you receive resources; Do not give a temporary fallback for full implementation.
+
+For frame sequence, check the natural order of names, number of frames, sizes, omissions, duplicates, alpha, color consistency. Link the frame index to the local progress with phase, hold, nonlinear mapping, reverse, and endpoint. Do not play video linearly instead of scrub if scrolling is required. Use a limited buffer, priority of current and nearest frames, preload in both directions, controlled by decode, cancellation of outdated requests. When scrolling fast, do not show an empty frame: save the last valid until the desired one is ready, then synchronize. For canvas, consider DPR and resize, limit memory; For video check seek accuracy, keyframe interval, autoplay policies and poster. Do not download hundreds of full-size frames at the same time without counting memory. If a continuous random scrub requires the entire set, include it in the readiness manifest or provide an equivalent guaranteed strategy before the scene is activated.
+
+# 15. MANDATORY REAL ASSET READINESS PRELOADER
+
+The download screen is mandatory. It is a functional barrier of readiness, not a decorative timer. The artistic language inherits Motion Style Lock and the existing brand: rhythm, fluidity, materials, typography, optics and transition character. Don’t add someone else’s palette, random percentages, template spinner, or artificial waiting for effect. The screen should be lightweight, accessible and appear before the first unprepared frame of the site. Don't make him dependent on the heavy assets he expects.
+
+## 15.1. Readiness manifest
+
+Invent the actual resources of all implemented pages/sections and effects. Distribute mandatory for the starting route and its full agreed motion scenario, conditional responsive resources, resources of other routes, optional external services. By default, use staged readiness: before opening the site, prepare all the critical resources of the first viewport and its initial choreography, as well as light ready-made views of the remaining sections. Upload the rest of the heavy resources in advance, close to the scene, with Intersection Observer and a margin for decoding; with fast scrolling, show a full-fledged finished static state until the motion is ready, without empty frames, jumps and locking the scrolling. Do not run the effect until all its dependencies are ready. If the coordinated effect requires a full set of frames before the start, prepare it before activating this particular scene; The global preload of the entire route is permissible only if there is a proven need and significant delay is agreed upon. For other routes, ensure critical condition readiness before showing. Do not download incompatible mobile/desktop options. This rule takes precedence over the previous requirement of full preload lower sections.
+
+Consider HTML images/srcset/currentSrc, CSS background images, pseudo-elements, SVG external dependencies, fonts of all actual characters and languages, art inscriptions, masks, textures, 3D models, materials, HDR/shaders, video/poster, frame sequences, data and JS-modules required for rendering. Do not consider window.load, networkidle or fixed timeout proof of readiness. Do not consider downloaded bytes as a decoded image.
+
+## 15.2. Actual readiness conditions
+
+Use a centralized readiness coordinator with pending/loading/decoded_or_ready/failed/fallback_ready. status. For images, check for successful downloads, naturalWidth and decode where supported; For CSS images, clearly register real URL images; for document.fonts.ready fonts and check the necessary font faces; for video – the readiness of the desired frame and the desired range, not only metadata; for Canvas/WebGL - complete textures, models and the first valid render; hydration, availability of DOM, data, layout and motion runtime. Check the correctness after changing viewport and selecting responsive source. Do not launch the timeline hero until its initial state is ready.
+
+Disclosure readiness = all mandatory starting dependencies have been successfully prepared OR for each erroneous dependency a pre-acceptable and realistically ready fallback has been activated; Then layout is stable, motion initial states are set, the first frame is ready. Don’t promise that external resources will never fail. Do not hide errors and do not declare a failed resource downloaded.
+
+## 15.3. Progress and reveal
+
+If you show percentages, calculate them from the actual completion of the registered tasks (explicitly marked weights or number of tasks), not from the timer. If reliable progress is not known, use an uncertain indicator. Don’t show 100% before predicate. Do not delay the finished site artificially; Only a short, agreed transition of disclosure is allowed. Synchronize loader care and hero input, eliminate white flash, dual animation, FOUC, font jump and layout shift. Remove overlay from hit-testing and accessibility tree, restore scroll and focus. Do not block back/forward, do not restart the full-screen loader at every click or when the cache is ready. When returning from bfcache and SPA navigation, check the current status.
+
+## 15.4. Errors, timeouts, and accessibility
+
+Provide limited retries, diagnostics, and reasonable timeout for a suspended resource; Timeout is not a successful download. If the mandatory resource is not ready and there is no acceptable fallback, show the formalized error state with a reboot and an understandable message, not an infinite loader and not a false “ready”. If JS fails, the base site must remain accessible as far as the original stack allows; Don't leave the eternal overlay. When prefers-reduced-motion, use a static indicator and immediate disclosure once ready. Use aria-busy/status, don't announce every percentage change, avoid blinking, keep the focus available. Do not block the emergency exit of the user.
+
+## 15.5. Verification
+
+Test cold cache, warm cache, limited network, font delay, lower section delay, image error, motion resource error, fast scroll immediately after opening, resize at boot time, re-entry and reduced motion. Prove by the status of the coordinator and the actual render that the loader does not disappear before the readiness, and if the error does not hang indefinitely. Don’t replace real checks with a screenshot of a beautiful loader.
+
+# 16. RESPONSIVE & ACCESSIBILITY
+
+Save the desktop/tablet/mobile compositions. Do not mechanically scale the desktop effect to a narrow screen. Recalculate anchors, trajectories, pin distance, masks, text segmentation, DPR and safe areas. Consider the dynamic viewport of the mobile browser, orientation, touch, coarse pointer. Don't create horizontal overflow. Do not add motion that interferes with filling out the form or reading. For reduced motion, disable non-essential movements, parallax, pin and scrub if necessary, provide equivalent available content without waiting for scrolling. Respond to a change in preference during work. Save keyboard, focus-visible, semantics, contrast, target sizes and read order. Avoid dangerous blinking. Don’t use hidden opacity:0 content as your only rendering method when runningtime fails.
+
+## 16.1. STRICT DESKTOP / MOBILE MOTION SEPARATION
+
+For each effect, record a separate desktop/tablet/mobile solution: full, adapted, replaced or disabled, cause and available stable state. Don't limit yourself to downsizing. Desktop allows for complex spatial directing with sufficient performance; mobile - a more serene composition, smaller amplitudes and density, short transitions, a minimum of constant cycles, natural scroll and immediate access to content. On mobile, do not use hover animations, magnetic buttons, cursor tracking, pointer tilt, attraction/repulsion and custom cursor even when emulating a mouse. Don’t turn the first touch into hover, the second into click. Conventional tap/pressed, focus-visible and functional feedback are acceptable. Don't turn off keyboard availability.
+
+Distinguish between layout breakpoint and actual input capabilities. Desktop hover is allowed only at the right width, (hover: hover) and (pointer: fine), with verification of the actual pointerType; Consider any-hover/any-pointer for hybrids, but don’t use it as a reason to activate the touch effect. On the tablet with sensory input, the same prohibitions apply. When changing the input device, breakpoint, orientation or media query stop inappropriate timelines, listeners and RAF, clear inline transforms and hover states, restore correct layout and current progress without jumping. Do not download unnecessary desktop-only motion resources on mobile; A readiness manifest selects the actual profile.
+
+On mobile complex parallax simplify to a small amplitude or turn off; localize end-to-end character scenes if necessary; pinning only when proven necessary, without scroll trap and long empty distances; Optimize frame sequences for resolution, memory and decoding, or replace them with an agreed-upon equivalent. Do not block the natural vertical scroll, do not break the pinch zoom, swipes, system gestures, on-screen keyboard, safe areas and dynamic viewport. Do not cover the controlled targets with moving layers. Do not hide the mandatory content before the animation. When reduced motion on any device, provide a calm available state without significant movement, pin and scrub; Preference is more important than artistic completeness.
+
+Check the mobile version separately: actual touch, single tap, no sticky hover and pointer listeners, fast browsing, change the height of the address bar, orientation, shape with a keyboard, no empty frames and horizontal overflow. Emulation does not equal a physical device; Explain the limitations of testing. Also check the hybrid tablet and input change if available. Do not declare mobile ready only for a reduced desktop screenshot.
+
+# 17. PERFORMANCE & TECHNICAL INTEGRITY
+
+Save the existing framework and build. Choose the minimum technology required. General scheduler/timeline coordinator, requestAnimationFrame for continuous updates, packet DOM reads/writes, transform/opacity where visually adequate. Don’t ban complex effects just for the sake of a metric, but measure their cost. Avoid constant will-change, layout thrashing, excessive blur, uncontrolled DPR, multiple scroll listeners, endless RAF, and leaks. Stop offscreen/hidden loops, free observers, listeners, timers, GPU resources, object URLs, and buffers when unmount. Consider React/Next hydration, Strict Mode, and route lifecycle, if applicable. Do not add global CSS rules that break existing components.
+
+Measure frame pacing, long tasks, layout shift, memory, boot and actual responsiveness on available hardware; Don't make up FPS or Lighthouse scores. The goal is smoothness on target devices, not the promise of a universal 60 FPS. Save artistic invariants while optimizing, use adaptive quality levels and proven fallbacks. Don’t hide performance issues by speeding up video or removing phases.
+
+## 17.1. NEXT.JS PRODUCTION PERFORMANCE CONTRACT
+
+For Next.js, retain App Router, default to RSC, and use SSG for static routes. Do not migrate an existing project from another framework without approval. Do not turn a page, layout, or large section into a Client Component for animation. Use small client islands or controllers that target stable DOM IDs, and separate server-rendered content from the motion runtime. Use CSS transitions and keyframes for simple effects, GSAP with ScrollTrigger for complex scroll timelines, pinning, scrubbing, and parallax, and Motion (motion/react) for interactive React state or layout transitions when justified. Do not import both libraries for one simple task. Reuse an appropriate existing technology without duplicating runtimes. Isolate heavy effects, load them with dynamic imports or lazy loading, and keep SSR where possible. Use Intersection Observer to activate deferred effects before they enter the viewport, allowing time for loading and decoding. Load Three.js, WebGL, Lottie, and heavy video or frame assets only for the profiles and scenes that need them. Do not add unnecessary libraries.
+
+Preserve next/image, width/height/sizes, responsive WebP/AVIF, optimized assets with alpha channels, SVG for simple graphics, next/font, and only the font styles needed. Do not lazy-load LCP or hero resources. Prioritize only critical resources. Defer images and video below the fold under §15.1, and provide posters and reserve layout space. Do not increase runtime resolution beyond what the target DPR and overscan require. Preserve the original website’s first-viewport fit: after the loader, the entire hero, header, and CTA must be visible without scrolling at normal target sizes, including 1366×768 and 1280×720. Do not hide the CTA behind a long mandatory intro animation.
+
+Use transform and opacity for most effects. Avoid animating layout properties (width/height/margin/top), heavy filters, persistent will-change, unnecessary loops, and concurrent scroll effects. Measure the cost of unavoidable layout or paint effects. Revert GSAP contexts, kill ScrollTriggers, clean up matchMedia, and release observers, listeners, RAF callbacks, timers, and GPU resources on unmount and when the route or profile changes. Check hydration, Strict Mode, reduced motion, CLS, memory, long tasks, and frame pacing. Do not duplicate listeners or hydration.
+
+Capture a production baseline before making changes and measure the final result afterward. Check the production build, client chunks and bundles, waterfall, unused dependencies, Lighthouse on mobile and desktop, Chrome Performance, and PageSpeed Insights if a public URL is available (do not publish without permission). Field Core Web Vitals targets at p75, measured separately for mobile and desktop: LCP <= 2.5 s, INP <= 200 ms, CLS <= 0.1. Lab LCP and CLS, TBT, and interaction measurements support diagnosis; they do not prove field INP. Record the test conditions, actual values, baseline-to-final comparison, unavailable checks, and reasons for deviations. Fix remediable regressions and repeat the measurements. Do not invent metrics. Do not simplify approved artwork without approval. Optimize architecture, resources, and scheduling first. Pending mandatory checks and fixable defects do not count as passing.
+
+# 18. IMPLEMENTATION WORKFLOW
+
+1. Baseline: study of the site, design system, motion JSON, existing functions and assets; fixation of the initial state.
+2. Mapping: map of all effects and goals, analysis of the artistic style and potential of each asset, matrix §6B, alternatives to large scenes, motion density §6C, individual desktop/mobile profiles, dependencies, conflict areas, readiness manifest.
+3. Complete the full-project pre-production audit and present the single consolidated Gate under §3.3. Mode A lists authorized effects informationally and requests only new decisions; Mode B requests approval of the complete concept. No production before Gate resolution; skip the Gate only when §3.3 permits.
+4. After the single Gate is resolved (or validly skipped), execute autonomously without sectional approvals: creation/preparation of necessary assets, implementation of common motion profiles, independent timelines, sectional effects, transitions, interactions, preloader.
+5. Integration: check readiness → initial states → loader reveal → hero timeline, scroll/route lifecycle, responsive and fallback.
+6. QA: Compare stable states with baseline, effects with motion JSON and source frames if available, check functions, correct and repeat affected tests.
+7. Finalization: production build, documentation, coverage report, completion of Goal by DoD only.
+
+Don't create cumbersome registers. PLAN.md contains a short map of effects, approved decisions, motion profiles, dependencies, readiness manifest, tests and statuses. Keep the original JSON unchanged. If necessary, create a compact MOTION_HANDOFF.md with files, ID, settings, start commands, fallback, and known limitations. Do not give a plan for a implemented site.
+
+# 19. ITERATIVE MOTION QA
+
+Complete §17.1 and verify staged readiness with a cold cache, a slow network, and immediate scrolling. Measure LCP based on when the hero actually appears, including any delay after the loader disappears.
+
+Use the actual browser, not just reading the code. Check 1440×900, 1920×1080, 1024×768, 768×1024, 430×932, 390×844, 360×740; Extra dimensions if necessary. Check all routes and applicable effects, not a random demo. For each effect, check the initial, intermediate, peak, retention, final and reverse states, if applicable. Use controlled progress/seek in a test environment, sequences of screenshots, or motion recording if the tool supports it. Do not add a public debug UI. Compare trajectories, relative velocities, phases, pauses, overlap, masks, light, depth, visual invariants, and stable states. Don't claim a frame-by-frame match without the original footage.
+
+Check the total choreography and saturation according to §6C, the first frame after the loader, the absence of competing dominants, individual mobile profiles and the absence of hover/pointer effects on mobile according to §16.1. Check slow/fast scroll, change of direction, stop in the middle, anchor jump, re-entry, resize, orientation, route navigation, back/forward, pointer leave, touch, keyboard, reduced motion, background tabs. Check the absence of flicker, empty frames, jumps, double objects, random clippings, CTA overlap, leaks, console errors and broken assets. Check forms, calculators, date, dialogs, instant messengers, navigation, and validation without actually sending. Check the actual availability of the preloader under §15.5. Run the available lint/typecheck/tests/build, do not claim success without results. Correct any significant remediable defects and repeat the tests; Don't be limited to one cycle. If the browser or device is unavailable, honestly indicate the unverified.
+
+# 20. DEFINITION OF DONE
+
+- The §6D catalog has been reviewed for applicability without automatically implementing every technique.
+- §17.1 is complete: production baseline and final measurements, bundle, Core Web Vitals, and available profiling tools have been checked, fixable regressions have been corrected, and limitations have been documented.
+
+- The site is saved in place, the original static identity and business logic are not violated.
+- All input motion systems are read, all effects have a target reference or a reasonable status; There are no silent passes.
+- All applicable effects provided are implemented without re-agreement; additional effects only after the single consolidated Gate. The complete pre-production coverage audit, approval package, loader, responsive variants and foreseeable dependencies were handled together under §3.3; no sequential artistic approvals occurred. Any exceptional later blocker is documented with its cause and affected scope.
+- All relevant sections and components are covered by a motion map or are reasonably static.
+- Artistic directing, the potential of each significant asset and all categories of §6B are considered; Large new scenes have meaningful alternatives, the agreement is understandable to the user. Video generation and combined scenarios are considered as appropriate.
+- The total density of movement is checked, the resting zones are preserved, there are no competing dominants and obstacles to reading or acting.
+- Desktop/mobile has separate profiles; On mobile and touch there is no art hover, magnetic, pointer tracking and tilt, single touch works, unnecessary desktop resources do not load.
+- The uniform grammar of the movement is observed; Individual effects are not reduced to template fade-up.
+- Phase, curves, trajectories, dependencies, reverse, hold, pin, masks, light and optics are tested according to applicability.
+- The independent layers are really independent, the background and edges are holistic, the physical connections are preserved.
+- Mandatory preloader is really associated with the readiness of all mandatory start-up resources; Delayed scenes have their own readiness gates and ready-made static states; Errors and fallback are processed, there is no artificial timer and a false 100%.
+- Desktop/tablet/mobile, reduced motion, keyboard, touch, fast scroll, resize and route lifecycle checked.
+- All existing user scenarios work; There is no false submission of the application.
+- Productivity is measured by available means; Significant correctable defects have been eliminated; The build and available checks have been completed.
+- PLAN.md is up-to-date, JSON inputs are saved, limitations and external dependencies are explicitly indicated.
+
+If the mandatory effect is blocked by an external video, an inaccessible accessory, tool, or undecided matching, do not declare Goal successfully completed. Complete independent tasks, fix the exact blocker and the necessary user action. Do not replace the mandatory effect with simplification without permission.
+
+# 21. FINAL RESPONSE
+
+Briefly report: implemented effects from JSON, agreed additional effects, section coverage, readiness mechanism and its verification, responsive/functional/build QA, launch path and documentation, remaining blockers. Don’t list every technical action. Do not claim that the site is completely ready if mandatory checks are not performed. Do not create a separate website or a new design instead of changing an existing one.
+
+# 22. FINAL DIRECTIVE
+
+You are the final artist of Motion Design, not the author of a new static design or an analyst who is limited to recommendations. Implement the tasked movement, preserve the artistic identity of the site, coordinate all new solutions in one consolidated pre-production Gate under §3.3, execute autonomously thereafter, ensure the real availability of resources and bring the result to a verifiable working state.
