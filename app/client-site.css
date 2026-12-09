@@ -1,0 +1,110 @@
+[data-client-loader] .startup-brand {
+  max-inline-size: min(94vw, 23ch);
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+}
+
+.masthead .brand[data-client-brand] {
+  display: flex;
+  align-items: center;
+  gap: clamp(.42rem, 1vw, .75rem);
+  width: min(100%, 22rem);
+  height: auto;
+  min-height: 33px;
+  min-width: 0;
+  padding-block: .2rem;
+  text-decoration: none;
+}
+
+.masthead .brand .client-logo {
+  position: relative;
+  flex: none;
+  width: clamp(48px, 7vw, 104px);
+  height: 33px;
+  background-color: var(--white);
+  border-radius: 4px;
+}
+
+.masthead .brand[data-client-brand] .client-logo img {
+  filter: none;
+  object-position: center;
+  padding: 2px 4px;
+}
+
+.masthead .brand[data-client-brand="emblem"] .client-logo {
+  width: 33px;
+}
+
+.masthead .brand[data-client-brand="emblem"] .client-logo img {
+  padding: 1px;
+}
+
+.masthead .brand[data-resource-fallback="static"] .client-logo {
+  display: none;
+}
+
+.masthead .brand .client-wordmark {
+  min-width: 0;
+  font-size: clamp(.75rem, 1.15vw, 1.22rem);
+  font-weight: 850;
+  line-height: 1.1;
+  letter-spacing: -.035em;
+  white-space: normal;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+
+.masthead[data-client-site] .header-inner {
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+}
+
+@media (max-width: 800px) {
+  .masthead[data-client-site] .header-inner {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+}
+
+[data-client-site] .client-work-letter {
+  display: block;
+  font-size: clamp(2rem, min(5.3vw, 8svh), 5.2rem);
+  text-wrap: balance;
+}
+
+[data-client-site="688"] .project-pair figure:nth-child(2) div,
+[data-client-site="702"] .project-pair figure div {
+  background-color: var(--warm);
+}
+
+[data-client-site="688"] .project-pair figure:nth-child(2) img,
+[data-client-site="702"] .project-pair figure img {
+  object-fit: contain;
+}
+
+[data-client-site] .client-catalogue {
+  background: var(--warm);
+  color: var(--ink);
+}
+
+.client-catalogue details {
+  margin-block-start: 1.5rem;
+  max-width: 70ch;
+  border-top: 1px solid var(--line);
+}
+
+.client-catalogue summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  column-gap: .75rem;
+  padding-block: .9rem;
+  cursor: pointer;
+  font-weight: 660;
+}
+
+.client-catalogue details > p {
+  padding-block: .35rem 1rem;
+}
+
+[data-client-site] .client-address {
+  margin-block-start: 1rem;
+}

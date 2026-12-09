@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect } from "react";
+import { chairRetreat, pinnedScenes } from "./scene-motion";
 import { startupEvent } from "./startup";
 
 const faqEasing = "cubic-bezier(.22, .61, .36, 1)";
@@ -30,16 +31,6 @@ export function MotionDirector() {
     const heroFloor = document.querySelector<HTMLElement>(".hero-floor");
     const heroSwatch = document.querySelector<HTMLElement>(".swatch");
 
-    const workSection = document.getElementById("work");
-    const workLetter = document.querySelector<HTMLElement>("[data-scrub='work-letter']");
-    const workHatch = document.querySelector<HTMLElement>("[data-scrub='work-hatch']");
-    const workWipeDiv = document.querySelector<HTMLElement>("[data-scrub='work-wipe'] > div");
-    const workWipeImg = document.querySelector<HTMLElement>("[data-scrub='work-wipe'] > div img");
-    const workBeforeImg = document.querySelector<HTMLElement>("#work .project-pair figure:first-child > div img");
-
-    const servicesSection = document.getElementById("services");
-    const serviceCards = [...document.querySelectorAll<HTMLElement>("#services [data-scrub='card']")];
-
     const materialsSection = document.getElementById("materials");
     const materialCards = [...document.querySelectorAll<HTMLElement>("#materials [data-scrub='card']")];
 
@@ -65,12 +56,6 @@ export function MotionDirector() {
       heroContact,
       heroFloor,
       heroSwatch,
-      workLetter,
-      workHatch,
-      workWipeDiv,
-      workWipeImg,
-      workBeforeImg,
-      ...serviceCards,
       ...materialCards,
       ...leads,
       ...counterDowns,
@@ -80,14 +65,15 @@ export function MotionDirector() {
       b2bUnits.front,
     ].filter((el): el is HTMLElement => Boolean(el));
 
-    const allSections = [...document.querySelectorAll<HTMLElement>("section[data-section-id]")];
-    const darkSectionIds = new Set(["work", "services", "materials", "reviews", "request"]);
-
     let rafId = 0;
     let heroSettleTimer: ReturnType<typeof setTimeout> | undefined;
     let lastTone: string | null = null;
 
     const isFinePointerDesktop = () => !reducedMq.matches && finePointerMq.matches && !coarsePointerMq.matches;
+    const wide = window.matchMedia("(min-width: 1000px)");
+    const enableScenes = () => wide.matches && isFinePointerDesktop();
+    const pins = pinnedScenes(header, enableScenes, scheduleTick);
+    const retreat = chairRetreat(heroSection, enableScenes, scheduleTick);
 
     function resetAllScrubStyles() {
       for (const el of scrubNodes) {
@@ -105,20 +91,7 @@ export function MotionDirector() {
 
     function updateHeaderTone() {
       if (!header) return;
-      const headerRect = header.getBoundingClientRect();
-      let tone = "cream-top";
-      if (window.scrollY > 12) {
-        const sampleY = headerRect.bottom + 4;
-        let isDarkUnder = false;
-        for (const sec of allSections) {
-          const r = sec.getBoundingClientRect();
-          if (r.top <= sampleY && r.bottom > sampleY) {
-            isDarkUnder = darkSectionIds.has(sec.dataset.sectionId ?? "");
-            break;
-          }
-        }
-        tone = isDarkUnder ? "light" : "dark";
-      }
+      const tone = window.scrollY > 0 ? "dark" : "cream-top";
       if (tone !== lastTone) {
         lastTone = tone;
         header.dataset.tone = tone;
@@ -131,14 +104,14 @@ export function MotionDirector() {
       const vh = window.innerHeight || 900;
 
       if (reducedMq.matches || document.hidden) return;
+      pins.update();
+      retreat.update();
 
       const richDesktop = isFinePointerDesktop();
       const scale = richDesktop ? (desktopMq.matches ? 1 : 0.65) : 0.4;
 
       // --- BATCHED READS ---
       const heroRect = heroSection?.getBoundingClientRect();
-      const workRect = workSection?.getBoundingClientRect();
-      const servicesRect = servicesSection?.getBoundingClientRect();
       const materialsRect = materialsSection?.getBoundingClientRect();
       const b2bRect = b2bSection?.getBoundingClientRect();
       const lineRects = scrubLines.map(el => el.getBoundingClientRect());
@@ -151,51 +124,15 @@ export function MotionDirector() {
       // 1. #hero continuous bidirectional depth scrub (fine-pointer desktop)
       if (richDesktop && heroRect && heroRect.bottom > -80) {
         const p = clamp(-heroRect.top / Math.max(heroRect.height, 400), 0, 1);
-        if (heroChair) {
-          heroChair.style.transform = `translate3d(0, ${(-36 * p * scale).toFixed(2)}px, 0) scale(${(1 - 0.025 * p * scale).toFixed(4)})`;
-        }
         if (heroShadow) {
-          heroShadow.style.transform = `translate3d(0, ${(-14 * p * scale).toFixed(2)}px, 0)`;
           heroShadow.style.opacity = (0.7 - 0.25 * p).toFixed(3);
         }
         if (heroContact) {
-          heroContact.style.transform = `translate3d(0, ${(-14 * p * scale).toFixed(2)}px, 0)`;
           heroContact.style.opacity = (1 - 0.3 * p).toFixed(3);
         }
         if (heroFloor) heroFloor.style.transform = `translate3d(0, ${(22 * p * scale).toFixed(2)}px, 0)`;
         if (heroLetter) heroLetter.style.transform = `translate3d(0, ${(-16 * p * scale).toFixed(2)}px, 0)`;
         if (heroSwatch) heroSwatch.style.transform = `translate3d(0, ${(-48 * p * scale).toFixed(2)}px, 0)`;
-      }
-
-      // 2. #work continuous bidirectional wipe + diagonal hatching weave (desktop & mobile)
-      if (workRect && workRect.top < vh + 120 && workRect.bottom > -120) {
-        const raw = clamp((vh * 0.94 - workRect.top) / (vh * 0.56), 0, 1);
-        const e = easeOutPow(raw, 2);
-        const clipPct = ((1 - e) * 100).toFixed(1);
-        if (workHatch) {
-          workHatch.style.clipPath = `inset(0 ${clipPct}% 0 0)`;
-        }
-        if (workWipeDiv) {
-          workWipeDiv.style.clipPath = e >= 0.995 ? "" : `inset(0 ${clipPct}% 0 0)`;
-        }
-        if (workWipeImg) {
-          workWipeImg.style.transform = e >= 0.995 ? "" : `scale(${(1.07 - 0.07 * e).toFixed(4)})`;
-        }
-        if (workBeforeImg) {
-          workBeforeImg.style.transform = e >= 0.995 ? "" : `scale(${(1.04 - 0.04 * e).toFixed(4)})`;
-        }
-        if (workLetter && richDesktop) {
-          workLetter.style.transform = `translate3d(0, ${((1 - e) * 20 * scale).toFixed(2)}px, 0)`;
-        }
-      }
-
-      // 3. #services 3-card depth drift (desktop bidirectional)
-      if (richDesktop && servicesRect && servicesRect.top < vh + 100 && servicesRect.bottom > -100) {
-        const prog = clamp((vh * 0.5 - (servicesRect.top + servicesRect.height * 0.5)) / (vh * 0.72), -1, 1);
-        serviceCards.forEach((card, i) => {
-          const offset = (1 - i) * prog * -16 * scale;
-          card.style.transform = `translate3d(0, ${offset.toFixed(2)}px, 0)`;
-        });
       }
 
       // 4. #materials 3-card depth drift (desktop bidirectional)
@@ -298,6 +235,8 @@ export function MotionDirector() {
     }
 
     function applyProfile() {
+      pins.measure();
+      retreat.profile();
       if (reducedMq.matches) {
         root.dataset.motionProfile = "reduced";
         delete root.dataset.motion;
@@ -383,37 +322,19 @@ export function MotionDirector() {
       }
     }
 
-    function onAnchorClick(event: MouseEvent) {
-      if (event.defaultPrevented || event.button || event.ctrlKey || event.shiftKey || event.metaKey || event.altKey || !(event.target instanceof Element)) return;
-      const link = event.target.closest("a[href]");
-      if (!(link instanceof HTMLAnchorElement) || link.target) return;
-      const url = new URL(link.href);
-      if (url.origin !== window.location.origin || url.pathname !== window.location.pathname || !url.hash) return;
-      // ?intent=...#request links are handled by RequestForm
-      if (url.hash === "#request" && url.searchParams.has("intent")) return;
-
-      const id = url.hash.slice(1);
-      const target = document.getElementById(id);
-      if (!target) return;
-
-      event.preventDefault();
-      if (window.location.hash) {
-        window.history.replaceState(null, "", window.location.pathname + window.location.search);
-      }
-      const headerH = header?.getBoundingClientRect().height ?? 0;
-      const y = id === "top" ? 0 : Math.ceil(window.scrollY + target.getBoundingClientRect().top - headerH + 1);
-      window.scrollTo({ top: Math.max(0, y), behavior: reducedMq.matches ? "auto" : "smooth" });
+    function onVisibilityChange() {
+      if (document.hidden) retreat.reset();
+      scheduleTick();
     }
 
     applyProfile();
     handleHeroStartupReveal();
 
     document.addEventListener(startupEvent, handleHeroStartupReveal);
-    document.addEventListener("click", onAnchorClick);
     window.addEventListener("scroll", scheduleTick, { passive: true });
     window.addEventListener("resize", applyProfile, { passive: true });
     window.addEventListener("hashchange", scheduleTick);
-    document.addEventListener("visibilitychange", scheduleTick);
+    document.addEventListener("visibilitychange", onVisibilityChange);
     reducedMq.addEventListener("change", applyProfile);
     finePointerMq.addEventListener("change", applyProfile);
     coarsePointerMq.addEventListener("change", applyProfile);
@@ -424,12 +345,13 @@ export function MotionDirector() {
       cancelAnimationFrame(rafId);
       clearTimeout(heroSettleTimer);
       resetAllScrubStyles();
+      pins.disconnect();
+      retreat.disconnect();
       document.removeEventListener(startupEvent, handleHeroStartupReveal);
-      document.removeEventListener("click", onAnchorClick);
       window.removeEventListener("scroll", scheduleTick);
       window.removeEventListener("resize", applyProfile);
       window.removeEventListener("hashchange", scheduleTick);
-      document.removeEventListener("visibilitychange", scheduleTick);
+      document.removeEventListener("visibilitychange", onVisibilityChange);
       reducedMq.removeEventListener("change", applyProfile);
       finePointerMq.removeEventListener("change", applyProfile);
       coarsePointerMq.removeEventListener("change", applyProfile);

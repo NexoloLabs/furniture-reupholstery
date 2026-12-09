@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import localFont from "next/font/local";
 import "./style.css";
+import "./client-site.css";
 import { company } from "./content";
 
 const cyrillic = localFont({

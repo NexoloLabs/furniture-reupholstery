@@ -1,0 +1,715 @@
+{
+  "profiles": [
+    {
+      "w": 1440,
+      "h": 900,
+      "active": true,
+      "width": 1440,
+      "height": 900,
+      "header": 75,
+      "top": 900.984375,
+      "depth": 1733,
+      "panelHeights": [
+        661,
+        771,
+        490
+      ],
+      "overflow": false
+    },
+    {
+      "w": 1920,
+      "h": 1080,
+      "active": true,
+      "width": 1920,
+      "height": 1080,
+      "header": 90,
+      "top": 1054.546875,
+      "depth": 2079,
+      "panelHeights": [
+        680,
+        862,
+        492
+      ],
+      "overflow": false
+    },
+    {
+      "w": 1366,
+      "h": 768,
+      "active": true,
+      "width": 1366,
+      "height": 768,
+      "header": 65,
+      "top": 769,
+      "depth": 1476,
+      "panelHeights": [
+        607,
+        634,
+        460
+      ],
+      "overflow": false
+    },
+    {
+      "w": 1280,
+      "h": 720,
+      "active": true,
+      "width": 1280,
+      "height": 720,
+      "header": 65,
+      "top": 721,
+      "depth": 1376,
+      "panelHeights": [
+        578,
+        613,
+        433
+      ],
+      "overflow": false
+    },
+    {
+      "w": 1024,
+      "h": 768,
+      "active": true,
+      "width": 1024,
+      "height": 768,
+      "header": 65,
+      "top": 740.828125,
+      "depth": 1476,
+      "panelHeights": [
+        590,
+        615,
+        350
+      ],
+      "overflow": false
+    },
+    {
+      "w": 768,
+      "h": 1024,
+      "active": false,
+      "width": 768,
+      "height": 1024,
+      "header": 85,
+      "top": 649.953125,
+      "depth": null,
+      "panelHeights": [
+        516,
+        634,
+        309
+      ],
+      "overflow": false
+    },
+    {
+      "w": 430,
+      "h": 932,
+      "active": false,
+      "width": 430,
+      "height": 932,
+      "header": 77,
+      "top": 660.421875,
+      "depth": null,
+      "panelHeights": [
+        441,
+        864,
+        537
+      ],
+      "overflow": false
+    },
+    {
+      "w": 390,
+      "h": 844,
+      "active": false,
+      "width": 390,
+      "height": 844,
+      "header": 70,
+      "top": 607.65625,
+      "depth": null,
+      "panelHeights": [
+        421,
+        912,
+        537
+      ],
+      "overflow": false
+    },
+    {
+      "w": 360,
+      "h": 740,
+      "active": false,
+      "width": 360,
+      "height": 740,
+      "header": 65,
+      "top": 582.9375,
+      "depth": null,
+      "panelHeights": [
+        405,
+        924,
+        569
+      ],
+      "overflow": false
+    }
+  ],
+  "stage": {
+    "chair": {
+      "right": 15.21,
+      "samples": [
+        3.62,
+        -2.6,
+        -7.67,
+        -10.33,
+        -12.54,
+        -13.7,
+        -14.5,
+        -15.05
+      ],
+      "reset": -0.03
+    },
+    "work": {
+      "top": 75,
+      "background": "color(srgb 0.0117647 0.0117647 0.0117647)",
+      "position": "sticky",
+      "panels": [
+        {
+          "id": "work",
+          "opacity": 1,
+          "inert": false,
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "accent": [
+            0.43
+          ]
+        },
+        {
+          "id": "services",
+          "opacity": 0,
+          "inert": true,
+          "transform": "matrix(1, 0, 0, 1, 0, 26)",
+          "accent": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "prices",
+          "opacity": 0,
+          "inert": true,
+          "transform": "matrix(1, 0, 0, 1, 0, 26)",
+          "accent": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    "services": {
+      "top": 75,
+      "background": "color(srgb 0.0117647 0.0117647 0.0117647)",
+      "position": "sticky",
+      "panels": [
+        {
+          "id": "work",
+          "opacity": 0,
+          "inert": true,
+          "transform": "matrix(1, 0, 0, 1, 0, -26)",
+          "accent": [
+            1
+          ]
+        },
+        {
+          "id": "services",
+          "opacity": 1,
+          "inert": false,
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "accent": [
+            0.998,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "prices",
+          "opacity": 0,
+          "inert": true,
+          "transform": "matrix(1, 0, 0, 1, 0, 26)",
+          "accent": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    "prices": {
+      "top": 75,
+      "background": "color(srgb 0.956863 0.921569 0.886275)",
+      "position": "sticky",
+      "panels": [
+        {
+          "id": "work",
+          "opacity": 0,
+          "inert": true,
+          "transform": "matrix(1, 0, 0, 1, 0, -26)",
+          "accent": [
+            1
+          ]
+        },
+        {
+          "id": "services",
+          "opacity": 0,
+          "inert": true,
+          "transform": "matrix(1, 0, 0, 1, 0, -26)",
+          "accent": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "prices",
+          "opacity": 1,
+          "inert": false,
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "accent": [
+            1,
+            1,
+            1,
+            0.873,
+            0
+          ]
+        }
+      ]
+    },
+    "transition": {
+      "top": 75,
+      "background": "color(srgb 0.459269 0.442557 0.425845)",
+      "position": "sticky",
+      "panels": [
+        {
+          "id": "work",
+          "opacity": 0,
+          "inert": true,
+          "transform": "matrix(1, 0, 0, 1, 0, -26)",
+          "accent": [
+            1
+          ]
+        },
+        {
+          "id": "services",
+          "opacity": 0.072,
+          "inert": false,
+          "transform": "matrix(1, 0, 0, 1, 0, -12.31)",
+          "accent": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "prices",
+          "opacity": 0.068,
+          "inert": true,
+          "transform": "matrix(1, 0, 0, 1, 0, 13.69)",
+          "accent": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    "choreography": {
+      "entrySamples": [
+        {
+          "label": "work",
+          "p": 0.08,
+          "items": [
+            {
+              "label": "Работы до и после",
+              "opacity": 1,
+              "translate": "0px"
+            },
+            {
+              "label": "",
+              "opacity": 1,
+              "translate": "0px"
+            },
+            {
+              "label": "До",
+              "opacity": 0.812,
+              "translate": "-6.96px 4.51px"
+            },
+            {
+              "label": "После",
+              "opacity": 0.279,
+              "translate": "23.79px 8.65px"
+            },
+            {
+              "label": "Кресло с деревянными подлокотникамиПотёр",
+              "opacity": 0,
+              "translate": "0px 25px"
+            }
+          ]
+        },
+        {
+          "label": "services-first",
+          "p": 1.17,
+          "items": [
+            {
+              "label": "Что восстанавливаем",
+              "opacity": 1,
+              "translate": "0px"
+            },
+            {
+              "label": "Обновляем обивку и устраняем повреждения",
+              "opacity": 0.548,
+              "translate": "12.66px 5.42px"
+            },
+            {
+              "label": "ДиваныПрямые и угловые, с заменой обивки",
+              "opacity": 0.545,
+              "translate": "-17.28px 10.01px"
+            },
+            {
+              "label": "КреслаНовая обивка, восстановление сиден",
+              "opacity": 0.012,
+              "translate": "0px 37.56px"
+            },
+            {
+              "label": "СтульяПеретяжка сидений и спинок по одно",
+              "opacity": 0,
+              "translate": "38px 16px"
+            },
+            {
+              "label": "Кровати, кухонные уголки и другая мягкая",
+              "opacity": 0,
+              "translate": "0px 20px"
+            }
+          ]
+        },
+        {
+          "label": "services-second",
+          "p": 1.38,
+          "items": [
+            {
+              "label": "Что восстанавливаем",
+              "opacity": 1,
+              "translate": "0px"
+            },
+            {
+              "label": "Обновляем обивку и устраняем повреждения",
+              "opacity": 1,
+              "translate": "0px"
+            },
+            {
+              "label": "ДиваныПрямые и угловые, с заменой обивки",
+              "opacity": 1,
+              "translate": "0px"
+            },
+            {
+              "label": "КреслаНовая обивка, восстановление сиден",
+              "opacity": 0.806,
+              "translate": "0px 7.37px"
+            },
+            {
+              "label": "СтульяПеретяжка сидений и спинок по одно",
+              "opacity": 0.287,
+              "translate": "27.09px 11.41px"
+            },
+            {
+              "label": "Кровати, кухонные уголки и другая мягкая",
+              "opacity": 0,
+              "translate": "0px 20px"
+            }
+          ]
+        },
+        {
+          "label": "prices",
+          "p": 2.32,
+          "items": [
+            {
+              "label": "Сколько стоит перетяжкаЦена зависит от р",
+              "opacity": 1,
+              "translate": "0px"
+            },
+            {
+              "label": "Перетяжка стула1 500–4 000 ₽",
+              "opacity": 1,
+              "translate": "0px"
+            },
+            {
+              "label": "Перетяжка кресла5 000–15 000 ₽",
+              "opacity": 0.825,
+              "translate": "6.31px"
+            },
+            {
+              "label": "Перетяжка прямого дивана12 000–35 000 ₽",
+              "opacity": 0.452,
+              "translate": "19.73px"
+            },
+            {
+              "label": "Перетяжка углового дивана20 000–60 000 ₽",
+              "opacity": 0.106,
+              "translate": "32.17px"
+            },
+            {
+              "label": "Сложная реставрацияот 30 000 ₽",
+              "opacity": 0,
+              "translate": "36px"
+            }
+          ]
+        }
+      ],
+      "reverseSamples": [
+        1,
+        0.548,
+        0.545,
+        0.012,
+        0,
+        0
+      ]
+    },
+    "reverseAndRelease": true,
+    "directAnchor": true,
+    "reducedNoPin": true,
+    "assembledAnchors": {
+      "1440x900": {
+        "work": {
+          "hash": "#work",
+          "y": 1149,
+          "top": 75,
+          "header": 75,
+          "opacity": 1,
+          "inert": false,
+          "values": [
+            {
+              "opacity": 1,
+              "translate": "0px"
+            },
+            {
+              "opacity": 1,
+              "translate": "0px"
+            },
+            {
+              "opacity": 1,
+              "translate": "0px"
+            },
+            {
+              "opacity": 1,
+              "translate": "0px"
+            },
+            {
+              "opacity": 1,
+              "translate": "0px"
+            }
+          ]
+        },
+        "services": {
+          "hash": "#services",
+          "y": 1796,
+          "top": 75,
+          "header": 75,
+          "opacity": 1,
+          "inert": false,
+          "values": [
+            {
+              "opacity": 1,
+              "translate": "0px"
+            },
+            {
+              "opacity": 1,
+              "translate": "0px"
+            },
+            {
+              "opacity": 1,
+              "translate": "0px"
+            },
+            {
+              "opacity": 1,
+              "translate": "0px"
+            },
+            {
+              "opacity": 1,
+              "translate": "0px"
+            },
+            {
+              "opacity": 1,
+              "translate": "0px"
+            }
+          ]
+        },
+        "prices": {
+          "hash": "#prices",
+          "y": 2452,
+          "top": 75,
+          "header": 75,
+          "opacity": 1,
+          "inert": false,
+          "values": [
+            {
+              "opacity": 1,
+              "translate": "0px"
+            },
+            {
+              "opacity": 1,
+              "translate": "0px"
+            },
+            {
+              "opacity": 1,
+              "translate": "0px"
+            },
+            {
+              "opacity": 1,
+              "translate": "0px"
+            },
+            {
+              "opacity": 1,
+              "translate": "0px"
+            },
+            {
+              "opacity": 1,
+              "translate": "0px"
+            }
+          ]
+        }
+      },
+      "1280x720": {
+        "work": {
+          "hash": "#work",
+          "y": 913,
+          "top": 65,
+          "header": 65,
+          "opacity": 1,
+          "inert": false,
+          "values": [
+            {
+              "opacity": 1,
+              "translate": "0px"
+            },
+            {
+              "opacity": 1,
+              "translate": "0px"
+            },
+            {
+              "opacity": 1,
+              "translate": "0px"
+            },
+            {
+              "opacity": 1,
+              "translate": "0px"
+            },
+            {
+              "opacity": 1,
+              "translate": "0px"
+            }
+          ]
+        },
+        "services": {
+          "hash": "#services",
+          "y": 1427,
+          "top": 65,
+          "header": 65,
+          "opacity": 1,
+          "inert": false,
+          "values": [
+            {
+              "opacity": 1,
+              "translate": "0px"
+            },
+            {
+              "opacity": 1,
+              "translate": "0px"
+            },
+            {
+              "opacity": 1,
+              "translate": "0px"
+            },
+            {
+              "opacity": 1,
+              "translate": "0px"
+            },
+            {
+              "opacity": 1,
+              "translate": "0px"
+            },
+            {
+              "opacity": 1,
+              "translate": "0px"
+            }
+          ]
+        },
+        "prices": {
+          "hash": "#prices",
+          "y": 1947,
+          "top": 65,
+          "header": 65,
+          "opacity": 1,
+          "inert": false,
+          "values": [
+            {
+              "opacity": 1,
+              "translate": "0px"
+            },
+            {
+              "opacity": 1,
+              "translate": "0px"
+            },
+            {
+              "opacity": 1,
+              "translate": "0px"
+            },
+            {
+              "opacity": 1,
+              "translate": "0px"
+            },
+            {
+              "opacity": 1,
+              "translate": "0px"
+            },
+            {
+              "opacity": 1,
+              "translate": "0px"
+            }
+          ]
+        }
+      },
+      "directServices": {
+        "hash": "#services",
+        "y": 1804,
+        "top": 75,
+        "header": 75,
+        "opacity": 1,
+        "inert": false,
+        "values": [
+          {
+            "opacity": 1,
+            "translate": "0px"
+          },
+          {
+            "opacity": 1,
+            "translate": "0px"
+          },
+          {
+            "opacity": 1,
+            "translate": "0px"
+          },
+          {
+            "opacity": 1,
+            "translate": "0px"
+          },
+          {
+            "opacity": 1,
+            "translate": "0px"
+          },
+          {
+            "opacity": 1,
+            "translate": "0px"
+          }
+        ]
+      }
+    }
+  },
+  "browser": "Chrome/158.0.8127.108"
+}

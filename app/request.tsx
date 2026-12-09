@@ -2,12 +2,12 @@
 
 import { useEffect, useRef, useState } from "react";
 import type { ChangeEvent, FormEvent } from "react";
-import { company, furniture, intents } from "./content";
+import type { ClientContact } from "./client-profile";
 
 const shortHelp = "До 6 фотографий JPG, PNG или WebP, до 10 МБ каждая.";
 const acceptedFormats = new Set(["image/jpeg", "image/png", "image/webp"]);
 
-export function MobileMenu({ links }: { links: string[][] }) {
+export function MobileMenu({ links, requestLabel = "Оценить по фото" }: { links: string[][]; requestLabel?: string }) {
   const [open, setOpen] = useState(false);
   const button = useRef<HTMLButtonElement>(null);
 
@@ -24,12 +24,21 @@ export function MobileMenu({ links }: { links: string[][] }) {
     <button className="menu-toggle" type="button" ref={button} aria-controls="mobile-links" aria-expanded={open} onClick={() => setOpen(!open)}>{open ? "Закрыть" : "Меню"} <span className={open ? "menu-icon is-open" : "menu-icon"} aria-hidden="true" /></button>
     <nav id="mobile-links" aria-label="Мобильное меню" className={open ? "is-open" : undefined} aria-hidden={!open} inert={!open}>
       {links.map(([label, url]) => <a key={url} href={url} onClick={close}>{label}</a>)}
-      <a href="#request" onClick={close}>Оценить по фото</a>
+      <a href="#request" onClick={close}>{requestLabel}</a>
     </nav>
   </div>;
 }
 
-export function RequestForm() {
+type RequestProfile = {
+  name: string;
+  contact: ClientContact;
+  intents: string[];
+  items: string[];
+  demoNote?: string;
+};
+
+export function RequestForm({ profile }: { profile: RequestProfile }) {
+  const { items: furniture, intents, contact, demoNote } = profile;
   const [intent, setIntent] = useState(intents[0]);
   const [item, setItem] = useState("");
   const [description, setDescription] = useState("");
@@ -89,7 +98,7 @@ export function RequestForm() {
   const itemInvalid = attempted && itemRequired && !item;
   const descriptionInvalid = attempted && description.trim().length < 8;
   const summary = [
-    `Мастерская «${company.name}». ${intent}.`,
+    demoNote ? `Мастерская «${profile.name}». ${intent}.` : `${profile.name}. ${intent}.`,
     item && `Мебель: ${item}.`,
     description.trim(),
     files.length > 0 && `Фото: ${files.length} (прикреплю к сообщению).`,
@@ -138,14 +147,19 @@ export function RequestForm() {
     }
   }
 
-  const number = company.demoNumber.replace(/\D/g, "");
-  const whatsapp = `https://wa.me/${number}${prefill ? `?text=${encodeURIComponent(summary)}` : ""}`;
+  const whatsAppBase = contact.whatsApp;
+  const whatsapp = whatsAppBase && prefill ? (() => {
+    if (demoNote) return `${whatsAppBase}?text=${encodeURIComponent(summary)}`;
+    const url = new URL(whatsAppBase);
+    url.searchParams.set("text", summary);
+    return url.toString();
+  })() : whatsAppBase;
 
   return <>
     <form className="request-form" ref={form} onSubmit={prepareRequest} noValidate data-layer-id="form" data-scrub="counter-up">
       <div className="field-pair">
         <div className="field"><label htmlFor="request-intent">Что нужно</label><select id="request-intent" value={intent} onChange={event => setIntent(event.target.value)}>{intents.map(value => <option key={value}>{value}</option>)}</select></div>
-        <div className="field"><label htmlFor="request-item">Какая мебель</label><select id="request-item" value={item} onChange={event => setItem(event.target.value)} required={itemRequired} aria-invalid={itemInvalid || undefined} aria-describedby={itemInvalid ? "item-error" : undefined}><option value="">{itemRequired ? "Выберите изделие" : "По желанию"}</option>{furniture.map(value => <option key={value}>{value}</option>)}</select>{itemInvalid && <p className="error" id="item-error">Выберите изделие.</p>}</div>
+        <div className="field"><label htmlFor="request-item">{!demoNote && furniture.length > 1 ? "Изделие или вид работ" : "Какая мебель"}</label><select id="request-item" value={item} onChange={event => setItem(event.target.value)} required={itemRequired} aria-invalid={itemInvalid || undefined} aria-describedby={itemInvalid ? "item-error" : undefined}><option value="">{itemRequired ? "Выберите изделие" : "По желанию"}</option>{furniture.map(value => <option key={value}>{value}</option>)}</select>{itemInvalid && <p className="error" id="item-error">Выберите изделие.</p>}</div>
       </div>
       <div className="field">
         <label htmlFor="request-description">Опишите задачу</label>
@@ -169,19 +183,20 @@ export function RequestForm() {
     <dialog className="contact" ref={dialog} onClose={() => submitButton.current?.focus()} id="contact" data-section-id="contact" aria-labelledby="contact-title">
       <header className="contact-header" data-layer-id="heading"><h2 id="contact-title">Как связаться</h2><button className="close" type="button" aria-label="Закрыть диалог" onClick={() => dialog.current?.close()} autoFocus>×</button></header>
       <div className="contact-body" data-layer-id="summary">
-        <p>Скопируйте текст и добавьте фотографии в мессенджере.</p>
+        <p>{demoNote ? "Скопируйте текст и добавьте фотографии в мессенджере." : "Скопируйте текст и выберите, как связаться с компанией."}</p>
         <label className="sr" htmlFor="contact-summary">Текст заявки</label>
         <textarea ref={summaryBox} id="contact-summary" readOnly value={summary} />
         <button className="action" type="button" onClick={copySummary}>Скопировать текст</button>
         <p className="copy-note" role="status">{note}</p>
       </div>
       <div className="contact-channels" data-layer-id="channels">
-        {company.demo && <p>Демонстрационный режим. Номер {company.demoNumber} предназначен для примера. MAX открывает веб-версию сервиса.</p>}
-        <label className="prefill"><input type="checkbox" checked={prefill} onChange={event => setPrefill(event.target.checked)} /> Подставить текст при открытии WhatsApp</label>
+        <p>{demoNote ?? contact.address}</p>
+        {whatsAppBase && <label className="prefill"><input type="checkbox" checked={prefill} onChange={event => setPrefill(event.target.checked)} /> Подставить текст при открытии WhatsApp</label>}
         <nav aria-label="Способы связи">
-          <a href={`https://t.me/+${number}`} target="_blank" rel="noreferrer">Telegram ↗</a>
-          <a href={company.maxUrl} target="_blank" rel="noreferrer">MAX ↗</a>
-          <a href={whatsapp} target="_blank" rel="noreferrer">WhatsApp ↗</a>
+          {contact.methods.map(channel => {
+            const external = /^https?:/.test(channel.href);
+            return <a key={channel.href} href={channel.href === whatsAppBase ? whatsapp : channel.href} target={external ? "_blank" : undefined} rel={external ? "noreferrer" : undefined}>{channel.label}{external ? " ↗" : ""}</a>;
+          })}
         </nav>
       </div>
     </dialog>

@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { BrandText } from "./brand-text";
 
 export const startupEvent = "forma:startup";
 
@@ -34,7 +35,7 @@ async function decode(image: HTMLImageElement) {
   }
 }
 
-export function Startup() {
+export function Startup({ name, client }: { name: string; client: boolean }) {
   const overlay = useRef<HTMLDivElement>(null);
   const [progress, setProgress] = useState(0);
 
@@ -67,7 +68,7 @@ export function Startup() {
       resources.map(resource => resource.querySelector("img")).filter((img): img is HTMLImageElement => Boolean(img)),
     );
     const pageImages = [...document.querySelectorAll<HTMLImageElement>("img")];
-    const extraImages = pageImages.filter(image => !heroImageSet.has(image));
+    const extraImages = client ? [] : pageImages.filter(image => !heroImageSet.has(image));
     const totalUnits = Math.max(1, resources.length + extraImages.length + 1);
     let completedUnits = 0;
     const markStep = () => {
@@ -133,8 +134,8 @@ export function Startup() {
       try {
         const results = await beforeTimeout(
           Promise.all([
-            document.fonts.load(`650 16px ${face("--inter-cyrillic")}`, "Восстановим мебель"),
-            document.fonts.load(`650 16px ${face("--inter-latin")}`, "A1"),
+            document.fonts.load(`650 16px ${face("--inter-cyrillic")}`, client && /[А-Яа-яЁё]/u.test(name) ? name : "Восстановим мебель"),
+            document.fonts.load(`650 16px ${face("--inter-latin")}`, client && /[A-Za-z]/u.test(name) ? name : "A1"),
           ]),
           3200,
         );
@@ -199,12 +200,12 @@ export function Startup() {
       window.removeEventListener("resize", resize);
       window.removeEventListener("pageshow", forceRevealFromCache);
     };
-  }, []);
+  }, [client, name]);
 
   return (
-    <div ref={overlay} className="startup" role="status" aria-live="polite">
+    <div ref={overlay} className="startup" data-client-loader={client ? "" : undefined} role="status" aria-live="polite">
       <span className="startup-brand" aria-hidden="true">
-        ВТОРАЯ ФОРМА
+        <BrandText name={name.toLocaleUpperCase("ru")} />
       </span>
       <div className="startup-track" aria-hidden="true">
         <span style={{ transform: `scaleX(${progress})` }} />
