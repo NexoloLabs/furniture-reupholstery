@@ -35,7 +35,7 @@ async function decode(image: HTMLImageElement) {
   }
 }
 
-export function Startup({ name, client }: { name: string; client: boolean }) {
+export function Startup({ name, client, surface }: { name: string; client: boolean; surface?: string }) {
   const overlay = useRef<HTMLDivElement>(null);
   const [progress, setProgress] = useState(0);
 
@@ -203,7 +203,7 @@ export function Startup({ name, client }: { name: string; client: boolean }) {
   }, [client, name]);
 
   return (
-    <div ref={overlay} className="startup" data-client-loader={client ? "" : undefined} role="status" aria-live="polite">
+    <div ref={overlay} className="startup" style={surface ? { backgroundColor: surface } : undefined} data-client-loader={client ? "" : undefined} role="status" aria-live="polite">
       <span className="startup-brand" aria-hidden="true">
         <BrandText name={name.toLocaleUpperCase("ru")} />
       </span>

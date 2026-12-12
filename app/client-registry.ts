@@ -81,4 +81,42 @@ const profiles: ClientProfile[] = [
   client704,
 ];
 
+
+// A static import allow-list, not a path derived from request parameters.
+// The exported profile contains public display data only; private manifests
+// and source documents are deliberately outside this module graph.
+const seen = new Set<string>();
+const labels = new Set(["wa.me", "t.me", "max.ru", "vk.ru", "viber.click"]);
+for (const p of profiles) {
+  function check(valid: unknown, subject: string) {
+    if (!valid) throw new Error(`Invalid demo ${p.id}: ${subject}`);
+  }
+  check(!seen.has(p.key) && !seen.has(p.id), "duplicate identity");
+  check(/^\d+$/.test(p.id) && p.key.includes(`-${p.id}-`) && !/[\\/%\x00-\x1f]/.test(p.key), "identity");
+  seen.add(p.key); seen.add(p.id);
+  check(p.name && p.title && /^#[A-F0-9]{6}$/.test(p.background), "identity or surface");
+  check(p.cards.length === 3 && p.prices.length >= 5 && p.questions.length === 5 &&
+    p.reviews.length > 0 && p.materials.length >= 3, "missing content");
+  check(p.primaryIntent === p.intents[0] && p.formItems.includes("Другое"), "form choices");
+  check(p.contact.methods.length && p.contact.address, "contact");
+  for (const { href } of p.contact.methods) {
+    const target = new URL(href);
+    check((target.protocol === "https:" && labels.has(target.hostname) && !target.username && !target.password)
+      || /^tel:\+7\d{10}$/.test(href) || /^mailto:[^\s?@]+@[^\s?@]+$/.test(href), "channel");
+  }
+  check(!p.contact.whatsApp || (p.contact.whatsApp.startsWith("https://wa.me/") &&
+    p.contact.methods.some(m => m.href === p.contact.whatsApp)), "WhatsApp");
+  const prefix = `/client-media/${encodeURIComponent(p.key)}/`;
+  const images = [p.logo, p.project.before, p.project.after, ...p.cards.map(c => c.image), ...p.materials.map(m => m.image)];
+  for (const path of images.filter(Boolean) as string[]) {
+    check(/^(sofa|chair|armchair|case-before|case-after|b2b-front|olive|leather|eco)$/.test(path) ||
+      (path.startsWith(prefix) && /^[a-z-]+\.webp$/.test(path.slice(prefix.length))), "asset isolation");
+  }
+  for (const r of [...p.cards, ...p.prices]) {
+    check(!r.item || (!r.fixture && p.formItems.includes(r.item)), "action to illustrative or missing field");
+  }
+  const ids = [...p.cards, ...p.prices, ...p.materials, ...p.reviews].map(r => r.id);
+  check(new Set(ids).size === ids.length, "duplicate record");
+}
+
 export const clientProfiles = new Map(profiles.map(profile => [profile.key, profile]));

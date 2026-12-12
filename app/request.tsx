@@ -57,6 +57,7 @@ export function RequestForm({ profile }: { profile: RequestProfile }) {
     const selectedItem = url.searchParams.get("item") ?? "";
     if (intents.includes(selectedIntent)) setIntent(selectedIntent);
     if (furniture.includes(selectedItem)) setItem(selectedItem);
+    else if (!demoNote && selectedIntent) setItem("");
   }
 
   useEffect(() => {
@@ -94,11 +95,11 @@ export function RequestForm({ profile }: { profile: RequestProfile }) {
     };
   }, []);
 
-  const itemRequired = intent === intents[0] || intent === "Осмотр мастером";
+  const itemRequired = intent === intents[0] || intent === "Осмотр мастером" || intent === "Выезд специалиста";
   const itemInvalid = attempted && itemRequired && !item;
   const descriptionInvalid = attempted && description.trim().length < 8;
   const summary = [
-    demoNote ? `Мастерская «${profile.name}». ${intent}.` : `${profile.name}. ${intent}.`,
+    demoNote ? `Мастерская «${profile.name}». ${intent}.` : `${profile.name}${/[.!?]$/.test(profile.name) ? "" : "."} ${intent}.`,
     item && `Мебель: ${item}.`,
     description.trim(),
     files.length > 0 && `Фото: ${files.length} (прикреплю к сообщению).`,
@@ -163,13 +164,13 @@ export function RequestForm({ profile }: { profile: RequestProfile }) {
       </div>
       <div className="field">
         <label htmlFor="request-description">Опишите задачу</label>
-        <textarea id="request-description" value={description} onChange={event => setDescription(event.target.value)} placeholder="Например, у дивана просело сиденье и износилась ткань" required maxLength={700} aria-invalid={descriptionInvalid || undefined} aria-describedby={descriptionInvalid ? "description-error" : undefined} />
+        <textarea id="request-description" value={description} onChange={event => setDescription(event.target.value)} placeholder={demoNote ? "Например, у дивана просело сиденье и износилась ткань" : "Укажите размеры изделия и опишите, что хотите изменить"} required maxLength={700} aria-invalid={descriptionInvalid || undefined} aria-describedby={descriptionInvalid ? "description-error" : undefined} />
         {descriptionInvalid && <p className="error" id="description-error">Опишите задачу минимум в 8 символах.</p>}
       </div>
       <div className="upload">
         <label className="upload-button" htmlFor="request-photos"><span className="plus" aria-hidden="true" /> Добавить фото</label>
         <input id="request-photos" className="file-input" type="file" accept="image/jpeg,image/png,image/webp" multiple onChange={choosePhotos} aria-describedby={fileError ? "file-help file-error" : "file-help"} />
-        <p id="file-help">{shortHelp} Прикрепите их в мессенджере после подготовки заявки.</p>
+        <p id="file-help">{shortHelp} {demoNote ? "Прикрепите их в мессенджере после подготовки заявки." : "При отправке добавьте их самостоятельно."}</p>
         {fileError && <p id="file-error" className="error" role="status">{fileError}</p>}
         {files.length > 0 && <ul className="file-list">{files.map((file, index) => <li key={`${file.name}-${file.lastModified}-${file.size}`}><span>{file.name}</span><button type="button" onClick={() => {
           setFiles(files.filter((_, position) => position !== index));

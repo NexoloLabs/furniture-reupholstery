@@ -12,11 +12,14 @@ export type ClientProject = {
   before: string;
   after: string;
   captions: string[];
+  heading?: string;
+  ratios?: number[];
   comparison: boolean;
   illustrative: boolean;
 };
 
 export type ClientProfile = {
+  background: string;
   key: string;
   id: string;
   name: string;
@@ -26,17 +29,19 @@ export type ClientProfile = {
   project: ClientProject;
   serviceList: string;
   serviceSummary?: string;
-  cards: { title: string; image: string; item: string; detail: string }[];
+  cards: { id: string; fixture: boolean; title: string; image: string; item: string; detail: string }[];
   expanded: boolean;
-  prices: string[][];
+  priceTitle: string;
+  prices: { id: string; title: string; amount: string; item: string; fixture: boolean }[];
   priceNote: string;
-  materials: string[];
+  materials: { id: string; title: string; detail: string; image: string; fixture: boolean }[];
   businessTitle: string;
   businessCopy: string;
   business: boolean;
   conditions: string;
   warranty: string | null;
-  review: { author: string; quote: string } | null;
+  questions: string[][];
+  reviews: { id: string; quote: string; fixture: boolean }[];
   contact: ClientContact;
   primaryIntent: string;
   intents: string[];
